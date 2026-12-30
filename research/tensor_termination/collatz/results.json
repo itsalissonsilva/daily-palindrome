@@ -1,0 +1,2032 @@
+{
+  "grid": [
+    {
+      "a": 1,
+      "b": 1,
+      "binary_bond_upper_bound": 3,
+      "cycles_without_one": [],
+      "events": {
+        "cycle": 0,
+        "hit": 512,
+        "unresolved": 0
+      },
+      "first_max_hit_seed": 257,
+      "hit_residues_mod_b": [
+        0
+      ],
+      "killed_cutoff": {
+        "cycle": 0,
+        "hit": 511,
+        "unresolved_boundary": 0
+      },
+      "max_hit_time": 9,
+      "multiples_projector_commutes": true,
+      "status": "universal_decrease"
+    },
+    {
+      "a": 1,
+      "b": 3,
+      "binary_bond_upper_bound": 5,
+      "cycles_without_one": [
+        [
+          3
+        ]
+      ],
+      "events": {
+        "cycle": 170,
+        "hit": 342,
+        "unresolved": 0
+      },
+      "first_max_hit_seed": 259,
+      "hit_residues_mod_b": [
+        1,
+        2
+      ],
+      "killed_cutoff": {
+        "cycle": 170,
+        "hit": 341,
+        "unresolved_boundary": 0
+      },
+      "max_hit_time": 10,
+      "multiples_projector_commutes": true,
+      "status": "avoidance_multiples_of_b"
+    },
+    {
+      "a": 1,
+      "b": 5,
+      "binary_bond_upper_bound": 7,
+      "cycles_without_one": [
+        [
+          5
+        ]
+      ],
+      "events": {
+        "cycle": 102,
+        "hit": 410,
+        "unresolved": 0
+      },
+      "first_max_hit_seed": 261,
+      "hit_residues_mod_b": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "killed_cutoff": {
+        "cycle": 102,
+        "hit": 409,
+        "unresolved_boundary": 0
+      },
+      "max_hit_time": 12,
+      "multiples_projector_commutes": true,
+      "status": "avoidance_multiples_of_b"
+    },
+    {
+      "a": 1,
+      "b": 7,
+      "binary_bond_upper_bound": 9,
+      "cycles_without_one": [
+        [
+          3,
+          5,
+          6
+        ],
+        [
+          7
+        ]
+      ],
+      "events": {
+        "cycle": 292,
+        "hit": 220,
+        "unresolved": 0
+      },
+      "first_max_hit_seed": 263,
+      "hit_residues_mod_b": [
+        1,
+        2,
+        4
+      ],
+      "killed_cutoff": {
+        "cycle": 292,
+        "hit": 219,
+        "unresolved_boundary": 0
+      },
+      "max_hit_time": 11,
+      "multiples_projector_commutes": true,
+      "status": "avoidance_multiples_of_b"
+    },
+    {
+      "a": 1,
+      "b": 9,
+      "binary_bond_upper_bound": 11,
+      "cycles_without_one": [
+        [
+          3,
+          6
+        ],
+        [
+          9
+        ]
+      ],
+      "events": {
+        "cycle": 170,
+        "hit": 342,
+        "unresolved": 0
+      },
+      "first_max_hit_seed": 265,
+      "hit_residues_mod_b": [
+        1,
+        2,
+        4,
+        5,
+        7,
+        8
+      ],
+      "killed_cutoff": {
+        "cycle": 170,
+        "hit": 341,
+        "unresolved_boundary": 0
+      },
+      "max_hit_time": 14,
+      "multiples_projector_commutes": true,
+      "status": "avoidance_multiples_of_b"
+    },
+    {
+      "a": 1,
+      "b": 11,
+      "binary_bond_upper_bound": 13,
+      "cycles_without_one": [
+        [
+          11
+        ]
+      ],
+      "events": {
+        "cycle": 46,
+        "hit": 466,
+        "unresolved": 0
+      },
+      "first_max_hit_seed": 267,
+      "hit_residues_mod_b": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "killed_cutoff": {
+        "cycle": 46,
+        "hit": 465,
+        "unresolved_boundary": 0
+      },
+      "max_hit_time": 18,
+      "multiples_projector_commutes": true,
+      "status": "avoidance_multiples_of_b"
+    },
+    {
+      "a": 1,
+      "b": 13,
+      "binary_bond_upper_bound": 15,
+      "cycles_without_one": [
+        [
+          13
+        ]
+      ],
+      "events": {
+        "cycle": 39,
+        "hit": 473,
+        "unresolved": 0
+      },
+      "first_max_hit_seed": 269,
+      "hit_residues_mod_b": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "killed_cutoff": {
+        "cycle": 39,
+        "hit": 472,
+        "unresolved_boundary": 0
+      },
+      "max_hit_time": 20,
+      "multiples_projector_commutes": true,
+      "status": "avoidance_multiples_of_b"
+    },
+    {
+      "a": 1,
+      "b": 15,
+      "binary_bond_upper_bound": 17,
+      "cycles_without_one": [
+        [
+          3,
+          9,
+          12,
+          6
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          7,
+          11,
+          13,
+          14
+        ],
+        [
+          15
+        ]
+      ],
+      "events": {
+        "cycle": 374,
+        "hit": 138,
+        "unresolved": 0
+      },
+      "first_max_hit_seed": 271,
+      "hit_residues_mod_b": [
+        1,
+        2,
+        4,
+        8
+      ],
+      "killed_cutoff": {
+        "cycle": 374,
+        "hit": 137,
+        "unresolved_boundary": 0
+      },
+      "max_hit_time": 12,
+      "multiples_projector_commutes": true,
+      "status": "avoidance_multiples_of_b"
+    },
+    {
+      "a": 3,
+      "b": 1,
+      "binary_bond_upper_bound": 5,
+      "cycles_without_one": [],
+      "events": {
+        "cycle": 0,
+        "hit": 512,
+        "unresolved": 0
+      },
+      "first_max_hit_seed": 327,
+      "killed_cutoff": {
+        "cycle": 0,
+        "hit": 263,
+        "unresolved_boundary": 248
+      },
+      "max_hit_time": 91,
+      "multiples_projector_commutes": true,
+      "status": "unresolved"
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "binary_bond_upper_bound": 5,
+      "cycles_without_one": [
+        [
+          3,
+          6
+        ]
+      ],
+      "events": {
+        "cycle": 502,
+        "hit": 10,
+        "unresolved": 0
+      },
+      "first_max_hit_seed": 512,
+      "killed_cutoff": {
+        "cycle": 310,
+        "hit": 9,
+        "unresolved_boundary": 192
+      },
+      "max_hit_time": 9,
+      "multiples_projector_commutes": false,
+      "status": "avoidance_multiples_of_b"
+    },
+    {
+      "a": 3,
+      "b": 5,
+      "binary_bond_upper_bound": 7,
+      "cycles_without_one": [
+        [
+          5,
+          10
+        ],
+        [
+          19,
+          31,
+          49,
+          76,
+          38
+        ],
+        [
+          23,
+          37,
+          58,
+          29,
+          46
+        ],
+        [
+          187,
+          283,
+          427,
+          643,
+          967,
+          1453,
+          2182,
+          1091,
+          1639,
+          2461,
+          3694,
+          1847,
+          2773,
+          4162,
+          2081,
+          3124,
+          1562,
+          781,
+          1174,
+          587,
+          883,
+          1327,
+          1993,
+          2992,
+          1496,
+          748,
+          374
+        ],
+        [
+          347,
+          523,
+          787,
+          1183,
+          1777,
+          2668,
+          1334,
+          667,
+          1003,
+          1507,
+          2263,
+          3397,
+          5098,
+          2549,
+          3826,
+          1913,
+          2872,
+          1436,
+          718,
+          359,
+          541,
+          814,
+          407,
+          613,
+          922,
+          461,
+          694
+        ]
+      ],
+      "events": {
+        "cycle": 442,
+        "hit": 70,
+        "unresolved": 0
+      },
+      "first_max_hit_seed": 363,
+      "killed_cutoff": {
+        "cycle": 274,
+        "hit": 38,
+        "unresolved_boundary": 199
+      },
+      "max_hit_time": 42,
+      "multiples_projector_commutes": true,
+      "status": "avoidance_multiples_of_b"
+    },
+    {
+      "a": 3,
+      "b": 7,
+      "binary_bond_upper_bound": 9,
+      "cycles_without_one": [
+        [
+          5,
+          11,
+          20,
+          10
+        ],
+        [
+          7,
+          14
+        ]
+      ],
+      "events": {
+        "cycle": 161,
+        "hit": 351,
+        "unresolved": 0
+      },
+      "first_max_hit_seed": 423,
+      "killed_cutoff": {
+        "cycle": 113,
+        "hit": 210,
+        "unresolved_boundary": 188
+      },
+      "max_hit_time": 62,
+      "multiples_projector_commutes": true,
+      "status": "avoidance_multiples_of_b"
+    },
+    {
+      "a": 3,
+      "b": 9,
+      "binary_bond_upper_bound": 11,
+      "cycles_without_one": [
+        [
+          9,
+          18
+        ]
+      ],
+      "events": {
+        "cycle": 502,
+        "hit": 10,
+        "unresolved": 0
+      },
+      "first_max_hit_seed": 512,
+      "killed_cutoff": {
+        "cycle": 320,
+        "hit": 9,
+        "unresolved_boundary": 182
+      },
+      "max_hit_time": 9,
+      "multiples_projector_commutes": false,
+      "status": "avoidance_multiples_of_b"
+    },
+    {
+      "a": 3,
+      "b": 11,
+      "binary_bond_upper_bound": 13,
+      "cycles_without_one": [
+        [
+          11,
+          22
+        ],
+        [
+          13,
+          25,
+          43,
+          70,
+          35,
+          58,
+          29,
+          49,
+          79,
+          124,
+          62,
+          31,
+          52,
+          26
+        ]
+      ],
+      "events": {
+        "cycle": 412,
+        "hit": 100,
+        "unresolved": 0
+      },
+      "first_max_hit_seed": 261,
+      "killed_cutoff": {
+        "cycle": 241,
+        "hit": 54,
+        "unresolved_boundary": 216
+      },
+      "max_hit_time": 55,
+      "multiples_projector_commutes": true,
+      "status": "avoidance_multiples_of_b"
+    },
+    {
+      "a": 3,
+      "b": 13,
+      "binary_bond_upper_bound": 15,
+      "cycles_without_one": [
+        [
+          13,
+          26
+        ],
+        [
+          131,
+          203,
+          311,
+          473,
+          716,
+          358,
+          179,
+          275,
+          419,
+          635,
+          959,
+          1445,
+          2174,
+          1087,
+          1637,
+          2462,
+          1231,
+          1853,
+          2786,
+          1393,
+          2096,
+          1048,
+          524,
+          262
+        ],
+        [
+          211,
+          323,
+          491,
+          743,
+          1121,
+          1688,
+          844,
+          422
+        ],
+        [
+          227,
+          347,
+          527,
+          797,
+          1202,
+          601,
+          908,
+          454
+        ],
+        [
+          251,
+          383,
+          581,
+          878,
+          439,
+          665,
+          1004,
+          502
+        ],
+        [
+          259,
+          395,
+          599,
+          905,
+          1364,
+          682,
+          341,
+          518
+        ],
+        [
+          283,
+          431,
+          653,
+          986,
+          493,
+          746,
+          373,
+          566
+        ],
+        [
+          287,
+          437,
+          662,
+          331,
+          503,
+          761,
+          1148,
+          574
+        ],
+        [
+          319,
+          485,
+          734,
+          367,
+          557,
+          842,
+          421,
+          638
+        ]
+      ],
+      "events": {
+        "cycle": 231,
+        "hit": 281,
+        "unresolved": 0
+      },
+      "first_max_hit_seed": 483,
+      "killed_cutoff": {
+        "cycle": 26,
+        "hit": 232,
+        "unresolved_boundary": 253
+      },
+      "max_hit_time": 41,
+      "multiples_projector_commutes": true,
+      "status": "avoidance_multiples_of_b"
+    },
+    {
+      "a": 3,
+      "b": 15,
+      "binary_bond_upper_bound": 17,
+      "cycles_without_one": [
+        [
+          3,
+          12,
+          6
+        ],
+        [
+          15,
+          30
+        ],
+        [
+          57,
+          93,
+          147,
+          228,
+          114
+        ],
+        [
+          69,
+          111,
+          174,
+          87,
+          138
+        ],
+        [
+          561,
+          849,
+          1281,
+          1929,
+          2901,
+          4359,
+          6546,
+          3273,
+          4917,
+          7383,
+          11082,
+          5541,
+          8319,
+          12486,
+          6243,
+          9372,
+          4686,
+          2343,
+          3522,
+          1761,
+          2649,
+          3981,
+          5979,
+          8976,
+          4488,
+          2244,
+          1122
+        ],
+        [
+          1041,
+          1569,
+          2361,
+          3549,
+          5331,
+          8004,
+          4002,
+          2001,
+          3009,
+          4521,
+          6789,
+          10191,
+          15294,
+          7647,
+          11478,
+          5739,
+          8616,
+          4308,
+          2154,
+          1077,
+          1623,
+          2442,
+          1221,
+          1839,
+          2766,
+          1383,
+          2082
+        ]
+      ],
+      "events": {
+        "cycle": 502,
+        "hit": 10,
+        "unresolved": 0
+      },
+      "first_max_hit_seed": 512,
+      "killed_cutoff": {
+        "cycle": 314,
+        "hit": 9,
+        "unresolved_boundary": 188
+      },
+      "max_hit_time": 9,
+      "multiples_projector_commutes": false,
+      "status": "avoidance_multiples_of_b"
+    },
+    {
+      "a": 5,
+      "b": 1,
+      "binary_bond_upper_bound": 7,
+      "cycles_without_one": [
+        [
+          13,
+          33,
+          83,
+          208,
+          104,
+          52,
+          26
+        ],
+        [
+          17,
+          43,
+          108,
+          54,
+          27,
+          68,
+          34
+        ]
+      ],
+      "events": {
+        "cycle": 55,
+        "hit": 57,
+        "unresolved": 400
+      },
+      "first_max_hit_seed": 350,
+      "killed_cutoff": {
+        "cycle": 34,
+        "hit": 37,
+        "unresolved_boundary": 440
+      },
+      "max_hit_time": 34,
+      "multiples_projector_commutes": true,
+      "status": "avoidance_cycle"
+    },
+    {
+      "a": 5,
+      "b": 3,
+      "binary_bond_upper_bound": 7,
+      "cycles_without_one": [
+        [
+          3,
+          9,
+          24,
+          12,
+          6
+        ],
+        [
+          39,
+          99,
+          249,
+          624,
+          312,
+          156,
+          78
+        ],
+        [
+          43,
+          109,
+          274,
+          137,
+          344,
+          172,
+          86
+        ],
+        [
+          51,
+          129,
+          324,
+          162,
+          81,
+          204,
+          102
+        ],
+        [
+          53,
+          134,
+          67,
+          169,
+          424,
+          212,
+          106
+        ],
+        [
+          61,
+          154,
+          77,
+          194,
+          97,
+          244,
+          122
+        ]
+      ],
+      "events": {
+        "cycle": 84,
+        "hit": 18,
+        "unresolved": 410
+      },
+      "first_max_hit_seed": 326,
+      "killed_cutoff": {
+        "cycle": 61,
+        "hit": 14,
+        "unresolved_boundary": 436
+      },
+      "max_hit_time": 13,
+      "multiples_projector_commutes": true,
+      "status": "avoidance_multiples_of_b"
+    },
+    {
+      "a": 5,
+      "b": 5,
+      "binary_bond_upper_bound": 7,
+      "cycles_without_one": [
+        [
+          5,
+          15,
+          40,
+          20,
+          10
+        ],
+        [
+          65,
+          165,
+          415,
+          1040,
+          520,
+          260,
+          130
+        ],
+        [
+          85,
+          215,
+          540,
+          270,
+          135,
+          340,
+          170
+        ]
+      ],
+      "events": {
+        "cycle": 186,
+        "hit": 10,
+        "unresolved": 316
+      },
+      "first_max_hit_seed": 512,
+      "killed_cutoff": {
+        "cycle": 81,
+        "hit": 9,
+        "unresolved_boundary": 421
+      },
+      "max_hit_time": 9,
+      "multiples_projector_commutes": false,
+      "status": "avoidance_multiples_of_b"
+    },
+    {
+      "a": 5,
+      "b": 7,
+      "binary_bond_upper_bound": 9,
+      "cycles_without_one": [
+        [
+          7,
+          21,
+          56,
+          28,
+          14
+        ],
+        [
+          9,
+          26,
+          13,
+          36,
+          18
+        ],
+        [
+          57,
+          146,
+          73,
+          186,
+          93,
+          236,
+          118,
+          59,
+          151,
+          381,
+          956,
+          478,
+          239,
+          601,
+          1506,
+          753,
+          1886,
+          943,
+          2361,
+          5906,
+          2953,
+          7386,
+          3693,
+          9236,
+          4618,
+          2309,
+          5776,
+          2888,
+          1444,
+          722,
+          361,
+          906,
+          453,
+          1136,
+          568,
+          284,
+          142,
+          71,
+          181,
+          456,
+          228,
+          114
+        ],
+        [
+          91,
+          231,
+          581,
+          1456,
+          728,
+          364,
+          182
+        ],
+        [
+          119,
+          301,
+          756,
+          378,
+          189,
+          476,
+          238
+        ]
+      ],
+      "events": {
+        "cycle": 108,
+        "hit": 188,
+        "unresolved": 216
+      },
+      "first_max_hit_seed": 377,
+      "killed_cutoff": {
+        "cycle": 31,
+        "hit": 51,
+        "unresolved_boundary": 429
+      },
+      "max_hit_time": 104,
+      "multiples_projector_commutes": true,
+      "status": "avoidance_multiples_of_b"
+    },
+    {
+      "a": 5,
+      "b": 9,
+      "binary_bond_upper_bound": 11,
+      "cycles_without_one": [
+        [
+          3,
+          12,
+          6
+        ],
+        [
+          9,
+          27,
+          72,
+          36,
+          18
+        ],
+        [
+          29,
+          77,
+          197,
+          497,
+          1247,
+          3122,
+          1561,
+          3907,
+          9772,
+          4886,
+          2443,
+          6112,
+          3056,
+          1528,
+          764,
+          382,
+          191,
+          482,
+          241,
+          607,
+          1522,
+          761,
+          1907,
+          4772,
+          2386,
+          1193,
+          2987,
+          7472,
+          3736,
+          1868,
+          934,
+          467,
+          1172,
+          586,
+          293,
+          737,
+          1847,
+          4622,
+          2311,
+          5782,
+          2891,
+          7232,
+          3616,
+          1808,
+          904,
+          452,
+          226,
+          113,
+          287,
+          722,
+          361,
+          907,
+          2272,
+          1136,
+          568,
+          284,
+          142,
+          71,
+          182,
+          91,
+          232,
+          116,
+          58
+        ],
+        [
+          89,
+          227,
+          572,
+          286,
+          143,
+          362,
+          181,
+          457,
+          1147,
+          2872,
+          1436,
+          718,
+          359,
+          902,
+          451,
+          1132,
+          566,
+          283,
+          712,
+          356,
+          178
+        ],
+        [
+          117,
+          297,
+          747,
+          1872,
+          936,
+          468,
+          234
+        ],
+        [
+          129,
+          327,
+          822,
+          411,
+          1032,
+          516,
+          258
+        ],
+        [
+          153,
+          387,
+          972,
+          486,
+          243,
+          612,
+          306
+        ],
+        [
+          159,
+          402,
+          201,
+          507,
+          1272,
+          636,
+          318
+        ],
+        [
+          183,
+          462,
+          231,
+          582,
+          291,
+          732,
+          366
+        ]
+      ],
+      "events": {
+        "cycle": 206,
+        "hit": 107,
+        "unresolved": 199
+      },
+      "first_max_hit_seed": 325,
+      "killed_cutoff": {
+        "cycle": 26,
+        "hit": 38,
+        "unresolved_boundary": 447
+      },
+      "max_hit_time": 116,
+      "multiples_projector_commutes": true,
+      "status": "avoidance_multiples_of_b"
+    },
+    {
+      "a": 5,
+      "b": 11,
+      "binary_bond_upper_bound": 13,
+      "cycles_without_one": [
+        [
+          11,
+          33,
+          88,
+          44,
+          22
+        ],
+        [
+          141,
+          358,
+          179,
+          453,
+          1138,
+          569,
+          1428,
+          714,
+          357,
+          898,
+          449,
+          1128,
+          564,
+          282
+        ],
+        [
+          143,
+          363,
+          913,
+          2288,
+          1144,
+          572,
+          286
+        ],
+        [
+          187,
+          473,
+          1188,
+          594,
+          297,
+          748,
+          374
+        ]
+      ],
+      "events": {
+        "cycle": 65,
+        "hit": 86,
+        "unresolved": 361
+      },
+      "first_max_hit_seed": 351,
+      "killed_cutoff": {
+        "cycle": 10,
+        "hit": 63,
+        "unresolved_boundary": 438
+      },
+      "max_hit_time": 45,
+      "multiples_projector_commutes": true,
+      "status": "avoidance_multiples_of_b"
+    },
+    {
+      "a": 5,
+      "b": 13,
+      "binary_bond_upper_bound": 15,
+      "cycles_without_one": [
+        [
+          3,
+          14,
+          7,
+          24,
+          12,
+          6
+        ],
+        [
+          13,
+          39,
+          104,
+          52,
+          26
+        ],
+        [
+          53,
+          139,
+          354,
+          177,
+          449,
+          1129,
+          2829,
+          7079,
+          17704,
+          8852,
+          4426,
+          2213,
+          5539,
+          13854,
+          6927,
+          17324,
+          8662,
+          4331,
+          10834,
+          5417,
+          13549,
+          33879,
+          84704,
+          42352,
+          21176,
+          10588,
+          5294,
+          2647,
+          6624,
+          3312,
+          1656,
+          828,
+          414,
+          207,
+          524,
+          262,
+          131,
+          334,
+          167,
+          424,
+          212,
+          106
+        ],
+        [
+          169,
+          429,
+          1079,
+          2704,
+          1352,
+          676,
+          338
+        ],
+        [
+          221,
+          559,
+          1404,
+          702,
+          351,
+          884,
+          442
+        ]
+      ],
+      "events": {
+        "cycle": 183,
+        "hit": 25,
+        "unresolved": 304
+      },
+      "first_max_hit_seed": 350,
+      "killed_cutoff": {
+        "cycle": 57,
+        "hit": 22,
+        "unresolved_boundary": 432
+      },
+      "max_hit_time": 18,
+      "multiples_projector_commutes": true,
+      "status": "avoidance_multiples_of_b"
+    },
+    {
+      "a": 5,
+      "b": 15,
+      "binary_bond_upper_bound": 17,
+      "cycles_without_one": [
+        [
+          5,
+          20,
+          10
+        ],
+        [
+          15,
+          45,
+          120,
+          60,
+          30
+        ],
+        [
+          195,
+          495,
+          1245,
+          3120,
+          1560,
+          780,
+          390
+        ],
+        [
+          215,
+          545,
+          1370,
+          685,
+          1720,
+          860,
+          430
+        ],
+        [
+          255,
+          645,
+          1620,
+          810,
+          405,
+          1020,
+          510
+        ],
+        [
+          265,
+          670,
+          335,
+          845,
+          2120,
+          1060,
+          530
+        ],
+        [
+          305,
+          770,
+          385,
+          970,
+          485,
+          1220,
+          610
+        ]
+      ],
+      "events": {
+        "cycle": 166,
+        "hit": 10,
+        "unresolved": 336
+      },
+      "first_max_hit_seed": 512,
+      "killed_cutoff": {
+        "cycle": 77,
+        "hit": 9,
+        "unresolved_boundary": 425
+      },
+      "max_hit_time": 9,
+      "multiples_projector_commutes": false,
+      "status": "avoidance_multiples_of_b"
+    },
+    {
+      "a": 7,
+      "b": 1,
+      "binary_bond_upper_bound": 9,
+      "cycles_without_one": [],
+      "events": {
+        "cycle": 0,
+        "hit": 33,
+        "unresolved": 479
+      },
+      "first_max_hit_seed": 320,
+      "killed_cutoff": {
+        "cycle": 0,
+        "hit": 29,
+        "unresolved_boundary": 482
+      },
+      "max_hit_time": 14,
+      "multiples_projector_commutes": true,
+      "status": "unresolved"
+    },
+    {
+      "a": 7,
+      "b": 3,
+      "binary_bond_upper_bound": 9,
+      "cycles_without_one": [
+        [
+          3,
+          12,
+          6
+        ]
+      ],
+      "events": {
+        "cycle": 25,
+        "hit": 10,
+        "unresolved": 477
+      },
+      "first_max_hit_seed": 512,
+      "killed_cutoff": {
+        "cycle": 22,
+        "hit": 9,
+        "unresolved_boundary": 480
+      },
+      "max_hit_time": 9,
+      "multiples_projector_commutes": true,
+      "status": "avoidance_multiples_of_b"
+    },
+    {
+      "a": 7,
+      "b": 5,
+      "binary_bond_upper_bound": 9,
+      "cycles_without_one": [
+        [
+          3,
+          13,
+          48,
+          24,
+          12,
+          6
+        ],
+        [
+          5,
+          20,
+          10
+        ],
+        [
+          27,
+          97,
+          342,
+          171,
+          601,
+          2106,
+          1053,
+          3688,
+          1844,
+          922,
+          461,
+          1616,
+          808,
+          404,
+          202,
+          101,
+          356,
+          178,
+          89,
+          314,
+          157,
+          552,
+          276,
+          138,
+          69,
+          244,
+          122,
+          61,
+          216,
+          108,
+          54
+        ]
+      ],
+      "events": {
+        "cycle": 127,
+        "hit": 10,
+        "unresolved": 375
+      },
+      "first_max_hit_seed": 512,
+      "killed_cutoff": {
+        "cycle": 38,
+        "hit": 9,
+        "unresolved_boundary": 464
+      },
+      "max_hit_time": 9,
+      "multiples_projector_commutes": true,
+      "status": "avoidance_multiples_of_b"
+    },
+    {
+      "a": 7,
+      "b": 7,
+      "binary_bond_upper_bound": 9,
+      "cycles_without_one": [
+        [
+          7,
+          28,
+          14
+        ]
+      ],
+      "events": {
+        "cycle": 82,
+        "hit": 10,
+        "unresolved": 420
+      },
+      "first_max_hit_seed": 512,
+      "killed_cutoff": {
+        "cycle": 65,
+        "hit": 9,
+        "unresolved_boundary": 437
+      },
+      "max_hit_time": 9,
+      "multiples_projector_commutes": false,
+      "status": "avoidance_multiples_of_b"
+    },
+    {
+      "a": 7,
+      "b": 9,
+      "binary_bond_upper_bound": 11,
+      "cycles_without_one": [
+        [
+          9,
+          36,
+          18
+        ]
+      ],
+      "events": {
+        "cycle": 14,
+        "hit": 17,
+        "unresolved": 481
+      },
+      "first_max_hit_seed": 272,
+      "killed_cutoff": {
+        "cycle": 13,
+        "hit": 16,
+        "unresolved_boundary": 482
+      },
+      "max_hit_time": 11,
+      "multiples_projector_commutes": true,
+      "status": "avoidance_multiples_of_b"
+    },
+    {
+      "a": 7,
+      "b": 11,
+      "binary_bond_upper_bound": 13,
+      "cycles_without_one": [
+        [
+          11,
+          44,
+          22
+        ],
+        [
+          23,
+          86,
+          43,
+          156,
+          78,
+          39,
+          142,
+          71,
+          254,
+          127,
+          450,
+          225,
+          793,
+          2781,
+          9739,
+          34092,
+          17046,
+          8523,
+          29836,
+          14918,
+          7459,
+          26112,
+          13056,
+          6528,
+          3264,
+          1632,
+          816,
+          408,
+          204,
+          102,
+          51,
+          184,
+          92,
+          46
+        ]
+      ],
+      "events": {
+        "cycle": 73,
+        "hit": 45,
+        "unresolved": 394
+      },
+      "first_max_hit_seed": 409,
+      "killed_cutoff": {
+        "cycle": 13,
+        "hit": 21,
+        "unresolved_boundary": 477
+      },
+      "max_hit_time": 34,
+      "multiples_projector_commutes": true,
+      "status": "avoidance_multiples_of_b"
+    },
+    {
+      "a": 7,
+      "b": 13,
+      "binary_bond_upper_bound": 15,
+      "cycles_without_one": [
+        [
+          13,
+          52,
+          26
+        ]
+      ],
+      "events": {
+        "cycle": 12,
+        "hit": 10,
+        "unresolved": 490
+      },
+      "first_max_hit_seed": 512,
+      "killed_cutoff": {
+        "cycle": 12,
+        "hit": 9,
+        "unresolved_boundary": 490
+      },
+      "max_hit_time": 9,
+      "multiples_projector_commutes": true,
+      "status": "avoidance_multiples_of_b"
+    },
+    {
+      "a": 7,
+      "b": 15,
+      "binary_bond_upper_bound": 17,
+      "cycles_without_one": [
+        [
+          9,
+          39,
+          144,
+          72,
+          36,
+          18
+        ],
+        [
+          11,
+          46,
+          23,
+          88,
+          44,
+          22
+        ],
+        [
+          15,
+          60,
+          30
+        ],
+        [
+          81,
+          291,
+          1026,
+          513,
+          1803,
+          6318,
+          3159,
+          11064,
+          5532,
+          2766,
+          1383,
+          4848,
+          2424,
+          1212,
+          606,
+          303,
+          1068,
+          534,
+          267,
+          942,
+          471,
+          1656,
+          828,
+          414,
+          207,
+          732,
+          366,
+          183,
+          648,
+          324,
+          162
+        ]
+      ],
+      "events": {
+        "cycle": 87,
+        "hit": 40,
+        "unresolved": 385
+      },
+      "first_max_hit_seed": 479,
+      "killed_cutoff": {
+        "cycle": 46,
+        "hit": 30,
+        "unresolved_boundary": 435
+      },
+      "max_hit_time": 23,
+      "multiples_projector_commutes": true,
+      "status": "avoidance_multiples_of_b"
+    },
+    {
+      "a": 9,
+      "b": 1,
+      "binary_bond_upper_bound": 11,
+      "cycles_without_one": [],
+      "events": {
+        "cycle": 0,
+        "hit": 33,
+        "unresolved": 479
+      },
+      "first_max_hit_seed": 319,
+      "killed_cutoff": {
+        "cycle": 0,
+        "hit": 24,
+        "unresolved_boundary": 487
+      },
+      "max_hit_time": 21,
+      "multiples_projector_commutes": true,
+      "status": "unresolved"
+    },
+    {
+      "a": 9,
+      "b": 3,
+      "binary_bond_upper_bound": 11,
+      "cycles_without_one": [],
+      "events": {
+        "cycle": 0,
+        "hit": 10,
+        "unresolved": 502
+      },
+      "first_max_hit_seed": 512,
+      "killed_cutoff": {
+        "cycle": 0,
+        "hit": 9,
+        "unresolved_boundary": 502
+      },
+      "max_hit_time": 9,
+      "multiples_projector_commutes": false,
+      "status": "avoidance_multiples_of_b"
+    },
+    {
+      "a": 9,
+      "b": 5,
+      "binary_bond_upper_bound": 11,
+      "cycles_without_one": [],
+      "events": {
+        "cycle": 0,
+        "hit": 28,
+        "unresolved": 484
+      },
+      "first_max_hit_seed": 312,
+      "killed_cutoff": {
+        "cycle": 0,
+        "hit": 17,
+        "unresolved_boundary": 494
+      },
+      "max_hit_time": 21,
+      "multiples_projector_commutes": true,
+      "status": "avoidance_multiples_of_b"
+    },
+    {
+      "a": 9,
+      "b": 7,
+      "binary_bond_upper_bound": 11,
+      "cycles_without_one": [],
+      "events": {
+        "cycle": 0,
+        "hit": 14,
+        "unresolved": 498
+      },
+      "first_max_hit_seed": 401,
+      "killed_cutoff": {
+        "cycle": 0,
+        "hit": 12,
+        "unresolved_boundary": 499
+      },
+      "max_hit_time": 15,
+      "multiples_projector_commutes": true,
+      "status": "avoidance_multiples_of_b"
+    },
+    {
+      "a": 9,
+      "b": 9,
+      "binary_bond_upper_bound": 11,
+      "cycles_without_one": [],
+      "events": {
+        "cycle": 0,
+        "hit": 10,
+        "unresolved": 502
+      },
+      "first_max_hit_seed": 512,
+      "killed_cutoff": {
+        "cycle": 0,
+        "hit": 9,
+        "unresolved_boundary": 502
+      },
+      "max_hit_time": 9,
+      "multiples_projector_commutes": false,
+      "status": "avoidance_multiples_of_b"
+    },
+    {
+      "a": 9,
+      "b": 11,
+      "binary_bond_upper_bound": 13,
+      "cycles_without_one": [],
+      "events": {
+        "cycle": 0,
+        "hit": 20,
+        "unresolved": 492
+      },
+      "first_max_hit_seed": 360,
+      "killed_cutoff": {
+        "cycle": 0,
+        "hit": 19,
+        "unresolved_boundary": 492
+      },
+      "max_hit_time": 15,
+      "multiples_projector_commutes": true,
+      "status": "avoidance_multiples_of_b"
+    },
+    {
+      "a": 9,
+      "b": 13,
+      "binary_bond_upper_bound": 15,
+      "cycles_without_one": [
+        [
+          23,
+          110,
+          55,
+          254,
+          127,
+          578,
+          289,
+          1307,
+          5888,
+          2944,
+          1472,
+          736,
+          368,
+          184,
+          92,
+          46
+        ]
+      ],
+      "events": {
+        "cycle": 37,
+        "hit": 15,
+        "unresolved": 460
+      },
+      "first_max_hit_seed": 432,
+      "killed_cutoff": {
+        "cycle": 0,
+        "hit": 14,
+        "unresolved_boundary": 497
+      },
+      "max_hit_time": 12,
+      "multiples_projector_commutes": true,
+      "status": "avoidance_multiples_of_b"
+    },
+    {
+      "a": 9,
+      "b": 15,
+      "binary_bond_upper_bound": 17,
+      "cycles_without_one": [],
+      "events": {
+        "cycle": 0,
+        "hit": 10,
+        "unresolved": 502
+      },
+      "first_max_hit_seed": 512,
+      "killed_cutoff": {
+        "cycle": 0,
+        "hit": 9,
+        "unresolved_boundary": 502
+      },
+      "max_hit_time": 9,
+      "multiples_projector_commutes": false,
+      "status": "avoidance_multiples_of_b"
+    }
+  ],
+  "parameters": {
+    "binary_step_checks": 163840,
+    "cap_inclusive": 512,
+    "cutoff_through": 512,
+    "seeds_through": 512,
+    "target": 1,
+    "word_checks": 40960,
+    "word_length": 10
+  },
+  "period_tests": {
+    "a21_period63_invariant": [
+      5,
+      10,
+      11,
+      13,
+      17,
+      19,
+      20,
+      22,
+      23,
+      25,
+      26,
+      29,
+      31,
+      34,
+      37,
+      38,
+      40,
+      41,
+      43,
+      44,
+      46,
+      47,
+      50,
+      52,
+      53,
+      55,
+      58,
+      59,
+      61,
+      62
+    ],
+    "a_odd_through": 127,
+    "admitting_pairs": 11,
+    "b": 1,
+    "comparisons": 16384,
+    "periods_through": 256,
+    "wieferich_cases": [
+      {
+        "a": 21,
+        "common_factor": 3,
+        "constructed_classes": 30,
+        "constructed_period": 63,
+        "first_period_in_scan": 63,
+        "least_period": 63,
+        "order": 6,
+        "period_divisors": [
+          63
+        ]
+      },
+      {
+        "a": 39,
+        "common_factor": 3,
+        "constructed_classes": 60,
+        "constructed_period": 117,
+        "first_period_in_scan": 117,
+        "least_period": 117,
+        "order": 12,
+        "period_divisors": [
+          117
+        ]
+      },
+      {
+        "a": 55,
+        "common_factor": 5,
+        "constructed_classes": 180,
+        "constructed_period": 275,
+        "first_period_in_scan": null,
+        "least_period": 275,
+        "order": 20,
+        "period_divisors": [
+          275
+        ]
+      },
+      {
+        "a": 57,
+        "common_factor": 3,
+        "constructed_classes": 90,
+        "constructed_period": 171,
+        "first_period_in_scan": 171,
+        "least_period": 171,
+        "order": 18,
+        "period_divisors": [
+          171
+        ]
+      },
+      {
+        "a": 105,
+        "common_factor": 3,
+        "constructed_classes": 132,
+        "constructed_period": 315,
+        "first_period_in_scan": 63,
+        "least_period": 63,
+        "order": 12,
+        "period_divisors": [
+          63,
+          315
+        ]
+      },
+      {
+        "a": 111,
+        "common_factor": 3,
+        "constructed_classes": 180,
+        "constructed_period": 333,
+        "first_period_in_scan": null,
+        "least_period": 333,
+        "order": 36,
+        "period_divisors": [
+          333
+        ]
+      }
+    ]
+  },
+  "status_counts": {
+    "avoidance_cycle": 1,
+    "avoidance_multiples_of_b": 35,
+    "universal_decrease": 1,
+    "unresolved": 3
+  }
+}

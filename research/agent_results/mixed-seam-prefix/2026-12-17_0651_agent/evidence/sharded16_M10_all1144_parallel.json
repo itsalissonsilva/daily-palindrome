@@ -1,0 +1,3166 @@
+[
+  {
+    "batch_id": "bridge1144_16sh_w5_M10_wo0_tsh0_ev_29",
+    "family": "w5_I0",
+    "M": 10,
+    "wo": 0,
+    "t_sh": 0,
+    "mode": "ev_29",
+    "n_exterior_states": 1144,
+    "n_shards": 16,
+    "status": "unsat",
+    "shards_unsat": 16,
+    "shards_unknown": 0,
+    "shards_sat": 0,
+    "wall_sec": 372.71,
+    "shards": [
+      {
+        "shard": 0,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 26.17
+      },
+      {
+        "shard": 1,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 34.26
+      },
+      {
+        "shard": 2,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 39.99
+      },
+      {
+        "shard": 3,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 47.45
+      },
+      {
+        "shard": 4,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 39.8
+      },
+      {
+        "shard": 5,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 52.92
+      },
+      {
+        "shard": 6,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 38.66
+      },
+      {
+        "shard": 7,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 58.57
+      },
+      {
+        "shard": 8,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 32.9
+      },
+      {
+        "shard": 9,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 40.77
+      },
+      {
+        "shard": 10,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 40.2
+      },
+      {
+        "shard": 11,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 48.73
+      },
+      {
+        "shard": 12,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 24.39
+      },
+      {
+        "shard": 13,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 65.6
+      },
+      {
+        "shard": 14,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 60.11
+      },
+      {
+        "shard": 15,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 29.45
+      }
+    ]
+  },
+  {
+    "batch_id": "bridge1144_16sh_w5_M10_wo0_tsh1_ev_29",
+    "family": "w5_I0",
+    "M": 10,
+    "wo": 0,
+    "t_sh": 1,
+    "mode": "ev_29",
+    "n_exterior_states": 1144,
+    "n_shards": 16,
+    "status": "unsat",
+    "shards_unsat": 16,
+    "shards_unknown": 0,
+    "shards_sat": 0,
+    "wall_sec": 363.88,
+    "shards": [
+      {
+        "shard": 0,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 42.27
+      },
+      {
+        "shard": 1,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 35.15
+      },
+      {
+        "shard": 2,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 32.34
+      },
+      {
+        "shard": 3,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 37.28
+      },
+      {
+        "shard": 4,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 40.71
+      },
+      {
+        "shard": 5,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 40.18
+      },
+      {
+        "shard": 6,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 50.68
+      },
+      {
+        "shard": 7,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 42.04
+      },
+      {
+        "shard": 8,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 38.09
+      },
+      {
+        "shard": 9,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 48.41
+      },
+      {
+        "shard": 10,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 45.96
+      },
+      {
+        "shard": 11,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 42.82
+      },
+      {
+        "shard": 12,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 54.74
+      },
+      {
+        "shard": 13,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 43.44
+      },
+      {
+        "shard": 14,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 35.63
+      },
+      {
+        "shard": 15,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 48.19
+      }
+    ]
+  },
+  {
+    "batch_id": "bridge1144_16sh_w5_M10_wo0_tsh2_ev_29",
+    "family": "w5_I0",
+    "M": 10,
+    "wo": 0,
+    "t_sh": 2,
+    "mode": "ev_29",
+    "n_exterior_states": 1144,
+    "n_shards": 16,
+    "status": "unsat",
+    "shards_unsat": 16,
+    "shards_unknown": 0,
+    "shards_sat": 0,
+    "wall_sec": 425.66,
+    "shards": [
+      {
+        "shard": 0,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 49.65
+      },
+      {
+        "shard": 1,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 48.89
+      },
+      {
+        "shard": 2,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 49.39
+      },
+      {
+        "shard": 3,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 65.66
+      },
+      {
+        "shard": 4,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 70.22
+      },
+      {
+        "shard": 5,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 40.72
+      },
+      {
+        "shard": 6,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 43.14
+      },
+      {
+        "shard": 7,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 31.42
+      },
+      {
+        "shard": 8,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 47.41
+      },
+      {
+        "shard": 9,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 47.8
+      },
+      {
+        "shard": 10,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 38.84
+      },
+      {
+        "shard": 11,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 34.27
+      },
+      {
+        "shard": 12,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 67.94
+      },
+      {
+        "shard": 13,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 67.98
+      },
+      {
+        "shard": 14,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 47.28
+      },
+      {
+        "shard": 15,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 47.06
+      }
+    ]
+  },
+  {
+    "batch_id": "bridge1144_16sh_w5_M10_wo0_tsh3_ev_29",
+    "family": "w5_I0",
+    "M": 10,
+    "wo": 0,
+    "t_sh": 3,
+    "mode": "ev_29",
+    "n_exterior_states": 1144,
+    "n_shards": 16,
+    "status": "unsat",
+    "shards_unsat": 16,
+    "shards_unknown": 0,
+    "shards_sat": 0,
+    "wall_sec": 283.35,
+    "shards": [
+      {
+        "shard": 0,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 38.65
+      },
+      {
+        "shard": 1,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 36.73
+      },
+      {
+        "shard": 2,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 36.07
+      },
+      {
+        "shard": 3,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 42.26
+      },
+      {
+        "shard": 4,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 28.78
+      },
+      {
+        "shard": 5,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 33.99
+      },
+      {
+        "shard": 6,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 35.11
+      },
+      {
+        "shard": 7,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 37.74
+      },
+      {
+        "shard": 8,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 27.16
+      },
+      {
+        "shard": 9,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 29.99
+      },
+      {
+        "shard": 10,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 25.18
+      },
+      {
+        "shard": 11,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 31.44
+      },
+      {
+        "shard": 12,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 28.43
+      },
+      {
+        "shard": 13,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 27.46
+      },
+      {
+        "shard": 14,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 33.98
+      },
+      {
+        "shard": 15,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 26.95
+      }
+    ]
+  },
+  {
+    "batch_id": "bridge1144_16sh_w5_M10_wo0_tsh0_ev_29_30",
+    "family": "w5_I0",
+    "M": 10,
+    "wo": 0,
+    "t_sh": 0,
+    "mode": "ev_29_30",
+    "n_exterior_states": 1144,
+    "n_shards": 16,
+    "status": "unsat",
+    "shards_unsat": 16,
+    "shards_unknown": 0,
+    "shards_sat": 0,
+    "wall_sec": 350.93,
+    "shards": [
+      {
+        "shard": 0,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 36.49
+      },
+      {
+        "shard": 1,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 37.33
+      },
+      {
+        "shard": 2,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 29.85
+      },
+      {
+        "shard": 3,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 30.37
+      },
+      {
+        "shard": 4,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 38.97
+      },
+      {
+        "shard": 5,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 38.75
+      },
+      {
+        "shard": 6,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 56.38
+      },
+      {
+        "shard": 7,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 43.15
+      },
+      {
+        "shard": 8,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 36.12
+      },
+      {
+        "shard": 9,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 27.55
+      },
+      {
+        "shard": 10,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 44.64
+      },
+      {
+        "shard": 11,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 42.04
+      },
+      {
+        "shard": 12,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 52.98
+      },
+      {
+        "shard": 13,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 44.48
+      },
+      {
+        "shard": 14,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 56.63
+      },
+      {
+        "shard": 15,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 42.23
+      }
+    ]
+  },
+  {
+    "batch_id": "bridge1144_16sh_w5_M10_wo0_tsh1_ev_29_30",
+    "family": "w5_I0",
+    "M": 10,
+    "wo": 0,
+    "t_sh": 1,
+    "mode": "ev_29_30",
+    "n_exterior_states": 1144,
+    "n_shards": 16,
+    "status": "unsat",
+    "shards_unsat": 16,
+    "shards_unknown": 0,
+    "shards_sat": 0,
+    "wall_sec": 317.15,
+    "shards": [
+      {
+        "shard": 0,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 42.94
+      },
+      {
+        "shard": 1,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 39.43
+      },
+      {
+        "shard": 2,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 35.62
+      },
+      {
+        "shard": 3,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 28.65
+      },
+      {
+        "shard": 4,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 32.53
+      },
+      {
+        "shard": 5,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 36.29
+      },
+      {
+        "shard": 6,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 30.93
+      },
+      {
+        "shard": 7,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 36.28
+      },
+      {
+        "shard": 8,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 28.17
+      },
+      {
+        "shard": 9,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 40.15
+      },
+      {
+        "shard": 10,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 35.42
+      },
+      {
+        "shard": 11,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 39.84
+      },
+      {
+        "shard": 12,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 36.2
+      },
+      {
+        "shard": 13,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 37.68
+      },
+      {
+        "shard": 14,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 35.97
+      },
+      {
+        "shard": 15,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 32.32
+      }
+    ]
+  },
+  {
+    "batch_id": "bridge1144_16sh_w5_M10_wo0_tsh2_ev_29_30",
+    "family": "w5_I0",
+    "M": 10,
+    "wo": 0,
+    "t_sh": 2,
+    "mode": "ev_29_30",
+    "n_exterior_states": 1144,
+    "n_shards": 16,
+    "status": "unsat",
+    "shards_unsat": 16,
+    "shards_unknown": 0,
+    "shards_sat": 0,
+    "wall_sec": 305.02,
+    "shards": [
+      {
+        "shard": 0,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 53.59
+      },
+      {
+        "shard": 1,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 45.46
+      },
+      {
+        "shard": 2,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 40.62
+      },
+      {
+        "shard": 3,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 44.01
+      },
+      {
+        "shard": 4,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 32.23
+      },
+      {
+        "shard": 5,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 35.94
+      },
+      {
+        "shard": 6,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 27.76
+      },
+      {
+        "shard": 7,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 39.77
+      },
+      {
+        "shard": 8,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 20.38
+      },
+      {
+        "shard": 9,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 35.07
+      },
+      {
+        "shard": 10,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 36.4
+      },
+      {
+        "shard": 11,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 32.44
+      },
+      {
+        "shard": 12,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 28.18
+      },
+      {
+        "shard": 13,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 31.11
+      },
+      {
+        "shard": 14,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 30.68
+      },
+      {
+        "shard": 15,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 23.71
+      }
+    ]
+  },
+  {
+    "batch_id": "bridge1144_16sh_w5_M10_wo0_tsh3_ev_29_30",
+    "family": "w5_I0",
+    "M": 10,
+    "wo": 0,
+    "t_sh": 3,
+    "mode": "ev_29_30",
+    "n_exterior_states": 1144,
+    "n_shards": 16,
+    "status": "unsat",
+    "shards_unsat": 16,
+    "shards_unknown": 0,
+    "shards_sat": 0,
+    "wall_sec": 253.78,
+    "shards": [
+      {
+        "shard": 0,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 33.72
+      },
+      {
+        "shard": 1,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 31.54
+      },
+      {
+        "shard": 2,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 43.51
+      },
+      {
+        "shard": 3,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 32.49
+      },
+      {
+        "shard": 4,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 27.42
+      },
+      {
+        "shard": 5,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 24.78
+      },
+      {
+        "shard": 6,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 28.83
+      },
+      {
+        "shard": 7,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 24.39
+      },
+      {
+        "shard": 8,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 24.96
+      },
+      {
+        "shard": 9,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 28.9
+      },
+      {
+        "shard": 10,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 23.96
+      },
+      {
+        "shard": 11,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 24.35
+      },
+      {
+        "shard": 12,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 27.11
+      },
+      {
+        "shard": 13,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 30.11
+      },
+      {
+        "shard": 14,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 36.44
+      },
+      {
+        "shard": 15,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 32.81
+      }
+    ]
+  },
+  {
+    "batch_id": "bridge1144_16sh_w5_M10_wo0_tsh0_ev_67",
+    "family": "w5_I0",
+    "M": 10,
+    "wo": 0,
+    "t_sh": 0,
+    "mode": "ev_67",
+    "n_exterior_states": 1144,
+    "n_shards": 16,
+    "status": "unsat",
+    "shards_unsat": 16,
+    "shards_unknown": 0,
+    "shards_sat": 0,
+    "wall_sec": 285.11,
+    "shards": [
+      {
+        "shard": 0,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 34.7
+      },
+      {
+        "shard": 1,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 32.16
+      },
+      {
+        "shard": 2,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 42.71
+      },
+      {
+        "shard": 3,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 35.12
+      },
+      {
+        "shard": 4,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 26.13
+      },
+      {
+        "shard": 5,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 35.97
+      },
+      {
+        "shard": 6,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 43.59
+      },
+      {
+        "shard": 7,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 31.02
+      },
+      {
+        "shard": 8,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 32.76
+      },
+      {
+        "shard": 9,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 29.16
+      },
+      {
+        "shard": 10,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 32.22
+      },
+      {
+        "shard": 11,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 27.14
+      },
+      {
+        "shard": 12,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 25.42
+      },
+      {
+        "shard": 13,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 43.62
+      },
+      {
+        "shard": 14,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 31.29
+      },
+      {
+        "shard": 15,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 24.68
+      }
+    ]
+  },
+  {
+    "batch_id": "bridge1144_16sh_w5_M10_wo0_tsh1_ev_67",
+    "family": "w5_I0",
+    "M": 10,
+    "wo": 0,
+    "t_sh": 1,
+    "mode": "ev_67",
+    "n_exterior_states": 1144,
+    "n_shards": 16,
+    "status": "unsat",
+    "shards_unsat": 16,
+    "shards_unknown": 0,
+    "shards_sat": 0,
+    "wall_sec": 253.59,
+    "shards": [
+      {
+        "shard": 0,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 24.67
+      },
+      {
+        "shard": 1,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 23.81
+      },
+      {
+        "shard": 2,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 29.25
+      },
+      {
+        "shard": 3,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 30.93
+      },
+      {
+        "shard": 4,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 27.58
+      },
+      {
+        "shard": 5,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 35.82
+      },
+      {
+        "shard": 6,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 29.47
+      },
+      {
+        "shard": 7,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 26.5
+      },
+      {
+        "shard": 8,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 40.12
+      },
+      {
+        "shard": 9,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 30.49
+      },
+      {
+        "shard": 10,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 27.83
+      },
+      {
+        "shard": 11,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 36.22
+      },
+      {
+        "shard": 12,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 31.98
+      },
+      {
+        "shard": 13,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 28.25
+      },
+      {
+        "shard": 14,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 33.07
+      },
+      {
+        "shard": 15,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 25.43
+      }
+    ]
+  },
+  {
+    "batch_id": "bridge1144_16sh_w5_M10_wo0_tsh2_ev_67",
+    "family": "w5_I0",
+    "M": 10,
+    "wo": 0,
+    "t_sh": 2,
+    "mode": "ev_67",
+    "n_exterior_states": 1144,
+    "n_shards": 16,
+    "status": "unsat",
+    "shards_unsat": 16,
+    "shards_unknown": 0,
+    "shards_sat": 0,
+    "wall_sec": 288.41,
+    "shards": [
+      {
+        "shard": 0,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 30.49
+      },
+      {
+        "shard": 1,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 27.36
+      },
+      {
+        "shard": 2,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 32.33
+      },
+      {
+        "shard": 3,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 28.64
+      },
+      {
+        "shard": 4,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 34.33
+      },
+      {
+        "shard": 5,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 33.14
+      },
+      {
+        "shard": 6,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 37.77
+      },
+      {
+        "shard": 7,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 37.99
+      },
+      {
+        "shard": 8,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 34.44
+      },
+      {
+        "shard": 9,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 27.57
+      },
+      {
+        "shard": 10,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 44.2
+      },
+      {
+        "shard": 11,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 39.03
+      },
+      {
+        "shard": 12,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 33.78
+      },
+      {
+        "shard": 13,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 32.15
+      },
+      {
+        "shard": 14,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 34.03
+      },
+      {
+        "shard": 15,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 36.56
+      }
+    ]
+  },
+  {
+    "batch_id": "bridge1144_16sh_w5_M10_wo0_tsh3_ev_67",
+    "family": "w5_I0",
+    "M": 10,
+    "wo": 0,
+    "t_sh": 3,
+    "mode": "ev_67",
+    "n_exterior_states": 1144,
+    "n_shards": 16,
+    "status": "unsat",
+    "shards_unsat": 16,
+    "shards_unknown": 0,
+    "shards_sat": 0,
+    "wall_sec": 311.31,
+    "shards": [
+      {
+        "shard": 0,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 39.99
+      },
+      {
+        "shard": 1,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 34.64
+      },
+      {
+        "shard": 2,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 41.54
+      },
+      {
+        "shard": 3,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 33.12
+      },
+      {
+        "shard": 4,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 24.26
+      },
+      {
+        "shard": 5,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 26.38
+      },
+      {
+        "shard": 6,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 33.79
+      },
+      {
+        "shard": 7,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 30.84
+      },
+      {
+        "shard": 8,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 24.1
+      },
+      {
+        "shard": 9,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 52.4
+      },
+      {
+        "shard": 10,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 58.49
+      },
+      {
+        "shard": 11,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 49.64
+      },
+      {
+        "shard": 12,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 34.77
+      },
+      {
+        "shard": 13,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 34.21
+      },
+      {
+        "shard": 14,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 28.55
+      },
+      {
+        "shard": 15,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 26.84
+      }
+    ]
+  },
+  {
+    "batch_id": "bridge1144_16sh_w5_M10_wo0_tsh0_ev_56",
+    "family": "w5_I0",
+    "M": 10,
+    "wo": 0,
+    "t_sh": 0,
+    "mode": "ev_56",
+    "n_exterior_states": 1144,
+    "n_shards": 16,
+    "status": "unsat",
+    "shards_unsat": 16,
+    "shards_unknown": 0,
+    "shards_sat": 0,
+    "wall_sec": 322.54,
+    "shards": [
+      {
+        "shard": 0,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 43.59
+      },
+      {
+        "shard": 1,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 47.72
+      },
+      {
+        "shard": 2,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 35.6
+      },
+      {
+        "shard": 3,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 37.46
+      },
+      {
+        "shard": 4,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 28.36
+      },
+      {
+        "shard": 5,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 40.56
+      },
+      {
+        "shard": 6,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 32.74
+      },
+      {
+        "shard": 7,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 35.3
+      },
+      {
+        "shard": 8,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 31.27
+      },
+      {
+        "shard": 9,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 32.31
+      },
+      {
+        "shard": 10,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 37.14
+      },
+      {
+        "shard": 11,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 38.95
+      },
+      {
+        "shard": 12,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 28.24
+      },
+      {
+        "shard": 13,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 45.0
+      },
+      {
+        "shard": 14,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 28.57
+      },
+      {
+        "shard": 15,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 39.03
+      }
+    ]
+  },
+  {
+    "batch_id": "bridge1144_16sh_w5_M10_wo0_tsh1_ev_56",
+    "family": "w5_I0",
+    "M": 10,
+    "wo": 0,
+    "t_sh": 1,
+    "mode": "ev_56",
+    "n_exterior_states": 1144,
+    "n_shards": 16,
+    "status": "unsat",
+    "shards_unsat": 16,
+    "shards_unknown": 0,
+    "shards_sat": 0,
+    "wall_sec": 342.87,
+    "shards": [
+      {
+        "shard": 0,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 45.82
+      },
+      {
+        "shard": 1,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 48.64
+      },
+      {
+        "shard": 2,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 40.2
+      },
+      {
+        "shard": 3,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 33.41
+      },
+      {
+        "shard": 4,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 45.54
+      },
+      {
+        "shard": 5,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 44.76
+      },
+      {
+        "shard": 6,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 39.23
+      },
+      {
+        "shard": 7,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 36.18
+      },
+      {
+        "shard": 8,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 32.32
+      },
+      {
+        "shard": 9,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 37.37
+      },
+      {
+        "shard": 10,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 38.11
+      },
+      {
+        "shard": 11,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 34.86
+      },
+      {
+        "shard": 12,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 25.87
+      },
+      {
+        "shard": 13,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 33.95
+      },
+      {
+        "shard": 14,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 43.67
+      },
+      {
+        "shard": 15,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 49.8
+      }
+    ]
+  },
+  {
+    "batch_id": "bridge1144_16sh_w5_M10_wo0_tsh2_ev_56",
+    "family": "w5_I0",
+    "M": 10,
+    "wo": 0,
+    "t_sh": 2,
+    "mode": "ev_56",
+    "n_exterior_states": 1144,
+    "n_shards": 16,
+    "status": "unsat",
+    "shards_unsat": 16,
+    "shards_unknown": 0,
+    "shards_sat": 0,
+    "wall_sec": 394.1,
+    "shards": [
+      {
+        "shard": 0,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 44.44
+      },
+      {
+        "shard": 1,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 35.89
+      },
+      {
+        "shard": 2,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 38.16
+      },
+      {
+        "shard": 3,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 36.43
+      },
+      {
+        "shard": 4,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 44.38
+      },
+      {
+        "shard": 5,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 37.66
+      },
+      {
+        "shard": 6,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 65.4
+      },
+      {
+        "shard": 7,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 27.7
+      },
+      {
+        "shard": 8,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 60.36
+      },
+      {
+        "shard": 9,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 54.2
+      },
+      {
+        "shard": 10,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 47.86
+      },
+      {
+        "shard": 11,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 59.28
+      },
+      {
+        "shard": 12,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 45.44
+      },
+      {
+        "shard": 13,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 37.56
+      },
+      {
+        "shard": 14,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 43.73
+      },
+      {
+        "shard": 15,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 40.34
+      }
+    ]
+  },
+  {
+    "batch_id": "bridge1144_16sh_w5_M10_wo0_tsh3_ev_56",
+    "family": "w5_I0",
+    "M": 10,
+    "wo": 0,
+    "t_sh": 3,
+    "mode": "ev_56",
+    "n_exterior_states": 1144,
+    "n_shards": 16,
+    "status": "unsat",
+    "shards_unsat": 16,
+    "shards_unknown": 0,
+    "shards_sat": 0,
+    "wall_sec": 369.72,
+    "shards": [
+      {
+        "shard": 0,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 52.04
+      },
+      {
+        "shard": 1,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 39.93
+      },
+      {
+        "shard": 2,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 28.98
+      },
+      {
+        "shard": 3,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 43.8
+      },
+      {
+        "shard": 4,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 49.44
+      },
+      {
+        "shard": 5,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 36.37
+      },
+      {
+        "shard": 6,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 54.7
+      },
+      {
+        "shard": 7,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 57.58
+      },
+      {
+        "shard": 8,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 41.64
+      },
+      {
+        "shard": 9,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 61.09
+      },
+      {
+        "shard": 10,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 33.44
+      },
+      {
+        "shard": 11,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 31.08
+      },
+      {
+        "shard": 12,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 38.03
+      },
+      {
+        "shard": 13,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 40.02
+      },
+      {
+        "shard": 14,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 50.19
+      },
+      {
+        "shard": 15,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 30.98
+      }
+    ]
+  },
+  {
+    "batch_id": "bridge1144_16sh_w5_M10_wo0_tsh0_ev_29_31",
+    "family": "w5_I0",
+    "M": 10,
+    "wo": 0,
+    "t_sh": 0,
+    "mode": "ev_29_31",
+    "n_exterior_states": 1144,
+    "n_shards": 16,
+    "status": "unsat",
+    "shards_unsat": 16,
+    "shards_unknown": 0,
+    "shards_sat": 0,
+    "wall_sec": 294.35,
+    "shards": [
+      {
+        "shard": 0,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 39.87
+      },
+      {
+        "shard": 1,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 38.34
+      },
+      {
+        "shard": 2,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 28.18
+      },
+      {
+        "shard": 3,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 27.28
+      },
+      {
+        "shard": 4,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 31.23
+      },
+      {
+        "shard": 5,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 24.6
+      },
+      {
+        "shard": 6,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 48.18
+      },
+      {
+        "shard": 7,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 47.88
+      },
+      {
+        "shard": 8,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 26.73
+      },
+      {
+        "shard": 9,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 36.11
+      },
+      {
+        "shard": 10,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 34.94
+      },
+      {
+        "shard": 11,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 35.12
+      },
+      {
+        "shard": 12,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 31.0
+      },
+      {
+        "shard": 13,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 37.1
+      },
+      {
+        "shard": 14,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 29.89
+      },
+      {
+        "shard": 15,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 25.38
+      }
+    ]
+  },
+  {
+    "batch_id": "bridge1144_16sh_w5_M10_wo0_tsh1_ev_29_31",
+    "family": "w5_I0",
+    "M": 10,
+    "wo": 0,
+    "t_sh": 1,
+    "mode": "ev_29_31",
+    "n_exterior_states": 1144,
+    "n_shards": 16,
+    "status": "unsat",
+    "shards_unsat": 16,
+    "shards_unknown": 0,
+    "shards_sat": 0,
+    "wall_sec": 301.12,
+    "shards": [
+      {
+        "shard": 0,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 35.04
+      },
+      {
+        "shard": 1,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 43.12
+      },
+      {
+        "shard": 2,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 43.62
+      },
+      {
+        "shard": 3,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 45.59
+      },
+      {
+        "shard": 4,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 34.52
+      },
+      {
+        "shard": 5,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 30.7
+      },
+      {
+        "shard": 6,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 28.33
+      },
+      {
+        "shard": 7,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 34.59
+      },
+      {
+        "shard": 8,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 33.79
+      },
+      {
+        "shard": 9,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 33.86
+      },
+      {
+        "shard": 10,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 33.18
+      },
+      {
+        "shard": 11,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 30.12
+      },
+      {
+        "shard": 12,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 30.29
+      },
+      {
+        "shard": 13,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 38.67
+      },
+      {
+        "shard": 14,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 28.79
+      },
+      {
+        "shard": 15,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 25.75
+      }
+    ]
+  },
+  {
+    "batch_id": "bridge1144_16sh_w5_M10_wo0_tsh2_ev_29_31",
+    "family": "w5_I0",
+    "M": 10,
+    "wo": 0,
+    "t_sh": 2,
+    "mode": "ev_29_31",
+    "n_exterior_states": 1144,
+    "n_shards": 16,
+    "status": "unsat",
+    "shards_unsat": 16,
+    "shards_unknown": 0,
+    "shards_sat": 0,
+    "wall_sec": 295.19,
+    "shards": [
+      {
+        "shard": 0,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 33.01
+      },
+      {
+        "shard": 1,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 25.41
+      },
+      {
+        "shard": 2,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 31.97
+      },
+      {
+        "shard": 3,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 32.77
+      },
+      {
+        "shard": 4,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 30.0
+      },
+      {
+        "shard": 5,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 39.3
+      },
+      {
+        "shard": 6,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 40.06
+      },
+      {
+        "shard": 7,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 44.51
+      },
+      {
+        "shard": 8,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 45.12
+      },
+      {
+        "shard": 9,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 38.45
+      },
+      {
+        "shard": 10,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 39.44
+      },
+      {
+        "shard": 11,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 32.57
+      },
+      {
+        "shard": 12,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 35.11
+      },
+      {
+        "shard": 13,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 33.03
+      },
+      {
+        "shard": 14,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 30.54
+      },
+      {
+        "shard": 15,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 26.78
+      }
+    ]
+  },
+  {
+    "batch_id": "bridge1144_16sh_w5_M10_wo0_tsh3_ev_29_31",
+    "family": "w5_I0",
+    "M": 10,
+    "wo": 0,
+    "t_sh": 3,
+    "mode": "ev_29_31",
+    "n_exterior_states": 1144,
+    "n_shards": 16,
+    "status": "unsat",
+    "shards_unsat": 16,
+    "shards_unknown": 0,
+    "shards_sat": 0,
+    "wall_sec": 384.43,
+    "shards": [
+      {
+        "shard": 0,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 40.25
+      },
+      {
+        "shard": 1,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 46.03
+      },
+      {
+        "shard": 2,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 50.39
+      },
+      {
+        "shard": 3,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 45.28
+      },
+      {
+        "shard": 4,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 48.4
+      },
+      {
+        "shard": 5,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 44.13
+      },
+      {
+        "shard": 6,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 41.73
+      },
+      {
+        "shard": 7,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 37.1
+      },
+      {
+        "shard": 8,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 54.54
+      },
+      {
+        "shard": 9,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 56.19
+      },
+      {
+        "shard": 10,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 49.4
+      },
+      {
+        "shard": 11,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 51.66
+      },
+      {
+        "shard": 12,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 42.9
+      },
+      {
+        "shard": 13,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 35.87
+      },
+      {
+        "shard": 14,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 41.1
+      },
+      {
+        "shard": 15,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 39.75
+      }
+    ]
+  },
+  {
+    "batch_id": "bridge1144_16sh_w5_M10_wo0_tsh0_ev_30_31",
+    "family": "w5_I0",
+    "M": 10,
+    "wo": 0,
+    "t_sh": 0,
+    "mode": "ev_30_31",
+    "n_exterior_states": 1144,
+    "n_shards": 16,
+    "status": "unsat",
+    "shards_unsat": 16,
+    "shards_unknown": 0,
+    "shards_sat": 0,
+    "wall_sec": 335.59,
+    "shards": [
+      {
+        "shard": 0,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 39.52
+      },
+      {
+        "shard": 1,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 41.45
+      },
+      {
+        "shard": 2,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 39.39
+      },
+      {
+        "shard": 3,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 40.9
+      },
+      {
+        "shard": 4,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 34.4
+      },
+      {
+        "shard": 5,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 43.24
+      },
+      {
+        "shard": 6,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 38.32
+      },
+      {
+        "shard": 7,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 40.36
+      },
+      {
+        "shard": 8,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 41.62
+      },
+      {
+        "shard": 9,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 48.85
+      },
+      {
+        "shard": 10,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 41.62
+      },
+      {
+        "shard": 11,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 33.0
+      },
+      {
+        "shard": 12,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 30.52
+      },
+      {
+        "shard": 13,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 41.79
+      },
+      {
+        "shard": 14,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 41.16
+      },
+      {
+        "shard": 15,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 30.62
+      }
+    ]
+  },
+  {
+    "batch_id": "bridge1144_16sh_w5_M10_wo0_tsh1_ev_30_31",
+    "family": "w5_I0",
+    "M": 10,
+    "wo": 0,
+    "t_sh": 1,
+    "mode": "ev_30_31",
+    "n_exterior_states": 1144,
+    "n_shards": 16,
+    "status": "unsat",
+    "shards_unsat": 16,
+    "shards_unknown": 0,
+    "shards_sat": 0,
+    "wall_sec": 323.9,
+    "shards": [
+      {
+        "shard": 0,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 32.14
+      },
+      {
+        "shard": 1,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 43.41
+      },
+      {
+        "shard": 2,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 47.28
+      },
+      {
+        "shard": 3,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 42.68
+      },
+      {
+        "shard": 4,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 30.85
+      },
+      {
+        "shard": 5,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 39.49
+      },
+      {
+        "shard": 6,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 35.1
+      },
+      {
+        "shard": 7,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 37.97
+      },
+      {
+        "shard": 8,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 35.53
+      },
+      {
+        "shard": 9,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 36.86
+      },
+      {
+        "shard": 10,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 32.93
+      },
+      {
+        "shard": 11,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 30.95
+      },
+      {
+        "shard": 12,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 33.79
+      },
+      {
+        "shard": 13,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 37.74
+      },
+      {
+        "shard": 14,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 41.78
+      },
+      {
+        "shard": 15,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 37.52
+      }
+    ]
+  },
+  {
+    "batch_id": "bridge1144_16sh_w5_M10_wo0_tsh2_ev_30_31",
+    "family": "w5_I0",
+    "M": 10,
+    "wo": 0,
+    "t_sh": 2,
+    "mode": "ev_30_31",
+    "n_exterior_states": 1144,
+    "n_shards": 16,
+    "status": "unsat",
+    "shards_unsat": 16,
+    "shards_unknown": 0,
+    "shards_sat": 0,
+    "wall_sec": 368.13,
+    "shards": [
+      {
+        "shard": 0,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 33.42
+      },
+      {
+        "shard": 1,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 36.14
+      },
+      {
+        "shard": 2,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 40.25
+      },
+      {
+        "shard": 3,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 34.44
+      },
+      {
+        "shard": 4,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 53.49
+      },
+      {
+        "shard": 5,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 46.06
+      },
+      {
+        "shard": 6,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 48.74
+      },
+      {
+        "shard": 7,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 40.26
+      },
+      {
+        "shard": 8,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 43.43
+      },
+      {
+        "shard": 9,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 46.58
+      },
+      {
+        "shard": 10,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 36.27
+      },
+      {
+        "shard": 11,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 43.74
+      },
+      {
+        "shard": 12,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 56.08
+      },
+      {
+        "shard": 13,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 47.43
+      },
+      {
+        "shard": 14,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 44.22
+      },
+      {
+        "shard": 15,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 45.62
+      }
+    ]
+  },
+  {
+    "batch_id": "bridge1144_16sh_w5_M10_wo0_tsh3_ev_30_31",
+    "family": "w5_I0",
+    "M": 10,
+    "wo": 0,
+    "t_sh": 3,
+    "mode": "ev_30_31",
+    "n_exterior_states": 1144,
+    "n_shards": 16,
+    "status": "unsat",
+    "shards_unsat": 16,
+    "shards_unknown": 0,
+    "shards_sat": 0,
+    "wall_sec": 352.29,
+    "shards": [
+      {
+        "shard": 0,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 35.3
+      },
+      {
+        "shard": 1,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 49.1
+      },
+      {
+        "shard": 2,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 53.41
+      },
+      {
+        "shard": 3,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 56.44
+      },
+      {
+        "shard": 4,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 33.12
+      },
+      {
+        "shard": 5,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 36.75
+      },
+      {
+        "shard": 6,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 37.36
+      },
+      {
+        "shard": 7,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 36.13
+      },
+      {
+        "shard": 8,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 44.05
+      },
+      {
+        "shard": 9,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 44.6
+      },
+      {
+        "shard": 10,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 30.5
+      },
+      {
+        "shard": 11,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 35.7
+      },
+      {
+        "shard": 12,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 43.71
+      },
+      {
+        "shard": 13,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 44.33
+      },
+      {
+        "shard": 14,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 35.68
+      },
+      {
+        "shard": 15,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 32.21
+      }
+    ]
+  },
+  {
+    "batch_id": "bridge1144_16sh_w5_M10_wo0_tsh0_ev_57",
+    "family": "w5_I0",
+    "M": 10,
+    "wo": 0,
+    "t_sh": 0,
+    "mode": "ev_57",
+    "n_exterior_states": 1144,
+    "n_shards": 16,
+    "status": "unsat",
+    "shards_unsat": 16,
+    "shards_unknown": 0,
+    "shards_sat": 0,
+    "wall_sec": 648.22,
+    "shards": [
+      {
+        "shard": 0,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 64.88
+      },
+      {
+        "shard": 1,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 52.42
+      },
+      {
+        "shard": 2,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 43.94
+      },
+      {
+        "shard": 3,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 59.5
+      },
+      {
+        "shard": 4,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 66.54
+      },
+      {
+        "shard": 5,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 67.69
+      },
+      {
+        "shard": 6,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 77.26
+      },
+      {
+        "shard": 7,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 111.86
+      },
+      {
+        "shard": 8,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 82.79
+      },
+      {
+        "shard": 9,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 81.68
+      },
+      {
+        "shard": 10,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 76.47
+      },
+      {
+        "shard": 11,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 99.41
+      },
+      {
+        "shard": 12,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 79.33
+      },
+      {
+        "shard": 13,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 79.06
+      },
+      {
+        "shard": 14,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 82.54
+      },
+      {
+        "shard": 15,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 73.8
+      }
+    ]
+  },
+  {
+    "batch_id": "bridge1144_16sh_w5_M10_wo0_tsh1_ev_57",
+    "family": "w5_I0",
+    "M": 10,
+    "wo": 0,
+    "t_sh": 1,
+    "mode": "ev_57",
+    "n_exterior_states": 1144,
+    "n_shards": 16,
+    "status": "unsat",
+    "shards_unsat": 16,
+    "shards_unknown": 0,
+    "shards_sat": 0,
+    "wall_sec": 589.87,
+    "shards": [
+      {
+        "shard": 0,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 91.51
+      },
+      {
+        "shard": 1,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 64.75
+      },
+      {
+        "shard": 2,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 87.74
+      },
+      {
+        "shard": 3,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 80.89
+      },
+      {
+        "shard": 4,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 50.18
+      },
+      {
+        "shard": 5,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 67.52
+      },
+      {
+        "shard": 6,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 60.4
+      },
+      {
+        "shard": 7,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 35.68
+      },
+      {
+        "shard": 8,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 63.81
+      },
+      {
+        "shard": 9,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 59.14
+      },
+      {
+        "shard": 10,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 74.59
+      },
+      {
+        "shard": 11,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 69.38
+      },
+      {
+        "shard": 12,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 67.23
+      },
+      {
+        "shard": 13,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 77.95
+      },
+      {
+        "shard": 14,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 104.35
+      },
+      {
+        "shard": 15,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 90.97
+      }
+    ]
+  },
+  {
+    "batch_id": "bridge1144_16sh_w5_M10_wo0_tsh2_ev_57",
+    "family": "w5_I0",
+    "M": 10,
+    "wo": 0,
+    "t_sh": 2,
+    "mode": "ev_57",
+    "n_exterior_states": 1144,
+    "n_shards": 16,
+    "status": "unsat",
+    "shards_unsat": 16,
+    "shards_unknown": 0,
+    "shards_sat": 0,
+    "wall_sec": 599.85,
+    "shards": [
+      {
+        "shard": 0,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 78.02
+      },
+      {
+        "shard": 1,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 62.8
+      },
+      {
+        "shard": 2,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 64.53
+      },
+      {
+        "shard": 3,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 64.59
+      },
+      {
+        "shard": 4,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 76.09
+      },
+      {
+        "shard": 5,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 64.25
+      },
+      {
+        "shard": 6,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 65.8
+      },
+      {
+        "shard": 7,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 73.65
+      },
+      {
+        "shard": 8,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 80.96
+      },
+      {
+        "shard": 9,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 48.36
+      },
+      {
+        "shard": 10,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 66.56
+      },
+      {
+        "shard": 11,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 67.64
+      },
+      {
+        "shard": 12,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 67.5
+      },
+      {
+        "shard": 13,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 96.99
+      },
+      {
+        "shard": 14,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 67.55
+      },
+      {
+        "shard": 15,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 64.85
+      }
+    ]
+  },
+  {
+    "batch_id": "bridge1144_16sh_w5_M10_wo0_tsh3_ev_57",
+    "family": "w5_I0",
+    "M": 10,
+    "wo": 0,
+    "t_sh": 3,
+    "mode": "ev_57",
+    "n_exterior_states": 1144,
+    "n_shards": 16,
+    "status": "unsat",
+    "shards_unsat": 16,
+    "shards_unknown": 0,
+    "shards_sat": 0,
+    "wall_sec": 705.27,
+    "shards": [
+      {
+        "shard": 0,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 110.46
+      },
+      {
+        "shard": 1,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 65.29
+      },
+      {
+        "shard": 2,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 68.28
+      },
+      {
+        "shard": 3,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 102.41
+      },
+      {
+        "shard": 4,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 70.62
+      },
+      {
+        "shard": 5,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 105.29
+      },
+      {
+        "shard": 6,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 109.33
+      },
+      {
+        "shard": 7,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 75.32
+      },
+      {
+        "shard": 8,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 62.66
+      },
+      {
+        "shard": 9,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 74.2
+      },
+      {
+        "shard": 10,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 62.92
+      },
+      {
+        "shard": 11,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 98.56
+      },
+      {
+        "shard": 12,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 91.82
+      },
+      {
+        "shard": 13,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 101.19
+      },
+      {
+        "shard": 14,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 68.81
+      },
+      {
+        "shard": 15,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 71.97
+      }
+    ]
+  }
+]

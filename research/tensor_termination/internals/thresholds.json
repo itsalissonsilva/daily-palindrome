@@ -1,0 +1,46 @@
+{
+  "examples": {
+    "M": [
+      {
+        "largest_hitting_start": null,
+        "least_survivor": null
+      },
+      {
+        "largest_hitting_start": null,
+        "least_survivor": null
+      },
+      {
+        "largest_hitting_start": null,
+        "least_survivor": null
+      },
+      {
+        "largest_hitting_start": null,
+        "least_survivor": null
+      }
+    ],
+    "N": [
+      {
+        "largest_hitting_start": null,
+        "least_survivor": 17
+      },
+      {
+        "largest_hitting_start": null,
+        "least_survivor": 14
+      },
+      {
+        "largest_hitting_start": null,
+        "least_survivor": 16
+      },
+      {
+        "largest_hitting_start": null,
+        "least_survivor": 1
+      }
+    ]
+  },
+  "oriented_counts": {
+    "expanding": 1664,
+    "neutral": 224,
+    "strict": 5152
+  },
+  "threshold_checks": 2368
+}

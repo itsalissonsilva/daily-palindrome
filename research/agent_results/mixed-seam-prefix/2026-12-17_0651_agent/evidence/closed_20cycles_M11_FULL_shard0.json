@@ -1,0 +1,39 @@
+{
+  "batch_id": "20CYC_4W_CLOSE_w5_M11_wo0_tsh0_FULL_UNRESTRICTED_shard0",
+  "family": "w5_I0",
+  "M": 11,
+  "wo": 0,
+  "t_sh": 0,
+  "mode": "FULL_UNRESTRICTED",
+  "parent_shard": 0,
+  "n_states": 20,
+  "n_subshards": 4,
+  "status": "unsat",
+  "wall_sec": 406.66,
+  "subshards": [
+    {
+      "subshard": 0,
+      "n_states": 5,
+      "status": "unsat",
+      "sec": 100.73
+    },
+    {
+      "subshard": 1,
+      "n_states": 5,
+      "status": "unsat",
+      "sec": 103.2
+    },
+    {
+      "subshard": 2,
+      "n_states": 5,
+      "status": "unsat",
+      "sec": 109.22
+    },
+    {
+      "subshard": 3,
+      "n_states": 5,
+      "status": "unsat",
+      "sec": 84.26
+    }
+  ]
+}

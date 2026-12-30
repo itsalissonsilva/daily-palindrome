@@ -27,17 +27,29 @@ STATE_FILE = os.path.join(PROJECT_ROOT, "pm_state.json")
 LOG_FILE = os.path.join(LOGS_DIR, "research_log.jsonl")
 
 
-def publish_weekly_outlook_if_due(pm, chronicler, force: bool = False):
+def publish_weekly_outlook_if_due(
+    pm, chronicler, force: bool = False, publication_date: str = None
+):
     """Publish one date-keyed Research Manager outlook on Sundays."""
-    now = datetime.now()
-    if not force and now.weekday() != 6:
+    publication_day = (
+        datetime.strptime(publication_date, "%Y-%m-%d")
+        if publication_date
+        else datetime.now()
+    )
+    if not force and publication_day.weekday() != 6:
+        return None
+    outlook_path = os.path.join(
+        chronicler.dispatches_dir,
+        f"weekly_outlook_{publication_day.strftime('%Y-%m-%d')}.md",
+    )
+    if not force and os.path.exists(outlook_path):
         return None
     return chronicler.publish_weekly_outlook(
         pm.build_weekly_outlook(),
-        publication_date=now.strftime("%Y-%m-%d"),
+        publication_date=publication_day.strftime("%Y-%m-%d"),
     )
 
-def run_cycle():
+def run_cycle(publication_date: str = None):
     """Execute one gated research cycle."""
     print("=" * 70)
     print("   AUTONOMOUS NUMBER THEORY RESEARCH COLLECTIVE")
@@ -49,6 +61,12 @@ def run_cycle():
     strategist = ProofStrategist()
     formalizer = Formalizer(FORMAL_DIR)
     chronicler = Chronicler(DISPATCHES_DIR, LOG_FILE)
+
+    outlook_path = publish_weekly_outlook_if_due(
+        pm, chronicler, publication_date=publication_date
+    )
+    if outlook_path:
+        print(f"[OK] [Research Manager Agent] Weekly Research Outlook published to:\n    {outlook_path}")
 
     current_cycle = pm.state.get("current_cycle", 1)
     theme = pm.state.get("theme", "Palindromic Number Theory")
@@ -75,9 +93,6 @@ def run_cycle():
     candidates = pm.get_low_hanging_fruit()
     if not candidates:
         print("[Research Manager Agent] No actionable work. Deferred and failed items require explicit activation or retry.")
-        outlook_path = publish_weekly_outlook_if_due(pm, chronicler)
-        if outlook_path:
-            print(f"[OK] [Research Manager Agent] Weekly Research Outlook published to:\n    {outlook_path}")
         return "NO_ACTIONABLE_WORK"
     print(f"Found {len(candidates)} actionable candidate tasks ready for exploration.")
 
@@ -152,6 +167,22 @@ def run_cycle():
             )
             pm.mark_item(item_id, failure_status, verif_res)
 
+    # A failed gate is a recorded research attempt, not a publishable volume.
+    if len(certified_lemmas) != len(candidates):
+        pm.record_cycle({
+            "cycle": current_cycle,
+            "run_id": run_id,
+            "started_at": started_at,
+            "completed_at": datetime.now(timezone.utc).isoformat(),
+            "certified_items": [item["id"] for item in certified_lemmas],
+            "empirical_tests": len(empirical_records),
+            "article": None,
+            "publication_status": "WITHHELD_VERIFICATION_FAILED",
+        })
+        pm.increment_cycle()
+        print("[!] Verification failed; no volume was published.")
+        return False
+
     # Step 3: Evening Publication & Synthesis
     print("\n[Chronicler Agent] Compiling Daily Research Dispatch and Telemetry...")
     
@@ -178,7 +209,8 @@ def run_cycle():
         certified_lemmas=certified_lemmas,
         empirical_results=empirical_records,
         open_conjectures=open_conjectures,
-        lead_theorem_code=lead_code
+        lead_theorem_code=lead_code,
+        publication_date=publication_date,
     )
 
     print(f"[OK] [Chronicler Agent] Daily Article published to:\n    {article_path}")
@@ -194,10 +226,6 @@ def run_cycle():
         "article": os.path.basename(article_path),
     })
     pm.increment_cycle()
-
-    outlook_path = publish_weekly_outlook_if_due(pm, chronicler)
-    if outlook_path:
-        print(f"[OK] [Research Manager Agent] Weekly Research Outlook published to:\n    {outlook_path}")
 
     # Sync web blog
     chronicler.sync_site_index()
@@ -241,6 +269,7 @@ def serve_blog(port: int = 8000, host: str = "127.0.0.1"):
     """Starts a local HTTP server to view the research articles blog."""
     import http.server
     import socketserver
+    from urllib.parse import urlsplit
     
     # Sync latest dispatches before serving
     chronicler = Chronicler(DISPATCHES_DIR, LOG_FILE)
@@ -251,6 +280,18 @@ def serve_blog(port: int = 8000, host: str = "127.0.0.1"):
     class Handler(http.server.SimpleHTTPRequestHandler):
         def __init__(self, *args, **kwargs):
             super().__init__(*args, directory=site_dir, **kwargs)
+
+        def _route_spa_page(self):
+            if urlsplit(self.path).path.rstrip("/") == "/blackboard":
+                self.path = "/blackboard/index.html"
+
+        def do_GET(self):
+            self._route_spa_page()
+            super().do_GET()
+
+        def do_HEAD(self):
+            self._route_spa_page()
+            super().do_HEAD()
 
     print("=" * 70)
     print("   RESEARCH COLLECTIVE : LOCAL RESEARCH BLOG VIEWER")
@@ -304,6 +345,11 @@ def audit_certificates() -> bool:
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Number Theory Research Collective")
     parser.add_argument("--run-cycle", action="store_true", help="Execute one research cycle")
+    parser.add_argument(
+        "--publication-date",
+        metavar="YYYY-MM-DD",
+        help="Date to record for a cycle or weekly publication backfill",
+    )
     parser.add_argument("--continuous", action="store_true", help="Run continuously until interrupted or limits reached")
     parser.add_argument("--interval", type=int, default=15, help="Delay in seconds between continuous cycles (default: 15)")
     parser.add_argument("--max-cycles", type=int, default=None, help="Maximum number of cycles to execute before stopping")
@@ -316,6 +362,12 @@ if __name__ == "__main__":
     parser.add_argument("--port", type=int, default=8000, help="Port for the blog server (default: 8000)")
     parser.add_argument("--host", default="127.0.0.1", help="Blog bind host (default: 127.0.0.1)")
     args = parser.parse_args()
+
+    if args.publication_date:
+        try:
+            datetime.strptime(args.publication_date, "%Y-%m-%d")
+        except ValueError as exc:
+            parser.error(f"invalid --publication-date: {exc}")
 
     if args.activate:
         ProjectManager(STATE_FILE).activate_item(args.activate)
@@ -334,9 +386,11 @@ if __name__ == "__main__":
     elif args.weekly_outlook:
         manager = ProjectManager(STATE_FILE)
         publisher = Chronicler(DISPATCHES_DIR, LOG_FILE)
-        path = publish_weekly_outlook_if_due(manager, publisher, force=True)
+        path = publish_weekly_outlook_if_due(
+            manager, publisher, force=True, publication_date=args.publication_date
+        )
         print(f"Weekly Research Outlook published to: {path}")
     elif args.run_cycle:
-        run_cycle()
+        run_cycle(publication_date=args.publication_date)
     else:
         parser.print_help()

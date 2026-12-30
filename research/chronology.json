@@ -1,0 +1,439 @@
+[
+  {
+    "id": "note-09-22-1",
+    "date": "2026-09-22",
+    "title": "From digit reversal to divisibility by eleven",
+    "tag": "Archive guide",
+    "summary": "The first volumes fix the digit convention and prove divisibility by 11 for palindromes of even decimal width. In two digits the argument is immediate. A repeated nonzero digit d gives the number 11d, so 11 is the only two-digit decimal palindromic prime.",
+    "sources": [],
+    "volumes": [
+      1,
+      3,
+      4
+    ]
+  },
+  {
+    "id": "note-09-26-1",
+    "date": "2026-09-26",
+    "title": "Why counting requires an inverse",
+    "tag": "Archive guide",
+    "summary": "A three-digit palindrome in base b has the form aba, with a nonzero. The leading and middle digits can be recovered from the integer, so different choices cannot collide. The same question of recovering an input from a shorter record reappears in December for words of carry events.",
+    "sources": [],
+    "volumes": [
+      8,
+      9,
+      10
+    ]
+  },
+  {
+    "id": "note-10-17-1",
+    "date": "2026-10-17",
+    "title": "Counting palindromes by their independent digits",
+    "tag": "Archive guide",
+    "summary": "Four digits require two choices and five digits require three. In decimal, choosing the first three digits of a six-digit palindrome fixes all six positions, giving 9 × 10 × 10 = 900 possibilities. Each of the 900 integers is divisible by 11.",
+    "sources": [],
+    "volumes": [
+      15,
+      20,
+      27
+    ]
+  },
+  {
+    "id": "note-11-29-1",
+    "date": "2026-11-29",
+    "title": "Fixing some digits and counting the rest",
+    "tag": "Archive guide",
+    "summary": "The counting problems then imposed conditions on selected positions. In a six-digit palindrome the outer pair, inner pair and middle pair determine the value. Fixing the leading and middle digits in decimal leaves ten choices for the inner pair.",
+    "sources": [],
+    "volumes": [
+      50,
+      56,
+      64,
+      70
+    ]
+  },
+  {
+    "id": "note-12-14-1",
+    "date": "2026-12-14",
+    "title": "The first four digits of a possible palindrome",
+    "tag": "Deduction",
+    "summary": "Reverse and add sends an integer to the sum of the integer and its digit reversal. Starting from 196, I asked what a palindrome reached after a positive number of additions could look like. If it begins with 11de, then d can exceed e by at most one. This excludes 36 four-digit prefixes, including 1120 and 1197. A prefix that passes this test may still be unreachable.",
+    "sources": [
+      "LYC_001_007",
+      "LYCHREL_LITERATURE",
+      "PARTIAL_REVIEW_2026-12-14"
+    ],
+    "volumes": []
+  },
+  {
+    "id": "note-12-14-2",
+    "date": "2026-12-14",
+    "title": "The seven-digit boundary",
+    "tag": "Archive guide",
+    "summary": "The seven-digit constructor has three mirrored pairs and a single central digit. The December volumes check its endpoint digits and successive lower bounds. The later work on reverse and add uses the same division into pairs and a possible center, but an addition can change the width.",
+    "sources": [],
+    "volumes": [
+      74,
+      79,
+      85
+    ]
+  },
+  {
+    "id": "note-12-15-1",
+    "date": "2026-12-15",
+    "title": "Testing a proposed energy bound against 196",
+    "tag": "Counterexample",
+    "summary": "I pair each digit with the one at the same distance from the other end, counting the central digit twice. I call the input free when every pair sum is below ten. A free input gives a palindrome on the next addition. The energy argument would exclude free inputs if the proposed inequality persisted, but a strict quadratic bound used in that argument fails on the actual orbit at step 406.",
+    "sources": [
+      "FOURIER_196_2026-12-15",
+      "ENERGY_PERSISTENCE",
+      "LYC_011_014",
+      "LYC_015_018",
+      "LYC_019_021",
+      "LYC_022_025"
+    ],
+    "volumes": [
+      86
+    ]
+  },
+  {
+    "id": "note-12-15-2",
+    "date": "2026-12-15",
+    "title": "Which carry records lose information?",
+    "tag": "Obstruction",
+    "summary": "Two successive carry sequences and the counts of exterior sums can agree with the orbit while permitting a different continuation. I therefore looked for substitutions that preserve a proposed record and lead to a free row. Such a substitution excludes a certificate that treats the two rows as interchangeable. It does not imply that 196 itself reaches the substitute.",
+    "sources": [
+      "LYC_026_030",
+      "LYC_031_035",
+      "JOINT_WINDOW",
+      "LYC_036_040",
+      "LYC_041_045",
+      "REDIRECT_2026_12_15"
+    ],
+    "volumes": [
+      87
+    ]
+  },
+  {
+    "id": "note-12-15-3",
+    "date": "2026-12-15",
+    "title": "Working backwards from a free row",
+    "tag": "Deduction",
+    "summary": "The even-width targets with exterior sums 1 and all interior sums 2 have at most four preceding additions. Checking the initial segment of 196 then excludes this entire family. The same backward test can be posed for other free rows, where the depth need not have this bound.",
+    "sources": [
+      "LYC_048_050",
+      "LYC_051_054",
+      "LYC_055_057",
+      "SHARED_HISTORY"
+    ],
+    "volumes": [
+      88
+    ]
+  },
+  {
+    "id": "note-12-16-1",
+    "date": "2026-12-16",
+    "title": "Separating existence from the fate of one seed",
+    "tag": "Research direction",
+    "summary": "To prove decimal existence I could choose the starting row. A proof for 196 has to contain the row of 196 or a later row connected to it by verified additions. I worked on the first question by prescribing an alternating sequence of width increases and stays, and asking which finite centers and exterior digits could sustain it.",
+    "sources": [
+      "WIDTH_INDUCTION",
+      "ORDERED_ANCESTRY",
+      "STRATEGY_REVIEW_196",
+      "STRUCTURAL_PROOF",
+      "COMPLEMENT_TRANSPORT",
+      "ARITHMETIC_DYNAMICS",
+      "DECIMAL_CONSTRUCTION",
+      "BINARY_RELAY"
+    ],
+    "volumes": []
+  },
+  {
+    "id": "note-12-16-2",
+    "date": "2026-12-16",
+    "title": "Many decimal seeds can have the same eighth image",
+    "tag": "Construction",
+    "summary": "For each positive k there are 2ᵏ distinct decimal seeds of width 35 + 24k which follow the same alternating schedule for eight additions and then coincide as integers. This gives an explicit loss of information under iteration. It leaves open whether the common trajectory continues to carry indefinitely.",
+    "sources": [
+      "REPEAT_REGENERATION",
+      "REGENERATION_ANCESTRY",
+      "SELF_SIMILAR_INTERIORS",
+      "THREE_BOUNDARY",
+      "EXCEPTIONAL_DYNAMICS",
+      "CARRY_ABSORPTION"
+    ],
+    "volumes": []
+  },
+  {
+    "id": "note-12-17-1",
+    "date": "2026-12-17",
+    "title": "A repeating center still needs a decimal edge",
+    "tag": "Restricted exclusion",
+    "summary": "In a proposed return over 48 pairs of additions, the interior could repeat without a compatible outer boundary. Following the boundary histories backwards eliminated 13 of 48 possibilities at every width. Further restrictions left 29 cases up to exchange of the two normalized halves for the five-position center. These counts apply to that construction.",
+    "sources": [
+      "196_CLOSURE_REVIEW",
+      "GLOBAL_CARRY_REACHABILITY",
+      "UNRESTRICTED_RETURN",
+      "MULTI_PAIR_RETURN",
+      "PIN_CUT",
+      "BACKWARD_WAVE",
+      "CLOCK_HISTORIES",
+      "CLOSED_CLOCK",
+      "CANONICAL_CUTS"
+    ],
+    "volumes": []
+  },
+  {
+    "id": "note-12-17-2",
+    "date": "2026-12-17",
+    "title": "Reversing the question",
+    "tag": "Research direction",
+    "summary": "I also considered what would suffice to prove termination for every decimal seed. A comparison that decreases only on selected steps must still account for the intervening additions and the moving boundary. The ordered descent and recurrence tests identify those obligations without establishing a universal descent.",
+    "sources": [
+      "UNIVERSAL_TERMINATION",
+      "ORDERED_DESCENT",
+      "REWRITING_LITERATURE",
+      "RAMSEY_TERMINATION",
+      "REDUCED_PREFIX"
+    ],
+    "volumes": []
+  },
+  {
+    "id": "note-12-18-1",
+    "date": "2026-12-18",
+    "title": "One growth followed by three stays",
+    "tag": "Restricted exclusion",
+    "summary": "I found three finite centers that reproduce with increasing padding, as well as an exterior that can transmit padding indefinitely. They require different incoming carries. Several proposed connections fail even when the intervening region can be arbitrarily long, so these separate solutions do not yet yield a finite seed.",
+    "sources": [
+      "GSSS_REACH"
+    ],
+    "volumes": []
+  },
+  {
+    "id": "note-12-19-1",
+    "date": "2026-12-19",
+    "title": "The missing carry at the outer edge",
+    "tag": "Counterexample",
+    "summary": "Five long-lived candidates first failed at the same incoming carry. That failure can be avoided at arbitrarily large widths. Given a successful preceding pair of additions, five outer mirror sums decide this transition. Agreement on the first failure of five examples was therefore insufficient for an exclusion at every width.",
+    "sources": [
+      "OUTER_CARRY"
+    ],
+    "volumes": []
+  },
+  {
+    "id": "note-12-20-1",
+    "date": "2026-12-20",
+    "title": "Five return words for the 0001 carry signal",
+    "tag": "Reduction",
+    "summary": "Assuming a period of at most seven growth and stay pairs for the carry entering the outer nine columns, I obtained three possible eventual histories. For the signal 0001 the interior problem reduces to five possible first-return words. One finite middle realizes all five along its trajectory. The missing step is a nonempty family that stays inside the construction under every required return.",
+    "sources": [
+      "CARRY_HISTORY",
+      "RETURN_0001",
+      "EXISTENCE_REVIEW"
+    ],
+    "volumes": []
+  },
+  {
+    "id": "note-12-21-1",
+    "date": "2026-12-21",
+    "title": "Three different conclusions for decimal arithmetic",
+    "tag": "Research map",
+    "summary": "I separated the shared arithmetic into three questions. Does some decimal seed avoid palindromes forever? Does 196 do so? Does every seed eventually reach a palindrome? A proof for 196 would answer the existence question. An example with a different seed could settle existence while leaving 196 open.",
+    "sources": [
+      "RESEARCH_BLOCKS",
+      "ghi/README",
+      "ghi/F",
+      "ghi/G",
+      "ghi/H",
+      "ghi/I"
+    ],
+    "volumes": []
+  },
+  {
+    "id": "note-12-23-1",
+    "date": "2026-12-23",
+    "title": "A twelve-symbol code after growth",
+    "tag": "Certified result",
+    "summary": "A width increase changes which digits face each other. The growth code encodes the new pairs with twelve symbols and recovers each output mirror sum. This supplies a local transition rule, while control of arbitrarily many transitions remains a separate problem.",
+    "sources": [
+      "LYCHREL_PLAN"
+    ],
+    "volumes": [
+      93
+    ]
+  },
+  {
+    "id": "note-12-26-1",
+    "date": "2026-12-26",
+    "title": "Using both ends of a candidate history",
+    "tag": "Deduction",
+    "summary": "A restriction on seven successive width increases excludes the prefix of a family of proposed counterexamples to the argument for 196. I recovered 27 preceding additions for a comparison row for which I had previously recovered twelve. Different histories of another member of the family also exclude a proposed shorter test. None of these comparisons puts the row on the orbit of 196.",
+    "sources": [
+      "COLLATZ_CUTS",
+      "TWO_ENDED_196"
+    ],
+    "volumes": []
+  },
+  {
+    "id": "note-12-27-1",
+    "date": "2026-12-27",
+    "title": "What a single addition remembers",
+    "tag": "Rank calculation",
+    "summary": "I read opposite digit sums from the exterior to the center. Recording the exact output and the shift on growth gives a linear representation of rank 27 over the rationals. Requiring the input to produce a carry raises the rank to 28. Counting carries alone loses the output information needed for the following step.",
+    "sources": [
+      "TENSOR_ENERGY",
+      "TENSOR_WAVE",
+      "TENSOR_EVIDENCE",
+      "TENSOR_TRANSFER",
+      "SINGULAR_MODULES",
+      "SINGULAR_GRID"
+    ],
+    "volumes": []
+  },
+  {
+    "id": "note-12-27-2",
+    "date": "2026-12-27",
+    "title": "The same carry events in a different order",
+    "tag": "Obstruction",
+    "summary": "At time 19 the ordinary sums of the row from 196 are 6, 10, 4, 4, 6. Exchanging the last two keeps the complete event histogram. The exchanged row first becomes free twelve steps later. This excludes any universal survival rule through 196 that sees only how often each event occurs. It also explains why an ordered product must distinguish the two orders of 4 and 6.",
+    "sources": [
+      "SINGULAR_196",
+      "MASKED_TRANSFER",
+      "EVENT_HISTOGRAM",
+      "TEMPORAL_ALGEBRA",
+      "TENSOR_REPRESENTATIONS"
+    ],
+    "volumes": []
+  },
+  {
+    "id": "note-12-27-3",
+    "date": "2026-12-27",
+    "title": "How rank grows under repeated addition",
+    "tag": "Theorem and computation",
+    "summary": "The exact endpoint ranks after one, two and three additions are 27, 475 and 6,999. Requiring a carry at every input gives 28, 514 and 7,844. The last two pairs use integer elimination. An independent proof shows exponential growth for both relations. It uses two blocks of sums whose order survives translation across a cut, with the boundaries placed far enough away for the chosen duration.",
+    "sources": [
+      "TEMPORAL_RANK",
+      "TEMPORAL_BOUNDS",
+      "TEMPORAL_GROWTH"
+    ],
+    "volumes": []
+  },
+  {
+    "id": "note-12-27-4",
+    "date": "2026-12-27",
+    "title": "A comparison with affine iteration",
+    "tag": "Theoretical comparison",
+    "summary": "For the shortcut Collatz map, an odd step multiplies by three, adds one and divides by two. With this convention the two endpoint ranks in the binary encoding agree from time four onwards and have exponential growth factor three. Counting the multiplication and division as separate steps changes the factor to two. The time convention therefore matters when comparing rates.",
+    "sources": [
+      "TEMPORAL_AFFINE"
+    ],
+    "volumes": []
+  },
+  {
+    "id": "note-12-27-5",
+    "date": "2026-12-27",
+    "title": "Reading the order of the events",
+    "tag": "Obstruction",
+    "summary": "A repeated event at time 14 produces an infinite collection of terminating comparisons. With at least nine inserted copies, the first free input is always fourteen additions later. Every polynomial in ordered subsequence counts of fixed finite order restricts to a polynomial in the number of copies. If it vanishes on that tail it must also vanish at zero copies, which is the actual row.",
+    "sources": [
+      "SIGNATURE_ALGEBRA",
+      "SIGNATURE_COLLISIONS",
+      "THREE_TRACKS"
+    ],
+    "volumes": []
+  },
+  {
+    "id": "note-12-27-6",
+    "date": "2026-12-27",
+    "title": "Two twelve-digit inputs with identical ordered counts",
+    "tag": "Example",
+    "summary": "The integers 375665555562 and 376556555562 agree on every single carry event and every ordered pair of events, allowing gaps. After two additions the first has become 1172442244281, which is free. The second has become 1174224422481 and still has a mirror sum of 11. Twelve is the first decimal width where this disagreement is possible at order two.",
+    "sources": [
+      "SHORT_SIGNATURES"
+    ],
+    "volumes": []
+  },
+  {
+    "id": "note-12-27-7",
+    "date": "2026-12-27",
+    "title": "The exact order needed to decide three inputs",
+    "tag": "Theorem",
+    "summary": "Let r(n) be the least order of subsequence counts that distinguishes all binary words of length n. For width L of at least six and base at least four, the least order deciding whether the first three inputs all carry is exactly r(⌊L/2⌋ − 2). In every base, even two and three, no fixed order suffices at all widths. The precise decision thresholds in the two smallest bases remain open.",
+    "sources": [
+      "RADIX_NONCLOSURE",
+      "RADIX_THRESHOLDS"
+    ],
+    "volumes": []
+  },
+  {
+    "id": "note-12-27-8",
+    "date": "2026-12-27",
+    "title": "A path that can change representatives",
+    "tag": "Bounded search",
+    "summary": "At every step I allowed replacement by any legal row with the same single-event and ordered-pair counts before adding. Exhaustive enumeration from 196 excludes a path to a free row through 169 additions. A selective continuation to 222 found none. Only the first bound is exhaustive, and the additional paths need not be the orbit of the original integer.",
+    "sources": [
+      "ORDER_TWO",
+      "REGULAR_SYNTHESIS"
+    ],
+    "volumes": []
+  },
+  {
+    "id": "note-12-27-9",
+    "date": "2026-12-27",
+    "title": "One exchange would need both signs",
+    "tag": "Obstruction",
+    "summary": "At time 30 the orbit forces a preference for the zero-carry events 1 then 3. Changes preserving the first two levels of counts at times 40, 83 and 86 force the opposite preference at time 95 for any rule based on those counts. No fixed linear weighting of the ordered pairs works, even with an arbitrary offset depending on time and the histogram. A general matrix product can distinguish the earlier substitutions.",
+    "sources": [
+      "ORDER_TWO_THRESHOLD",
+      "COMMUTATOR_TRANSPORT"
+    ],
+    "volumes": []
+  },
+  {
+    "id": "note-12-27-10",
+    "date": "2026-12-27",
+    "title": "Inserting words between the first two sums",
+    "tag": "Theorem",
+    "summary": "At time 13 the ordinary mirror sums are 2, 2, 6, 14 and the central sum is 16. Inserting any nonempty concatenation of (2), (1, 2) and (1, 1, 2) between the first two sums makes the first free input occur exactly six additions later. This gives a joint restriction on the three matrix products. If the matrix of 2 has nullity at most two, the resulting subspace is invariant under both individual letters.",
+    "sources": [
+      "MONOID_INSERTIONS",
+      "INSERTION_MODULE"
+    ],
+    "volumes": []
+  },
+  {
+    "id": "note-12-27-11",
+    "date": "2026-12-27",
+    "title": "What terminating comparisons force on a matrix product",
+    "tag": "Dimension bound",
+    "summary": "For a certificate on ordinary pair sums that accepts exactly when a vector is nonzero, crossed prefixes and suffixes require at least 30 spatial dimensions. Equality with its own carry-restricted preimage raises that bound to 42. Separately, the matrix for pair sum zero must have rank at least four, or seven under equality. These bounds use zeros on terminating rows and do not apply unchanged to a signed threshold.",
+    "sources": [
+      "MATRIX_MINOR",
+      "BASIN_SUBSPACES"
+    ],
+    "volumes": []
+  },
+  {
+    "id": "note-12-27-12",
+    "date": "2026-12-27",
+    "title": "An exact convex obstruction at time 40",
+    "tag": "Certificate",
+    "summary": "I allowed a linear readout of every entry of the chosen singular matrix products in dimensions four through seven together. The vector for the actual row at time 40 is a strict convex combination of vectors for 127 terminating rows of the same width and endpoints. This excludes the proposed family and a neighborhood of its matrix tables. The calculation uses integer identities for all 127 coordinates including the constant.",
+    "sources": [
+      "ORDERED_MATRICES",
+      "FIVE_INVESTIGATIONS"
+    ],
+    "volumes": []
+  },
+  {
+    "id": "note-12-27-13",
+    "date": "2026-12-27",
+    "title": "Where the four-level candidate fails",
+    "tag": "Certificate",
+    "summary": "The candidate separates the earlier exchanges and remains positive through time 60. At time 61, 35 terminating rows force every permitted term to vanish. At time 79, a different set of 93 rows covers all 969 placements of three transition positions. This excludes four-level products with commuting actions inside each level and nonnegative path contributions, even after requiring ten safe inputs. Signed cancellation and noncommuting actions within a level remain open.",
+    "sources": [
+      "SINGULAR_FLAGS"
+    ],
+    "volumes": []
+  }
+]

@@ -1,0 +1,161 @@
+"""Compute the exact THREE_BOUNDARY.md §3 finite cut identity on the mixed wave I_0^inf!
+
+In any perpetual decimal GS half-line, for every cut m >= 0:
+  (T - 4) S_m == 4 B^(m+1) p_m + 2 B^m K_m  (mod 9)
+where T is the 1-pair time shift, B = 5*T - 1 (mod 9), and
+  S_m = sum_{j=0}^{m-1} B^j K_j  (mod 9).
+
+Check:
+1. Does the identity hold identically on `finite_prefix(1)` (before defect hits)?
+2. What is the EXACT value of `RHS_m(t) = 4 B^(m+1) p_m + 2 B^m K_m (mod 9)` inside
+   the pure 12-periodic mixed wave I_0^inf (for all cuts m mod 12 and all t mod 48)?
+3. Does `(T - 4) S_m = RHS_m` impose ANY divisibility obstruction on the clock `b`,
+   or ANY constraint on `S_m(0) mod 9`, or ANY `K_j` period constraint (analogous
+   to the 2-column period-9 theorem in THREE_BOUNDARY.md §3)?
+"""
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[5]
+sys.path.insert(0, str(ROOT))
+
+from research.exceptional_dynamics import codes, scan, stay
+from research.mixed_seam import C0, complement, finite_prefix
+from research.self_similar_interior import ring_pair
+
+TILE = [9] + C0 + [9] + complement(C0)
+
+
+def cyclic_bits(p):
+    idx = next(i for i, x in enumerate(p) if x != 9)
+    return scan(p[idx:] + p[:idx], 0)[-1]
+
+
+def wave_history_fixed_coords():
+    """Return 48-pair history (p_ring[t][j], K_ring[t][j]) in FIXED spatial coordinates
+    (index j increases by 0 per pair, so the wave translates RIGHT by 1 per frame = 1/2 per pair;
+    Wait: check exact shift of `ring_pair` vs physical fixed coordinates!).
+    """
+    # Let's check directly on a long physical half-line `finite_prefix(2)`!
+    # Wait: on a ring of length 12, `ring_pair` computes growth q_j = u_{j-1} + v_j
+    # (which shifts +1 right per pair!), wait: check how `seam_linear.py` defines `ring_pair`!
+    p = list(TILE)
+    P_hist = []
+    K_hist = []
+    for t in range(48):
+        P_hist.append(p)
+        q, nxt = ring_pair(p)
+        _, _, d = codes(p, cyclic_bits(p), cyclic_bits(p[::-1]))
+        f = scan(q, cyclic_bits(q))
+        h = scan(q[::-1], cyclic_bits(q[::-1]))[::-1]
+        k = [a - b - 2 * c for a, b, c in zip(f, h[1:] + h[:1], d)]
+        K_hist.append(k)
+        p = nxt
+    assert p == TILE, f"Expected period 48 on ring, got {p}"
+    # Check conservation law: 2*B*p_j = 2*p_{j-1} + K_{j-1} - K_j (mod 9)
+    # where (B f)(t) = (5*f(t+1) - f(t)) mod 9!
+    for t in range(48):
+        tn = (t + 1) % 48
+        for j in range(12):
+            jm = (j - 1) % 12
+            lhs = (2 * (5 * P_hist[tn][j] - P_hist[t][j])) % 9
+            rhs = (2 * P_hist[t][jm] + K_hist[t][jm] - K_hist[t][j]) % 9
+            assert lhs == rhs, f"Conservation failed at t={t}, j={j}: {lhs} != {rhs}"
+    print("Conservation law 2*B*p_j == 2*p_{j-1} + K_{j-1} - K_j (mod 9) on ring: EXACT PASS!")
+    return P_hist, K_hist
+
+
+def apply_B(seq):
+    L = len(seq)
+    return [(5 * seq[(t + 1) % L] - seq[t]) % 9 for t in range(L)]
+
+
+def apply_B_pow(seq, power):
+    cur = list(seq)
+    for _ in range(power):
+        cur = apply_B(cur)
+    return cur
+
+
+def analyze():
+    P_hist, K_hist = wave_history_fixed_coords()
+    # Compute RHS_m(t) = 4 B^(m+1) p_m + 2 B^m K_m (mod 9) for each column m = 0..11!
+    # Wait: by conservation, RHS_m - RHS_{m-1} = (T - 4) B^{m-1} K_{m-1}!!
+    # Let's check! And compute what RHS_m(t) looks like modulo 9 and modulo 3!
+    for m in range(12):
+        pm = [P_hist[t][m] % 9 for t in range(48)]
+        km = [K_hist[t][m] % 9 for t in range(48)]
+        bpm1 = apply_B_pow(pm, m + 1)
+        bkm = apply_B_pow(km, m)
+        rhs = [(4 * a + 2 * b) % 9 for a, b in zip(bpm1, bkm)]
+        # Wait: is RHS_m independent of m? NO! Only when K_m = 0 is it independent of m!
+        # WAIT: what is S_m = sum_{j<m} B^j K_j? S_m(t+1) - 4*S_m(t) == RHS_m(t) (mod 9)!
+        # Let's solve (T - 4) S = rhs (mod 9) on period 48!
+        # Check whether a period-48 solution S exists!
+        sols = []
+        for s0 in range(9):
+            s = [s0]
+            for t in range(48):
+                s.append((4 * s[-1] + rhs[t]) % 9)
+            if s[48] == s[0]:
+                sols.append(s[:48])
+        # Also check period of rhs and whether rhs is 0 mod 3 or nonzero!
+        if m in (0, 1, 2, 6):
+            print(f"m={m:2d}: rhs[:12]={rhs[:12]} rhs[24:36]={rhs[24:36]} #period48_S_sols={len(sols)}")
+            if sols:
+                print(f"      S_0=0 sol[:12]={sols[0][:12]} S[24:36]={sols[0][24:36]}")
+        # WAIT: Check `S_m` vs physical edge!
+        # Remember K_0 = -1, K_1 = (0,1,1,0)^inf, K_2 = 0 for ANY perpetual GS orbit!
+        # Wait: what is (T - 4) (K_0 + B K_1 + B^2 K_2) (mod 9)?!
+        # Actually, for ANY m in I_0^inf, `S_m` = K_0 + B K_1 + ... + B^{m-1} K_{m-1}.
+        # Check if (T - 4) has a kernel or cokernel on period 48!
+        # Notice 4^48 = (4^3)^16 = 1^16 = 1 (mod 9), so (T - 4) has a 1-dim kernel (generated by 4^t)
+        # AND a 1-dim cokernel: sum_{t=0}^{47} 4^{-t} rhs[t] == 0 (mod 9) is NECESSARY!
+        coker = sum((pow(4, (-t) % 3, 9) * rhs[t]) for t in range(48)) % 9
+        if coker != 0:
+            print(f"!!! COKERNEL OBSTRUCTION AT m={m}: coker={coker} != 0 (mod 9) !!!")
+
+    # Wait: what about in the HALF-LINE quotient by (T^24 + 1) vs (T^24 - 1)?!
+    # Look! K_0 = -1 is CONSTANT (period 1, NOT antiperiodic with period 24!).
+    # Wait: B^0 K_0 = -1 is constant!
+    # K_1 = (0,1,1,0)^inf has period 4 (divides 24 -> PERIODIC with period 24, NOT antiperiodic!).
+    # Meanwhile, in the wave I_0^inf, p_m(t+24) = -p_m(t) and K_m(t+24) = -K_m(t) (ANTIPERIODIC with period 24!!)!
+    # WAIT A SECOND!! CHECK THE SUM OVER t = 0..23 (HALF-PERIOD!) OF (T^24 + 1) ON BOTH SIDES!
+    # Let's check for ANY period-48 (b=1) solution:
+    #   S_m(t) + S_m(t+24) satisfies (T - 4) (S_m(t) + S_m(t+24)) = RHS_m(t) + RHS_m(t+24) = 0 (mod 9)!!
+    # HOLD EVERYTHING!! STOP!! CHECK THAT!!
+    # Since RHS_m(t + 24) == -RHS_m(t) (mod 9):
+    #   (T - 4) [ S_m(t) + S_m(t + 24) ] == 0 (mod 9)!!
+    # Therefore, FOR EVERY PERIOD-48 SOLUTION (b = 1) AT EVERY WIDTH n:
+    #   S_m(t) + S_m(t + 24) == c * 4^t (mod 9)  for some constant c in Z/9!
+    # Let's check what (B^j K_j)(t) + (B^j K_j)(t+24) is for j = 0, 1, 2!
+    K0 = [(-1) % 9] * 48
+    K1 = [[0, 1, 1, 0][t % 4] for t in range(48)]
+    S_outer = [(K0[t] + apply_B(K1)[t]) % 9 for t in range(48)]
+    print(f"\nOuter S_3(t) = K0 + B*K1 (period 4): {S_outer[:12]}")
+    print(f"2 * S_outer(t) mod 9:                {[(2*x)%9 for x in S_outer[:12]]}")
+    # Check (T - 4) (2 * S_outer):
+    tm4 = [(2 * S_outer[(t + 1) % 48] - 8 * S_outer[t]) % 9 for t in range(48)]
+    print(f"(T - 4)(S_outer(t) + S_outer(t+24)): {tm4[:12]}")
+    # It's nonzero! That means sum_{j=3}^{m-1} B^j (K_j(t) + K_j(t+24)) MUST cancel it!
+    # WAIT A SECOND: what if we test (T^3 - 1) or mod 3 or period-48/96?
+    # Let's ALSO check: in the physical half-line, DOES `RHS_m` depend on `m` by (T-4)B^{m-1}K_{m-1}?
+    # Verify on `finite_prefix(1)` directly!
+    print("\nChecking antiperiodicity of RHS_m(t) for ALL m=0..11:")
+    for m in range(12):
+        pm = [P_hist[t][m] % 9 for t in range(48)]
+        km = [K_hist[t][m] % 9 for t in range(48)]
+        rhs = [(4 * a + 2 * b) % 9 for a, b in zip(apply_B_pow(pm, m + 1), apply_B_pow(km, m))]
+        anti = all((rhs[t] + rhs[(t + 24) % 48]) % 9 == 0 for t in range(48))
+        assert anti
+    print("ALL m=0..11 satisfy RHS_m(t+24) == -RHS_m(t) (mod 9): EXACT PASS!")
+    # Check if RHS_m(t) mod 9 is zero or nonzero for all m:
+    print("Nonzero counts of RHS_m mod 9 across t=0..47:", [
+        sum(1 for t in range(48) if (4 * apply_B_pow([P_hist[u][m] % 9 for u in range(48)], m + 1)[t]
+                                     + 2 * apply_B_pow([K_hist[u][m] % 9 for u in range(48)], m)[t]) % 9 != 0)
+        for m in range(12)
+    ])
+
+
+if __name__ == "__main__":
+    analyze()

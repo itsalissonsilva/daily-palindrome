@@ -1,0 +1,373 @@
+{
+  "preimage_hierarchy": [
+    {
+      "k": 0,
+      "B_k_states": 4,
+      "U_k_states": 4,
+      "new_states": 4,
+      "B_k_sccs": {
+        "total_states": 4,
+        "coreachable_states": 3,
+        "nontrivial_scc_count": 1,
+        "largest_scc_size": 1,
+        "top_scc_sizes": [
+          1
+        ]
+      },
+      "shortest_new_word": "O2",
+      "shortest_new_width": 1,
+      "shortest_new_int": 1,
+      "elapsed_s": 0.021
+    },
+    {
+      "k": 1,
+      "B_k_states": 28,
+      "U_k_states": 31,
+      "new_states": 29,
+      "B_k_sccs": {
+        "total_states": 28,
+        "coreachable_states": 27,
+        "nontrivial_scc_count": 2,
+        "largest_scc_size": 20,
+        "top_scc_sizes": [
+          20,
+          5
+        ]
+      },
+      "U_k_sccs": {
+        "total_states": 31,
+        "coreachable_states": 30,
+        "nontrivial_scc_count": 5,
+        "largest_scc_size": 20,
+        "top_scc_sizes": [
+          20,
+          5,
+          1,
+          1,
+          1
+        ]
+      },
+      "B_k_empty": false,
+      "New_k_empty": false,
+      "contains_Special_in_New_k": true,
+      "shortest_Bk_word": "O2",
+      "shortest_new_word": "O10",
+      "shortest_new_width": 1,
+      "shortest_new_int": 5,
+      "shortest_new_trace": {
+        "seed": 5,
+        "first_F_step": 1,
+        "first_Special_step": null
+      },
+      "shortest_Bk_div11_word": "1 E",
+      "compute_s": 0.105
+    },
+    {
+      "k": 2,
+      "B_k_states": 397,
+      "U_k_states": 500,
+      "new_states": 439,
+      "B_k_sccs": {
+        "total_states": 397,
+        "coreachable_states": 396,
+        "nontrivial_scc_count": 4,
+        "largest_scc_size": 209,
+        "top_scc_sizes": [
+          209,
+          81,
+          75,
+          28
+        ]
+      },
+      "U_k_sccs": {
+        "total_states": 500,
+        "coreachable_states": 499,
+        "nontrivial_scc_count": 26,
+        "largest_scc_size": 209,
+        "top_scc_sizes": [
+          209,
+          81,
+          75,
+          28,
+          20,
+          19,
+          10,
+          6,
+          6,
+          5
+        ]
+      },
+      "B_k_empty": false,
+      "New_k_empty": false,
+      "contains_Special_in_New_k": false,
+      "shortest_Bk_word": "O2",
+      "shortest_new_word": "1 O16",
+      "shortest_new_width": 3,
+      "shortest_new_int": 180,
+      "shortest_new_trace": {
+        "seed": 180,
+        "first_F_step": 2,
+        "first_Special_step": null
+      },
+      "shortest_Bk_div11_word": "1 E",
+      "compute_s": 1.657
+    },
+    {
+      "k": 3,
+      "B_k_states": 5735,
+      "U_k_states": 7656,
+      "new_states": 6426,
+      "B_k_sccs": {
+        "total_states": 5735,
+        "coreachable_states": 5734,
+        "nontrivial_scc_count": 8,
+        "largest_scc_size": 2203,
+        "top_scc_sizes": [
+          2203,
+          938,
+          777,
+          644,
+          386,
+          346,
+          294,
+          143
+        ]
+      },
+      "U_k_sccs": {
+        "total_states": 7656,
+        "coreachable_states": 7655,
+        "nontrivial_scc_count": 147,
+        "largest_scc_size": 2203,
+        "top_scc_sizes": [
+          2203,
+          938,
+          777,
+          644,
+          386,
+          346,
+          294,
+          209,
+          143,
+          117
+        ]
+      },
+      "B_k_empty": false,
+      "New_k_empty": false,
+      "contains_Special_in_New_k": false,
+      "shortest_Bk_word": "O4",
+      "shortest_new_word": "2 O16",
+      "shortest_new_width": 3,
+      "shortest_new_int": 280,
+      "shortest_new_trace": {
+        "seed": 280,
+        "first_F_step": 3,
+        "first_Special_step": null
+      },
+      "shortest_Bk_div11_word": "1 E",
+      "compute_s": 39.731
+    },
+    {
+      "k": 4,
+      "B_k_states": 43923,
+      "U_k_states": null,
+      "new_states": null,
+      "note": "Skipped U_k = U_{k-1} union B_k product (|B_k| > 8000); exact B_k minimal DFA verified.",
+      "B_k_sccs": {
+        "total_states": 43923,
+        "coreachable_states": 43922,
+        "nontrivial_scc_count": 12,
+        "largest_scc_size": 10107,
+        "top_scc_sizes": [
+          10107,
+          7961,
+          4633,
+          3870,
+          3032,
+          3030,
+          2301,
+          2286,
+          2220,
+          1799
+        ]
+      },
+      "B_k_empty": false,
+      "shortest_Bk_word": "O2",
+      "compute_s": 27.143
+    }
+  ],
+  "forward_reachability": [
+    {
+      "d": 1,
+      "R_d_states": 450,
+      "R_d_sccs": {
+        "total_states": 450,
+        "coreachable_states": 449,
+        "nontrivial_scc_count": 3,
+        "largest_scc_size": 404,
+        "top_scc_sizes": [
+          404,
+          28,
+          15
+        ]
+      },
+      "R_d_cap_F_states": 144,
+      "R_d_cap_F_shortest": "O4",
+      "R_d_cap_F_shortest_int": 2,
+      "strict_subset_prev": true,
+      "compute_s": 0.353
+    },
+    {
+      "d": 2,
+      "status": "resource_cap",
+      "error": "Subset construction exceeded 150000 states"
+    }
+  ],
+  "diagnostic_2609": {
+    "x2609_in_Bk": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "z2609_in_Bk": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "x2609_in_Rd": [
+      true,
+      true
+    ],
+    "z2609_in_Rd": [
+      true,
+      true
+    ],
+    "z2609_forward_50_steps_F_hits": [],
+    "z2609_forward_10_steps_G": [
+      {
+        "offset": 0,
+        "width": 1098,
+        "G": 11248,
+        "max_p": 18,
+        "carries_ge10": 444
+      },
+      {
+        "offset": 1,
+        "width": 1098,
+        "G": 26684,
+        "max_p": 18,
+        "carries_ge10": 490
+      },
+      {
+        "offset": 2,
+        "width": 1099,
+        "G": -122,
+        "max_p": 15,
+        "carries_ge10": 350
+      },
+      {
+        "offset": 3,
+        "width": 1099,
+        "G": 51836,
+        "max_p": 18,
+        "carries_ge10": 588
+      },
+      {
+        "offset": 4,
+        "width": 1099,
+        "G": 31158,
+        "max_p": 18,
+        "carries_ge10": 497
+      },
+      {
+        "offset": 5,
+        "width": 1100,
+        "G": 21456,
+        "max_p": 18,
+        "carries_ge10": 520
+      },
+      {
+        "offset": 6,
+        "width": 1100,
+        "G": 33184,
+        "max_p": 18,
+        "carries_ge10": 520
+      },
+      {
+        "offset": 7,
+        "width": 1101,
+        "G": 23506,
+        "max_p": 18,
+        "carries_ge10": 570
+      },
+      {
+        "offset": 8,
+        "width": 1101,
+        "G": 29604,
+        "max_p": 18,
+        "carries_ge10": 494
+      },
+      {
+        "offset": 9,
+        "width": 1102,
+        "G": 19168,
+        "max_p": 18,
+        "carries_ge10": 518
+      },
+      {
+        "offset": 10,
+        "width": 1102,
+        "G": 31420,
+        "max_p": 18,
+        "carries_ge10": 510
+      }
+    ]
+  },
+  "orbit_196_verified_through": 2612,
+  "closure_probes": [
+    {
+      "name": "W \\ U_0",
+      "states": 5,
+      "closed": false,
+      "reachable_product_states": 1,
+      "cex_in": "O10",
+      "cex_out": "1 E",
+      "cex_width": 1,
+      "cex_int": 5
+    },
+    {
+      "name": "(W \\ U_0) \u2229 R_1 \u2229 D11",
+      "states": 914,
+      "closed": false,
+      "reachable_product_states": 321,
+      "cex_in": "10 E",
+      "cex_out": "1 O2",
+      "cex_width": 2,
+      "cex_int": 91
+    },
+    {
+      "name": "W \\ U_1",
+      "states": 32,
+      "closed": false,
+      "reachable_product_states": 39,
+      "cex_in": "1 O16",
+      "cex_out": "3 O12",
+      "cex_width": 3,
+      "cex_int": 180
+    },
+    {
+      "name": "W \\ U_2",
+      "states": 501,
+      "closed": false,
+      "reachable_product_states": 72,
+      "cex_in": "2 O16",
+      "cex_out": "5 O12",
+      "cex_width": 3,
+      "cex_int": 280
+    }
+  ],
+  "total_elapsed_s": 170.76
+}

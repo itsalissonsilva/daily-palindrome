@@ -1,0 +1,2387 @@
+{
+  "bulk_6_12": [
+    {
+      "sched": "GS",
+      "bulk_seq": [
+        6,
+        12
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 8,
+      "witness_rows": null
+    },
+    {
+      "sched": "GS",
+      "bulk_seq": [
+        12,
+        6
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 8,
+      "witness_rows": null
+    },
+    {
+      "sched": "GSSS",
+      "bulk_seq": [
+        6,
+        12,
+        6,
+        12
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 29,
+      "witness_rows": null
+    },
+    {
+      "sched": "GSSS",
+      "bulk_seq": [
+        12,
+        6,
+        12,
+        6
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 29,
+      "witness_rows": null
+    },
+    {
+      "sched": "GGSS",
+      "bulk_seq": [
+        6,
+        12,
+        6,
+        12
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "sched": "GGSS",
+      "bulk_seq": [
+        12,
+        6,
+        12,
+        6
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "sched": "GSGS",
+      "bulk_seq": [
+        6,
+        12,
+        6,
+        12
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 16,
+      "witness_rows": null
+    },
+    {
+      "sched": "GSGS",
+      "bulk_seq": [
+        12,
+        6,
+        12,
+        6
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 16,
+      "witness_rows": null
+    },
+    {
+      "sched": "GGGS",
+      "bulk_seq": [
+        6,
+        12,
+        6,
+        12
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "sched": "GGGS",
+      "bulk_seq": [
+        12,
+        6,
+        12,
+        6
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "sched": "GSGSSS",
+      "bulk_seq": [
+        6,
+        12,
+        6,
+        12,
+        6,
+        12
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 4,
+      "witness_rows": null
+    },
+    {
+      "sched": "GSGSSS",
+      "bulk_seq": [
+        12,
+        6,
+        12,
+        6,
+        12,
+        6
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 4,
+      "witness_rows": null
+    },
+    {
+      "sched": "GGGSSS",
+      "bulk_seq": [
+        6,
+        12,
+        6,
+        12,
+        6,
+        12
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "sched": "GGGSSS",
+      "bulk_seq": [
+        12,
+        6,
+        12,
+        6,
+        12,
+        6
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "sched": "GSSGSS",
+      "bulk_seq": [
+        6,
+        12,
+        6,
+        12,
+        6,
+        12
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 9,
+      "witness_rows": null
+    },
+    {
+      "sched": "GSSGSS",
+      "bulk_seq": [
+        12,
+        6,
+        12,
+        6,
+        12,
+        6
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 9,
+      "witness_rows": null
+    },
+    {
+      "sched": "GGSGSS",
+      "bulk_seq": [
+        6,
+        12,
+        6,
+        12,
+        6,
+        12
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "sched": "GGSGSS",
+      "bulk_seq": [
+        12,
+        6,
+        12,
+        6,
+        12,
+        6
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "sched": "GGSSGS",
+      "bulk_seq": [
+        6,
+        12,
+        6,
+        12,
+        6,
+        12
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "sched": "GGSSGS",
+      "bulk_seq": [
+        12,
+        6,
+        12,
+        6,
+        12,
+        6
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "sched": "GSGSGS",
+      "bulk_seq": [
+        6,
+        12,
+        6,
+        12,
+        6,
+        12
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 32,
+      "witness_rows": null
+    },
+    {
+      "sched": "GSGSGS",
+      "bulk_seq": [
+        12,
+        6,
+        12,
+        6,
+        12,
+        6
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 32,
+      "witness_rows": null
+    },
+    {
+      "sched": "GGGSGS",
+      "bulk_seq": [
+        6,
+        12,
+        6,
+        12,
+        6,
+        12
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "sched": "GGGSGS",
+      "bulk_seq": [
+        12,
+        6,
+        12,
+        6,
+        12,
+        6
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "sched": "GGSGGS",
+      "bulk_seq": [
+        6,
+        12,
+        6,
+        12,
+        6,
+        12
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "sched": "GGSGGS",
+      "bulk_seq": [
+        12,
+        6,
+        12,
+        6,
+        12,
+        6
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "sched": "GSSSGSSS",
+      "bulk_seq": [
+        6,
+        12,
+        6,
+        12,
+        6,
+        12,
+        6,
+        12
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 365,
+      "witness_rows": null
+    },
+    {
+      "sched": "GSSSGSSS",
+      "bulk_seq": [
+        12,
+        6,
+        12,
+        6,
+        12,
+        6,
+        12,
+        6
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 365,
+      "witness_rows": null
+    },
+    {
+      "sched": "GGSSGSSS",
+      "bulk_seq": [
+        6,
+        12,
+        6,
+        12,
+        6,
+        12,
+        6,
+        12
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "sched": "GGSSGSSS",
+      "bulk_seq": [
+        12,
+        6,
+        12,
+        6,
+        12,
+        6,
+        12,
+        6
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "sched": "GSGSGSSS",
+      "bulk_seq": [
+        6,
+        12,
+        6,
+        12,
+        6,
+        12,
+        6,
+        12
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 18,
+      "witness_rows": null
+    },
+    {
+      "sched": "GSGSGSSS",
+      "bulk_seq": [
+        12,
+        6,
+        12,
+        6,
+        12,
+        6,
+        12,
+        6
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 18,
+      "witness_rows": null
+    },
+    {
+      "sched": "GGGSGSSS",
+      "bulk_seq": [
+        6,
+        12,
+        6,
+        12,
+        6,
+        12,
+        6,
+        12
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "sched": "GGGSGSSS",
+      "bulk_seq": [
+        12,
+        6,
+        12,
+        6,
+        12,
+        6,
+        12,
+        6
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "sched": "GGSGGSSS",
+      "bulk_seq": [
+        6,
+        12,
+        6,
+        12,
+        6,
+        12,
+        6,
+        12
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "sched": "GGSGGSSS",
+      "bulk_seq": [
+        12,
+        6,
+        12,
+        6,
+        12,
+        6,
+        12,
+        6
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "sched": "GGSSSGSS",
+      "bulk_seq": [
+        6,
+        12,
+        6,
+        12,
+        6,
+        12,
+        6,
+        12
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 12,
+      "witness_rows": null
+    },
+    {
+      "sched": "GGSSSGSS",
+      "bulk_seq": [
+        12,
+        6,
+        12,
+        6,
+        12,
+        6,
+        12,
+        6
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 12,
+      "witness_rows": null
+    },
+    {
+      "sched": "GSGSSGSS",
+      "bulk_seq": [
+        6,
+        12,
+        6,
+        12,
+        6,
+        12,
+        6,
+        12
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 8,
+      "witness_rows": null
+    },
+    {
+      "sched": "GSGSSGSS",
+      "bulk_seq": [
+        12,
+        6,
+        12,
+        6,
+        12,
+        6,
+        12,
+        6
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 8,
+      "witness_rows": null
+    },
+    {
+      "sched": "GGGSSGSS",
+      "bulk_seq": [
+        6,
+        12,
+        6,
+        12,
+        6,
+        12,
+        6,
+        12
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "sched": "GGGSSGSS",
+      "bulk_seq": [
+        12,
+        6,
+        12,
+        6,
+        12,
+        6,
+        12,
+        6
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "sched": "GGSGSGSS",
+      "bulk_seq": [
+        6,
+        12,
+        6,
+        12,
+        6,
+        12,
+        6,
+        12
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "sched": "GGSGSGSS",
+      "bulk_seq": [
+        12,
+        6,
+        12,
+        6,
+        12,
+        6,
+        12,
+        6
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "sched": "GGSSGGSS",
+      "bulk_seq": [
+        6,
+        12,
+        6,
+        12,
+        6,
+        12,
+        6,
+        12
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "sched": "GGSSGGSS",
+      "bulk_seq": [
+        12,
+        6,
+        12,
+        6,
+        12,
+        6,
+        12,
+        6
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "sched": "GGGSGGSS",
+      "bulk_seq": [
+        6,
+        12,
+        6,
+        12,
+        6,
+        12,
+        6,
+        12
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "sched": "GGGSGGSS",
+      "bulk_seq": [
+        12,
+        6,
+        12,
+        6,
+        12,
+        6,
+        12,
+        6
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "sched": "GGGSSSGS",
+      "bulk_seq": [
+        6,
+        12,
+        6,
+        12,
+        6,
+        12,
+        6,
+        12
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "sched": "GGGSSSGS",
+      "bulk_seq": [
+        12,
+        6,
+        12,
+        6,
+        12,
+        6,
+        12,
+        6
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "sched": "GGSGSSGS",
+      "bulk_seq": [
+        6,
+        12,
+        6,
+        12,
+        6,
+        12,
+        6,
+        12
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "sched": "GGSGSSGS",
+      "bulk_seq": [
+        12,
+        6,
+        12,
+        6,
+        12,
+        6,
+        12,
+        6
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "sched": "GGSSGSGS",
+      "bulk_seq": [
+        6,
+        12,
+        6,
+        12,
+        6,
+        12,
+        6,
+        12
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "sched": "GGSSGSGS",
+      "bulk_seq": [
+        12,
+        6,
+        12,
+        6,
+        12,
+        6,
+        12,
+        6
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "sched": "GSGSGSGS",
+      "bulk_seq": [
+        6,
+        12,
+        6,
+        12,
+        6,
+        12,
+        6,
+        12
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": true,
+      "min_len": null,
+      "reachable_states": 40000,
+      "witness_rows": null
+    },
+    {
+      "sched": "GSGSGSGS",
+      "bulk_seq": [
+        12,
+        6,
+        12,
+        6,
+        12,
+        6,
+        12,
+        6
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": true,
+      "min_len": null,
+      "reachable_states": 40000,
+      "witness_rows": null
+    },
+    {
+      "sched": "GGGSGSGS",
+      "bulk_seq": [
+        6,
+        12,
+        6,
+        12,
+        6,
+        12,
+        6,
+        12
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "sched": "GGGSGSGS",
+      "bulk_seq": [
+        12,
+        6,
+        12,
+        6,
+        12,
+        6,
+        12,
+        6
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "sched": "GGSGGSGS",
+      "bulk_seq": [
+        6,
+        12,
+        6,
+        12,
+        6,
+        12,
+        6,
+        12
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "sched": "GGSGGSGS",
+      "bulk_seq": [
+        12,
+        6,
+        12,
+        6,
+        12,
+        6,
+        12,
+        6
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "sched": "GGGSSGGS",
+      "bulk_seq": [
+        6,
+        12,
+        6,
+        12,
+        6,
+        12,
+        6,
+        12
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "sched": "GGGSSGGS",
+      "bulk_seq": [
+        12,
+        6,
+        12,
+        6,
+        12,
+        6,
+        12,
+        6
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "sched": "GGGSGGGS",
+      "bulk_seq": [
+        6,
+        12,
+        6,
+        12,
+        6,
+        12,
+        6,
+        12
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "sched": "GGGSGGGS",
+      "bulk_seq": [
+        12,
+        6,
+        12,
+        6,
+        12,
+        6,
+        12,
+        6
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    }
+  ],
+  "bulk_2_4_8_16_14_10": [
+    {
+      "sched": "GSGSSS",
+      "bulk_seq": [
+        2,
+        4,
+        8,
+        16,
+        14,
+        10
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 4,
+      "witness_rows": null
+    },
+    {
+      "sched": "GSGSSS",
+      "bulk_seq": [
+        4,
+        8,
+        16,
+        14,
+        10,
+        2
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 4,
+      "witness_rows": null
+    },
+    {
+      "sched": "GSGSSS",
+      "bulk_seq": [
+        8,
+        16,
+        14,
+        10,
+        2,
+        4
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 4,
+      "witness_rows": null
+    },
+    {
+      "sched": "GSGSSS",
+      "bulk_seq": [
+        16,
+        14,
+        10,
+        2,
+        4,
+        8
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 4,
+      "witness_rows": null
+    },
+    {
+      "sched": "GSGSSS",
+      "bulk_seq": [
+        14,
+        10,
+        2,
+        4,
+        8,
+        16
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 4,
+      "witness_rows": null
+    },
+    {
+      "sched": "GSGSSS",
+      "bulk_seq": [
+        10,
+        2,
+        4,
+        8,
+        16,
+        14
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 4,
+      "witness_rows": null
+    },
+    {
+      "sched": "GGGSSS",
+      "bulk_seq": [
+        2,
+        4,
+        8,
+        16,
+        14,
+        10
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "sched": "GGGSSS",
+      "bulk_seq": [
+        4,
+        8,
+        16,
+        14,
+        10,
+        2
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "sched": "GGGSSS",
+      "bulk_seq": [
+        8,
+        16,
+        14,
+        10,
+        2,
+        4
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "sched": "GGGSSS",
+      "bulk_seq": [
+        16,
+        14,
+        10,
+        2,
+        4,
+        8
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "sched": "GGGSSS",
+      "bulk_seq": [
+        14,
+        10,
+        2,
+        4,
+        8,
+        16
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "sched": "GGGSSS",
+      "bulk_seq": [
+        10,
+        2,
+        4,
+        8,
+        16,
+        14
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "sched": "GSSGSS",
+      "bulk_seq": [
+        2,
+        4,
+        8,
+        16,
+        14,
+        10
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 9,
+      "witness_rows": null
+    },
+    {
+      "sched": "GSSGSS",
+      "bulk_seq": [
+        4,
+        8,
+        16,
+        14,
+        10,
+        2
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 9,
+      "witness_rows": null
+    },
+    {
+      "sched": "GSSGSS",
+      "bulk_seq": [
+        8,
+        16,
+        14,
+        10,
+        2,
+        4
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 9,
+      "witness_rows": null
+    },
+    {
+      "sched": "GSSGSS",
+      "bulk_seq": [
+        16,
+        14,
+        10,
+        2,
+        4,
+        8
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 9,
+      "witness_rows": null
+    },
+    {
+      "sched": "GSSGSS",
+      "bulk_seq": [
+        14,
+        10,
+        2,
+        4,
+        8,
+        16
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 9,
+      "witness_rows": null
+    },
+    {
+      "sched": "GSSGSS",
+      "bulk_seq": [
+        10,
+        2,
+        4,
+        8,
+        16,
+        14
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 9,
+      "witness_rows": null
+    },
+    {
+      "sched": "GGSGSS",
+      "bulk_seq": [
+        2,
+        4,
+        8,
+        16,
+        14,
+        10
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "sched": "GGSGSS",
+      "bulk_seq": [
+        4,
+        8,
+        16,
+        14,
+        10,
+        2
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "sched": "GGSGSS",
+      "bulk_seq": [
+        8,
+        16,
+        14,
+        10,
+        2,
+        4
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "sched": "GGSGSS",
+      "bulk_seq": [
+        16,
+        14,
+        10,
+        2,
+        4,
+        8
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "sched": "GGSGSS",
+      "bulk_seq": [
+        14,
+        10,
+        2,
+        4,
+        8,
+        16
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "sched": "GGSGSS",
+      "bulk_seq": [
+        10,
+        2,
+        4,
+        8,
+        16,
+        14
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "sched": "GGSSGS",
+      "bulk_seq": [
+        2,
+        4,
+        8,
+        16,
+        14,
+        10
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "sched": "GGSSGS",
+      "bulk_seq": [
+        4,
+        8,
+        16,
+        14,
+        10,
+        2
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "sched": "GGSSGS",
+      "bulk_seq": [
+        8,
+        16,
+        14,
+        10,
+        2,
+        4
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "sched": "GGSSGS",
+      "bulk_seq": [
+        16,
+        14,
+        10,
+        2,
+        4,
+        8
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "sched": "GGSSGS",
+      "bulk_seq": [
+        14,
+        10,
+        2,
+        4,
+        8,
+        16
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "sched": "GGSSGS",
+      "bulk_seq": [
+        10,
+        2,
+        4,
+        8,
+        16,
+        14
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "sched": "GSGSGS",
+      "bulk_seq": [
+        2,
+        4,
+        8,
+        16,
+        14,
+        10
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 32,
+      "witness_rows": null
+    },
+    {
+      "sched": "GSGSGS",
+      "bulk_seq": [
+        4,
+        8,
+        16,
+        14,
+        10,
+        2
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 32,
+      "witness_rows": null
+    },
+    {
+      "sched": "GSGSGS",
+      "bulk_seq": [
+        8,
+        16,
+        14,
+        10,
+        2,
+        4
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 32,
+      "witness_rows": null
+    },
+    {
+      "sched": "GSGSGS",
+      "bulk_seq": [
+        16,
+        14,
+        10,
+        2,
+        4,
+        8
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 32,
+      "witness_rows": null
+    },
+    {
+      "sched": "GSGSGS",
+      "bulk_seq": [
+        14,
+        10,
+        2,
+        4,
+        8,
+        16
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 32,
+      "witness_rows": null
+    },
+    {
+      "sched": "GSGSGS",
+      "bulk_seq": [
+        10,
+        2,
+        4,
+        8,
+        16,
+        14
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 32,
+      "witness_rows": null
+    },
+    {
+      "sched": "GGGSGS",
+      "bulk_seq": [
+        2,
+        4,
+        8,
+        16,
+        14,
+        10
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "sched": "GGGSGS",
+      "bulk_seq": [
+        4,
+        8,
+        16,
+        14,
+        10,
+        2
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "sched": "GGGSGS",
+      "bulk_seq": [
+        8,
+        16,
+        14,
+        10,
+        2,
+        4
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "sched": "GGGSGS",
+      "bulk_seq": [
+        16,
+        14,
+        10,
+        2,
+        4,
+        8
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "sched": "GGGSGS",
+      "bulk_seq": [
+        14,
+        10,
+        2,
+        4,
+        8,
+        16
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "sched": "GGGSGS",
+      "bulk_seq": [
+        10,
+        2,
+        4,
+        8,
+        16,
+        14
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "sched": "GGSGGS",
+      "bulk_seq": [
+        2,
+        4,
+        8,
+        16,
+        14,
+        10
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "sched": "GGSGGS",
+      "bulk_seq": [
+        4,
+        8,
+        16,
+        14,
+        10,
+        2
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "sched": "GGSGGS",
+      "bulk_seq": [
+        8,
+        16,
+        14,
+        10,
+        2,
+        4
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "sched": "GGSGGS",
+      "bulk_seq": [
+        16,
+        14,
+        10,
+        2,
+        4,
+        8
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "sched": "GGSGGS",
+      "bulk_seq": [
+        14,
+        10,
+        2,
+        4,
+        8,
+        16
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "sched": "GGSGGS",
+      "bulk_seq": [
+        10,
+        2,
+        4,
+        8,
+        16,
+        14
+      ],
+      "exists": false,
+      "avoids_F": null,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    }
+  ],
+  "alt_9_L10": [
+    {
+      "base": 10,
+      "sched": "GSGSSSGSSS",
+      "exists": false,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 8,
+      "witness_rows": null
+    },
+    {
+      "base": 10,
+      "sched": "GGGSSSGSSS",
+      "exists": false,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 72,
+      "witness_rows": null
+    },
+    {
+      "base": 10,
+      "sched": "GSSGSSGSSS",
+      "exists": false,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 8,
+      "witness_rows": null
+    },
+    {
+      "base": 10,
+      "sched": "GGSGSSGSSS",
+      "exists": false,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "base": 10,
+      "sched": "GGSSGSGSSS",
+      "exists": false,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "base": 10,
+      "sched": "GSGSGSGSSS",
+      "exists": false,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 16,
+      "witness_rows": null
+    },
+    {
+      "base": 10,
+      "sched": "GGGSGSGSSS",
+      "exists": false,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "base": 10,
+      "sched": "GGSGGSGSSS",
+      "exists": false,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "base": 10,
+      "sched": "GGSSSGGSSS",
+      "exists": false,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 176,
+      "witness_rows": null
+    },
+    {
+      "base": 10,
+      "sched": "GGGSSGGSSS",
+      "exists": false,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "base": 10,
+      "sched": "GGSGSGGSSS",
+      "exists": false,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "base": 10,
+      "sched": "GGGSGGGSSS",
+      "exists": false,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "base": 10,
+      "sched": "GGSGSSSGSS",
+      "exists": false,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "base": 10,
+      "sched": "GGSSGSSGSS",
+      "exists": false,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "base": 10,
+      "sched": "GSGSGSSGSS",
+      "exists": false,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 76,
+      "witness_rows": null
+    },
+    {
+      "base": 10,
+      "sched": "GGGSGSSGSS",
+      "exists": false,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "base": 10,
+      "sched": "GGSGGSSGSS",
+      "exists": false,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "base": 10,
+      "sched": "GGSSSGSGSS",
+      "exists": false,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 8,
+      "witness_rows": null
+    },
+    {
+      "base": 10,
+      "sched": "GSGSSGSGSS",
+      "exists": false,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 16,
+      "witness_rows": null
+    },
+    {
+      "base": 10,
+      "sched": "GGGSSGSGSS",
+      "exists": false,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "base": 10,
+      "sched": "GGSGSGSGSS",
+      "exists": false,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "base": 10,
+      "sched": "GGGSGGSGSS",
+      "exists": false,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "base": 10,
+      "sched": "GGGSSSGGSS",
+      "exists": false,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "base": 10,
+      "sched": "GGSGSSGGSS",
+      "exists": false,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "base": 10,
+      "sched": "GGGSGSGGSS",
+      "exists": false,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "base": 10,
+      "sched": "GGSGGSGGSS",
+      "exists": false,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "base": 10,
+      "sched": "GGGSSGGGSS",
+      "exists": false,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "base": 10,
+      "sched": "GGSSGSSSGS",
+      "exists": false,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "base": 10,
+      "sched": "GGGSGSSSGS",
+      "exists": false,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "base": 10,
+      "sched": "GGSGGSSSGS",
+      "exists": false,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "base": 10,
+      "sched": "GGSSSGSSGS",
+      "exists": false,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 8,
+      "witness_rows": null
+    },
+    {
+      "base": 10,
+      "sched": "GGGSSGSSGS",
+      "exists": false,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "base": 10,
+      "sched": "GGSGSGSSGS",
+      "exists": false,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "base": 10,
+      "sched": "GGSSGGSSGS",
+      "exists": false,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "base": 10,
+      "sched": "GGGSGGSSGS",
+      "exists": false,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "base": 10,
+      "sched": "GGGSSSGSGS",
+      "exists": false,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "base": 10,
+      "sched": "GGSGSSGSGS",
+      "exists": false,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "base": 10,
+      "sched": "GGSSGSGSGS",
+      "exists": false,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "base": 10,
+      "sched": "GSGSGSGSGS",
+      "exists": false,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 288,
+      "witness_rows": null
+    },
+    {
+      "base": 10,
+      "sched": "GGGSGSGSGS",
+      "exists": false,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "base": 10,
+      "sched": "GGSGGSGSGS",
+      "exists": false,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "base": 10,
+      "sched": "GGGSSGGSGS",
+      "exists": false,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "base": 10,
+      "sched": "GGSGSGGSGS",
+      "exists": false,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "base": 10,
+      "sched": "GGGSGGGSGS",
+      "exists": false,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "base": 10,
+      "sched": "GGGSGSSGGS",
+      "exists": false,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "base": 10,
+      "sched": "GGGSSGSGGS",
+      "exists": false,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "base": 10,
+      "sched": "GGGSGGSGGS",
+      "exists": false,
+      "capped": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    }
+  ]
+}

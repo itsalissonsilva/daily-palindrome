@@ -1,0 +1,622 @@
+[
+  {
+    "batch_id": "zl16_w5_M12_wo1_tsh0_paired_13_37",
+    "family": "w5_I0",
+    "M": 12,
+    "wo": 1,
+    "t_sh": 0,
+    "mode": "paired_13_37",
+    "n_exterior_states": 1144,
+    "n_shards": 16,
+    "reused_shards": 0,
+    "status": "unknown",
+    "shards_unsat": 14,
+    "shards_unknown": 2,
+    "shards_sat": 0,
+    "wall_sec": 4598.72,
+    "shards": [
+      {
+        "shard": 0,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 169.04
+      },
+      {
+        "shard": 1,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 316.68,
+        "split2": [
+          {
+            "shard": "1a",
+            "n_states": 36,
+            "status": "unsat",
+            "sec": 138.13
+          },
+          {
+            "shard": "1b",
+            "n_states": 36,
+            "status": "unsat",
+            "sec": 178.55
+          }
+        ]
+      },
+      {
+        "shard": 2,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 334.87,
+        "split2": [
+          {
+            "shard": "2a",
+            "n_states": 35,
+            "status": "unsat",
+            "sec": 146.36
+          },
+          {
+            "shard": "2b",
+            "n_states": 36,
+            "status": "unsat",
+            "sec": 188.51
+          }
+        ]
+      },
+      {
+        "shard": 3,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 343.1,
+        "split2": [
+          {
+            "shard": "3a",
+            "n_states": 36,
+            "status": "unsat",
+            "sec": 193.65
+          },
+          {
+            "shard": "3b",
+            "n_states": 36,
+            "status": "unsat",
+            "sec": 149.45
+          }
+        ]
+      },
+      {
+        "shard": 4,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 200.92
+      },
+      {
+        "shard": 5,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 392.09,
+        "split2": [
+          {
+            "shard": "5a",
+            "n_states": 36,
+            "status": "unsat",
+            "sec": 201.63
+          },
+          {
+            "shard": "5b",
+            "n_states": 36,
+            "status": "unsat",
+            "sec": 190.46
+          }
+        ]
+      },
+      {
+        "shard": 6,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 390.78,
+        "split2": [
+          {
+            "shard": "6a",
+            "n_states": 35,
+            "status": "unsat",
+            "sec": 192.4
+          },
+          {
+            "shard": "6b",
+            "n_states": 36,
+            "status": "unsat",
+            "sec": 198.38
+          }
+        ]
+      },
+      {
+        "shard": 7,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 338.39,
+        "split2": [
+          {
+            "shard": "7a",
+            "n_states": 36,
+            "status": "unsat",
+            "sec": 163.12
+          },
+          {
+            "shard": "7b",
+            "n_states": 36,
+            "status": "unsat",
+            "sec": 175.27
+          }
+        ]
+      },
+      {
+        "shard": 8,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 394.37,
+        "split2": [
+          {
+            "shard": "8a",
+            "n_states": 35,
+            "status": "unsat",
+            "sec": 204.66
+          },
+          {
+            "shard": "8b",
+            "n_states": 36,
+            "status": "unsat",
+            "sec": 189.71
+          }
+        ]
+      },
+      {
+        "shard": 9,
+        "n_states": 72,
+        "status": "unknown",
+        "sec": 355.37,
+        "split2": [
+          {
+            "shard": "9a",
+            "n_states": 36,
+            "status": "unsat",
+            "sec": 142.57
+          },
+          {
+            "shard": "9b",
+            "n_states": 36,
+            "status": "unknown",
+            "sec": 212.8
+          }
+        ]
+      },
+      {
+        "shard": 10,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 362.89,
+        "split2": [
+          {
+            "shard": "10a",
+            "n_states": 35,
+            "status": "unsat",
+            "sec": 197.08
+          },
+          {
+            "shard": "10b",
+            "n_states": 36,
+            "status": "unsat",
+            "sec": 165.81
+          }
+        ]
+      },
+      {
+        "shard": 11,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 328.19,
+        "split2": [
+          {
+            "shard": "11a",
+            "n_states": 36,
+            "status": "unsat",
+            "sec": 161.43
+          },
+          {
+            "shard": "11b",
+            "n_states": 36,
+            "status": "unsat",
+            "sec": 166.76
+          }
+        ]
+      },
+      {
+        "shard": 12,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 324.48,
+        "split2": [
+          {
+            "shard": "12a",
+            "n_states": 35,
+            "status": "unsat",
+            "sec": 158.88
+          },
+          {
+            "shard": "12b",
+            "n_states": 36,
+            "status": "unsat",
+            "sec": 165.6
+          }
+        ]
+      },
+      {
+        "shard": 13,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 338.99,
+        "split2": [
+          {
+            "shard": "13a",
+            "n_states": 36,
+            "status": "unsat",
+            "sec": 137.34
+          },
+          {
+            "shard": "13b",
+            "n_states": 36,
+            "status": "unsat",
+            "sec": 201.65
+          }
+        ]
+      },
+      {
+        "shard": 14,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 367.92,
+        "split2": [
+          {
+            "shard": "14a",
+            "n_states": 35,
+            "status": "unsat",
+            "sec": 169.37
+          },
+          {
+            "shard": "14b",
+            "n_states": 36,
+            "status": "unsat",
+            "sec": 198.55
+          }
+        ]
+      },
+      {
+        "shard": 15,
+        "n_states": 72,
+        "status": "unknown",
+        "sec": 412.39,
+        "split2": [
+          {
+            "shard": "15a",
+            "n_states": 36,
+            "status": "unknown",
+            "sec": 210.77
+          },
+          {
+            "shard": "15b",
+            "n_states": 36,
+            "status": "unsat",
+            "sec": 201.62
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "batch_id": "zl16_w5_M12_wo1_tsh1_paired_13_37",
+    "family": "w5_I0",
+    "M": 12,
+    "wo": 1,
+    "t_sh": 1,
+    "mode": "paired_13_37",
+    "n_exterior_states": 1144,
+    "n_shards": 16,
+    "reused_shards": 0,
+    "status": "unknown",
+    "shards_unsat": 6,
+    "shards_unknown": 10,
+    "shards_sat": 0,
+    "wall_sec": 4651.67,
+    "shards": [
+      {
+        "shard": 0,
+        "n_states": 71,
+        "status": "unknown",
+        "sec": 390.16,
+        "split2": [
+          {
+            "shard": "0a",
+            "n_states": 35,
+            "status": "unknown",
+            "sec": 210.67
+          },
+          {
+            "shard": "0b",
+            "n_states": 36,
+            "status": "unsat",
+            "sec": 179.49
+          }
+        ]
+      },
+      {
+        "shard": 1,
+        "n_states": 72,
+        "status": "unknown",
+        "sec": 354.56,
+        "split2": [
+          {
+            "shard": "1a",
+            "n_states": 36,
+            "status": "unsat",
+            "sec": 144.26
+          },
+          {
+            "shard": "1b",
+            "n_states": 36,
+            "status": "unknown",
+            "sec": 210.3
+          }
+        ]
+      },
+      {
+        "shard": 2,
+        "n_states": 71,
+        "status": "unknown",
+        "sec": 340.51,
+        "split2": [
+          {
+            "shard": "2a",
+            "n_states": 35,
+            "status": "unsat",
+            "sec": 130.0
+          },
+          {
+            "shard": "2b",
+            "n_states": 36,
+            "status": "unknown",
+            "sec": 210.51
+          }
+        ]
+      },
+      {
+        "shard": 3,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 384.12,
+        "split2": [
+          {
+            "shard": "3a",
+            "n_states": 36,
+            "status": "unsat",
+            "sec": 199.46
+          },
+          {
+            "shard": "3b",
+            "n_states": 36,
+            "status": "unsat",
+            "sec": 184.66
+          }
+        ]
+      },
+      {
+        "shard": 4,
+        "n_states": 71,
+        "status": "unknown",
+        "sec": 404.54,
+        "split2": [
+          {
+            "shard": "4a",
+            "n_states": 35,
+            "status": "unknown",
+            "sec": 210.25
+          },
+          {
+            "shard": "4b",
+            "n_states": 36,
+            "status": "unsat",
+            "sec": 194.29
+          }
+        ]
+      },
+      {
+        "shard": 5,
+        "n_states": 72,
+        "status": "unknown",
+        "sec": 421.05,
+        "split2": [
+          {
+            "shard": "5a",
+            "n_states": 36,
+            "status": "unknown",
+            "sec": 210.83
+          },
+          {
+            "shard": "5b",
+            "n_states": 36,
+            "status": "unknown",
+            "sec": 210.22
+          }
+        ]
+      },
+      {
+        "shard": 6,
+        "n_states": 71,
+        "status": "unknown",
+        "sec": 362.74,
+        "split2": [
+          {
+            "shard": "6a",
+            "n_states": 35,
+            "status": "unknown",
+            "sec": 210.76
+          },
+          {
+            "shard": "6b",
+            "n_states": 36,
+            "status": "unsat",
+            "sec": 151.98
+          }
+        ]
+      },
+      {
+        "shard": 7,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 209.39
+      },
+      {
+        "shard": 8,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 209.65
+      },
+      {
+        "shard": 9,
+        "n_states": 72,
+        "status": "unknown",
+        "sec": 424.17,
+        "split2": [
+          {
+            "shard": "9a",
+            "n_states": 36,
+            "status": "unknown",
+            "sec": 213.87
+          },
+          {
+            "shard": "9b",
+            "n_states": 36,
+            "status": "unknown",
+            "sec": 210.3
+          }
+        ]
+      },
+      {
+        "shard": 10,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 401.11,
+        "split2": [
+          {
+            "shard": "10a",
+            "n_states": 35,
+            "status": "unsat",
+            "sec": 207.32
+          },
+          {
+            "shard": "10b",
+            "n_states": 36,
+            "status": "unsat",
+            "sec": 193.79
+          }
+        ]
+      },
+      {
+        "shard": 11,
+        "n_states": 72,
+        "status": "unknown",
+        "sec": 382.57,
+        "split2": [
+          {
+            "shard": "11a",
+            "n_states": 36,
+            "status": "unknown",
+            "sec": 210.17
+          },
+          {
+            "shard": "11b",
+            "n_states": 36,
+            "status": "unsat",
+            "sec": 172.4
+          }
+        ]
+      },
+      {
+        "shard": 12,
+        "n_states": 71,
+        "status": "unknown",
+        "sec": 424.94,
+        "split2": [
+          {
+            "shard": "12a",
+            "n_states": 35,
+            "status": "unknown",
+            "sec": 210.94
+          },
+          {
+            "shard": "12b",
+            "n_states": 36,
+            "status": "unknown",
+            "sec": 214.0
+          }
+        ]
+      },
+      {
+        "shard": 13,
+        "n_states": 72,
+        "status": "unknown",
+        "sec": 385.05,
+        "split2": [
+          {
+            "shard": "13a",
+            "n_states": 36,
+            "status": "unknown",
+            "sec": 210.58
+          },
+          {
+            "shard": "13b",
+            "n_states": 36,
+            "status": "unsat",
+            "sec": 174.47
+          }
+        ]
+      },
+      {
+        "shard": 14,
+        "n_states": 71,
+        "status": "unsat",
+        "sec": 294.87,
+        "split2": [
+          {
+            "shard": "14a",
+            "n_states": 35,
+            "status": "unsat",
+            "sec": 118.31
+          },
+          {
+            "shard": "14b",
+            "n_states": 36,
+            "status": "unsat",
+            "sec": 176.56
+          }
+        ]
+      },
+      {
+        "shard": 15,
+        "n_states": 72,
+        "status": "unsat",
+        "sec": 277.42,
+        "split2": [
+          {
+            "shard": "15a",
+            "n_states": 36,
+            "status": "unsat",
+            "sec": 145.92
+          },
+          {
+            "shard": "15b",
+            "n_states": 36,
+            "status": "unsat",
+            "sec": 131.5
+          }
+        ]
+      }
+    ]
+  }
+]

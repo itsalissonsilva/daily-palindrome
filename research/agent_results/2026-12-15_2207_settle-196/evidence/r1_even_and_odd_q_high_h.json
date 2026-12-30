@@ -1,0 +1,185 @@
+{
+  "r1_even": {
+    "best_d": 23,
+    "by_H": {
+      "26": {
+        "H": 26,
+        "init": 217,
+        "max_k": 3,
+        "d_tot": 23,
+        "trace": [
+          [
+            "GGGSSSSGSSSG",
+            201
+          ],
+          [
+            "GGGSSSSGSSSGSSSG",
+            136
+          ],
+          [
+            "GGGSSSSGSSSGSSSGSSSG",
+            42
+          ]
+        ],
+        "witness": {
+          "seed": "1354862813424205191339613159221905013142182673520",
+          "start_width": 49,
+          "end_width": 56,
+          "depth": 23,
+          "schedule": "GGGSSSSGSSSGSSSGSSSGSSS",
+          "earlier_F_steps": []
+        }
+      },
+      "30": {
+        "H": 30,
+        "init": 130,
+        "max_k": 1,
+        "d_tot": 15,
+        "trace": [
+          [
+            "GGGSSSSGSSSG",
+            123
+          ]
+        ],
+        "witness": null
+      },
+      "34": {
+        "H": 34,
+        "init": 192,
+        "max_k": 1,
+        "d_tot": 15,
+        "trace": [
+          [
+            "GGGSSSSGSSSG",
+            311
+          ]
+        ],
+        "witness": null
+      },
+      "38": {
+        "H": 38,
+        "init": 150,
+        "max_k": 1,
+        "d_tot": 15,
+        "trace": [
+          [
+            "GGGSSSSGSSSG",
+            382
+          ]
+        ],
+        "witness": null
+      },
+      "42": {
+        "H": 42,
+        "init": 331,
+        "max_k": 1,
+        "d_tot": 15,
+        "trace": [
+          [
+            "GGGSSSSGSSSG",
+            449
+          ]
+        ],
+        "witness": null
+      },
+      "46": {
+        "H": 46,
+        "init": 355,
+        "max_k": 1,
+        "d_tot": 15,
+        "trace": [
+          [
+            "GGGSSSSGSSSG",
+            1012
+          ]
+        ],
+        "witness": null
+      },
+      "50": {
+        "H": 50,
+        "init": 1012,
+        "max_k": 2,
+        "d_tot": 19,
+        "trace": [
+          [
+            "GGGSSSSGSSSG",
+            2853
+          ],
+          [
+            "GGGSSSSGSSSGSSSG",
+            621
+          ]
+        ],
+        "witness": null
+      },
+      "54": {
+        "H": 54,
+        "init": 1158,
+        "max_k": 3,
+        "d_tot": 23,
+        "trace": [
+          [
+            "GGGSSSSGSSSG",
+            7785
+          ],
+          [
+            "GGGSSSSGSSSGSSSG",
+            1624
+          ],
+          [
+            "GGGSSSSGSSSGSSSGSSSG",
+            537
+          ]
+        ],
+        "witness": null
+      },
+      "58": {
+        "H": 58,
+        "init": 1302,
+        "max_k": 3,
+        "d_tot": 23,
+        "trace": [
+          [
+            "GGGSSSSGSSSG",
+            8118
+          ],
+          [
+            "GGGSSSSGSSSGSSSG",
+            1309
+          ],
+          [
+            "GGGSSSSGSSSGSSSGSSSG",
+            149
+          ]
+        ],
+        "witness": null
+      }
+    }
+  },
+  "odd_q_high_h": {
+    "best_d": 27,
+    "by_H": {
+      "66": {
+        "H": 66,
+        "endW": 137,
+        "init": 123957,
+        "max_k": 3,
+        "trace": [
+          [
+            "GGGSSSSGSSSG",
+            77153
+          ],
+          [
+            "GGGSSSSGSSSGSSSG",
+            19221
+          ],
+          [
+            "GGGSSSSGSSSGSSSGSSSG",
+            223
+          ]
+        ],
+        "witness": null
+      }
+    }
+  }
+}

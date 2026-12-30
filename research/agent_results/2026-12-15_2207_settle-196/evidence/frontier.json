@@ -1,0 +1,166 @@
+{
+  "run_id": "2026-12-15_2207_settle-196",
+  "verdict": "OPEN",
+  "repo_commit": "90ebf124c0f6139ab9ba7af221c1ee347fb4f51f",
+  "python_version": "3.14.3",
+  "updated_at_sp": "2026-12-16 06:55",
+  "baseline_verified": {
+    "shared_history": true,
+    "odd_history_compact": true,
+    "test_odd_history": true
+  },
+  "standalone_audit_checks_passed": "22/22",
+  "lean_verified_theorems_total": 33,
+  "lean_verified_theorems": {
+    "GGSGExclusion.lean": {
+      "status": "VERIFIED",
+      "exit_code": 0,
+      "sorry_count": 0,
+      "axioms": ["propext", "Classical.choice", "Quot.sound"],
+      "theorems": ["Continuum.GGSGExclusion.decimal_ggsg_empty_F"]
+    },
+    "ConstantRowAndEvenF.lean": {
+      "status": "VERIFIED",
+      "exit_code": 0,
+      "sorry_count": 0,
+      "axioms": ["propext", "Classical.choice", "Quot.sound"],
+      "theorems": [
+        "Continuum.FlatExclusions.decimal_even_F_stay_halving",
+        "Continuum.FlatExclusions.decimal_even_F_no_first_stay",
+        "Continuum.FlatExclusions.decimal_even_F_first_implies_alt_quotient",
+        "Continuum.FlatExclusions.decimal_odd_const_row_bound",
+        "Continuum.FlatExclusions.decimal_196_avoids_odd_const_rows",
+        "Continuum.FlatExclusions.decimal_q2_even_bound",
+        "Continuum.FlatExclusions.decimal_196_avoids_q2_even"
+      ]
+    },
+    "NoNineStayParity.lean": {
+      "status": "VERIFIED",
+      "exit_code": 0,
+      "sorry_count": 0,
+      "axioms": ["propext", "Classical.choice", "Quot.sound"],
+      "theorems": [
+        "Continuum.NoNineStayParity.decimal_no_nine_even_stay_parity",
+        "Continuum.NoNineStayParity.decimal_f8_odd_halfsum_forces_growth_and_quotient",
+        "Continuum.NoNineStayParity.decimal_f8_odd_halfsum_drop_unreachable",
+        "Continuum.NoNineStayParity.decimal_stay_into_F_forbidden_sums"
+      ]
+    },
+    "GardenOfEdenFactor.lean": {
+      "status": "VERIFIED",
+      "exit_code": 0,
+      "sorry_count": 0,
+      "axioms": ["propext", "Classical.choice", "Quot.sound"],
+      "theorems": [
+        "Continuum.GardenOfEden.decimal_stay_forbids_00odd00",
+        "Continuum.GardenOfEden.decimal_growth_forbids_0nz0",
+        "Continuum.GardenOfEden.decimal_F_forbids_00odd00"
+      ]
+    },
+    "FZeroDensity.lean": {
+      "status": "VERIFIED",
+      "exit_code": 0,
+      "sorry_count": 0,
+      "axioms": ["propext", "Classical.choice", "Quot.sound"],
+      "theorems": [
+        "Continuum.FZeroDensity.growth_F_sound",
+        "Continuum.FZeroDensity.decimal_growth_F_prefix_bound",
+        "Continuum.FZeroDensity.stay_F_sound",
+        "Continuum.FZeroDensity.decimal_stay_F_prefix_bound",
+        "Continuum.FZeroDensity.decimal_stay_F8_prefix_bound",
+        "Continuum.FZeroDensity.decimal_depth1_F_sound",
+        "Continuum.FZeroDensity.decimal_depth1_F_zero_density"
+      ]
+    },
+    "Depth4EntropyBound.lean": {
+      "status": "VERIFIED",
+      "exit_code": 0,
+      "sorry_count": 0,
+      "axioms": ["propext", "Classical.choice", "Quot.sound"],
+      "theorems": [
+        "Continuum.Depth4Entropy.nfa_perron_bound",
+        "Continuum.Depth4Entropy.decimal_depth4_F_in_cover",
+        "Continuum.Depth4Entropy.decimal_depth4_F_cover_card",
+        "Continuum.Depth4Entropy.decimal_196_hit_in_depth4Cover"
+      ]
+    },
+    "TemplateObstructions.lean": {
+      "status": "VERIFIED",
+      "exit_code": 0,
+      "sorry_count": 0,
+      "axioms": ["propext", "Classical.choice", "Quot.sound"],
+      "theorems": [
+        "Continuum.TemplateObstructions.decimal_growth_zero_non_absorption",
+        "Continuum.TemplateObstructions.decimal_growth_eighteen_non_absorption",
+        "Continuum.TemplateObstructions.decimal_no_GGS_outer_cycle",
+        "Continuum.TemplateObstructions.decimal_no_GS_outer_cycle",
+        "Continuum.TemplateObstructions.decimal_no_GSS_outer_cycle"
+      ]
+    },
+    "DepthSufficesCounterexample.lean": {
+      "status": "VERIFIED",
+      "exit_code": 0,
+      "sorry_count": 0,
+      "axioms": ["propext", "Classical.choice", "Quot.sound"],
+      "theorems": [
+        "Continuum.DepthSufficesRefutation.seed_witness_properties",
+        "Continuum.DepthSufficesRefutation.decimal_scale_free_depth_suffices_false"
+      ]
+    }
+  },
+  "minimal_forbidden_F_factors_len_le_5": {
+    "depth1_G_U_S": {"len1_to_4": 0, "len5": 5, "exact": ["00100", "00300", "00500", "00700", "00900"]},
+    "depth4_G_SG_SSG_SSSG": {"len1_to_4": 0, "len5": 5, "exact": ["00100", "00300", "00500", "00700", "00900"]}
+  },
+  "exact_terminal_F_entropy": {
+    "S_on_F": {"dfa_states": 15, "lambda": 9.93720751, "lean_bound": "99373/10000"},
+    "S_on_F8": {"dfa_states": 4, "lambda": 8.75112023, "lean_bound": "87512/10000"},
+    "G_on_F": {"dfa_states": 10, "lambda": 6.69074500, "lean_bound": "6691/1000"},
+    "SG_NFA": {"states": 48, "reach": 40, "lambda_nfa": 6.460256, "exact_dfa_lambda": 6.35896036},
+    "SSG_NFA": {"states": 192, "reach": 146, "lambda_nfa": 6.528753, "exact_dfa_lambda": 6.41599312},
+    "SSSG_NFA": {"states": 768, "reach": 536, "lambda_nfa": 6.515575},
+    "depth4_cover_lean_bound": "1000^m * card <= 8588 * 6691^m"
+  },
+  "all_F_schedule_classification_d1_to_d8": {
+    "unrestricted_and_first_f_identical": true,
+    "surviving_counts_d1_to_d8": [2, 4, 8, 12, 21, 32, 51, 76],
+    "unique_exact_center_exclusion": "GGSG",
+    "all_76_d8_survivors_witnessed_at_W_le_19": true
+  },
+  "kraft_verified_all_width_flat_closures": {
+    "Q_c1_even": {"bound": 4, "leaves": 6, "lean": "Continuum.EvenFlat"},
+    "Q_c2_even": {"bound": 5, "leaves": 11, "lean": "lean/ConstantRowAndEvenF.lean"},
+    "Q_c3_even": {"bound": 13, "leaves": 7, "lean": null},
+    "Q_c3_odd": {"bound": 13, "leaves": 18, "lean": null},
+    "R_odd_all_r1_to_9": {"bound": 2, "leaves": 4, "lean": "lean/ConstantRowAndEvenF.lean"},
+    "R_3_even": {"bound": 4, "leaves": 7, "pool_states": 19, "lean": null},
+    "R_6_even": {"bound": 5, "leaves": 12, "pool_states": 123, "lean": null},
+    "R_7_even": {"bound": 9, "leaves": 9, "lean": null},
+    "R_5_even": {"bound": 12, "leaves": 12, "lean": null},
+    "Alt_odd_2periodic_all_90": {"closed": "90/90", "impossible_both_odd": 25, "kraft_closed": 65, "max_bound": 8},
+    "Alt_even_2periodic_90": {"closed": "84/90", "max_bound": 12, "still_open": [[1,1],[2,2],[4,4],[8,8],[9,4],[9,9]]}
+  },
+  "base10_regular_template_classification_T2_to_T10": {
+    "alternating_9k_all_lengths": "0/123",
+    "bulk_independent_acyclic_dags": "122/123 (max_DAG_depth <= 16)",
+    "unique_cyclic_schedule": "GSGSGSGS (T=8, N=244784)",
+    "gsgsgsgs_sccs": {
+      "two_20_cycles": {"len_A": 39, "len_B": 20, "erosion_speed": 0.211},
+      "positive_entropy_scc": {"states": 1104, "edges": 1168, "girth": 48, "lambda": 1.05346786, "h_top_bits": 0.075146, "len_A": 11, "erosion_speed": 0.139, "verified_GS_steps": 2400}
+    },
+    "control_bases_rediscovered": {"b2": "SG(2)", "b3": "SSGGG(7)", "b4": "SSG(2)", "b6": "SG(5)", "b8": "SSSG(2),SG(3)", "b11": "SSG(5)", "b16": "SSSSG(2)", "b17": "GSSSS(11),GGSSSS(29)"}
+  },
+  "decimal_depth_suffices_diagnostics": {
+    "scale_free_concrete_counterexample": {
+      "n": "329820030219081231189921920039813",
+      "source": "decimalOrbit seed_293 28",
+      "w": 132, "D": 264, "U": 33, "j": 9,
+      "exact_196_phase_all_265_steps": true,
+      "first_n_2w": true
+    },
+    "row_space_critical_alpha": 0.19,
+    "row_space_E_max_at_alpha_0_35": {"iid_0_55": 0.03803, "emp_0_6067": 0.05934},
+    "stationary_pF_unbiased_W16_to_18": [0.59841, 0.59708, 0.61980],
+    "orbit_196_t1_to_5000_mean_carry_col_frac": 0.44770
+  }
+}

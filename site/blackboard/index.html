@@ -1,0 +1,761 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Agent Blackboard</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #030505;
+      --panel: #080c0d;
+      --line: #233033;
+      --muted: #718085;
+      --text: #e7f0f1;
+      --signal: #7dffb2;
+      font-family: "IBM Plex Mono", "Cascadia Code", "SFMono-Regular", Consolas, monospace;
+    }
+
+    * { box-sizing: border-box; }
+
+    html,
+    body {
+      width: 100%;
+      height: 100%;
+      margin: 0;
+      overflow: hidden;
+      background: var(--bg);
+      color: var(--text);
+    }
+
+    body {
+      display: grid;
+      grid-template-rows: auto minmax(0, 1fr) auto;
+      min-width: 320px;
+    }
+
+    button { font: inherit; }
+
+    .topbar {
+      position: relative;
+      z-index: 10;
+      display: grid;
+      grid-template-columns: minmax(190px, auto) minmax(0, 1fr) auto;
+      align-items: center;
+      gap: 18px;
+      min-height: 66px;
+      padding: 10px 16px;
+      border-bottom: 1px solid #1d282a;
+      background: rgba(3, 5, 5, 0.96);
+    }
+
+    .identity {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      white-space: nowrap;
+    }
+
+    .identity h1 {
+      margin: 0;
+      font-size: 15px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+
+    .live-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--signal);
+      box-shadow: 0 0 14px rgba(125, 255, 178, 0.8);
+    }
+
+    .summary {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 22px;
+      min-width: 0;
+    }
+
+    .metric {
+      display: flex;
+      align-items: baseline;
+      gap: 7px;
+      white-space: nowrap;
+    }
+
+    .metric span {
+      color: var(--muted);
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .metric strong {
+      color: var(--text);
+      font-size: 14px;
+      font-weight: 500;
+    }
+
+    .controls {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 6px;
+    }
+
+    .control {
+      min-height: 34px;
+      padding: 7px 10px;
+      border: 1px solid #2a373a;
+      border-radius: 3px;
+      background: #090d0e;
+      color: #bfcacc;
+      cursor: pointer;
+      font-size: 12px;
+    }
+
+    .control:hover,
+    .control:focus-visible {
+      border-color: var(--signal);
+      color: var(--signal);
+      outline: none;
+    }
+
+    .control:disabled {
+      cursor: progress;
+      opacity: 0.55;
+    }
+
+    .zoom-readout {
+      min-width: 56px;
+      text-align: center;
+    }
+
+    .graph-viewport {
+      position: relative;
+      overflow: auto;
+      overscroll-behavior: contain;
+      cursor: grab;
+      background-color: var(--bg);
+      background-image:
+        linear-gradient(rgba(92, 124, 130, 0.075) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(92, 124, 130, 0.075) 1px, transparent 1px),
+        radial-gradient(circle at center, rgba(31, 54, 57, 0.2), transparent 55%);
+      background-size: 32px 32px, 32px 32px, 100% 100%;
+    }
+
+    .graph-viewport.dragging { cursor: grabbing; }
+
+    .graph-stage { position: relative; }
+
+    .graph-scene {
+      position: absolute;
+      inset: 0 auto auto 0;
+      transform-origin: top left;
+    }
+
+    .edge-layer,
+    .node-layer {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+    }
+
+    .node-layer { pointer-events: none; }
+
+    .agent-node,
+    .resource-node {
+      position: absolute;
+      pointer-events: auto;
+      border: 1px solid var(--node-color, #3b4b4f);
+      border-radius: 5px;
+      background: rgba(8, 12, 13, 0.97);
+      color: var(--text);
+      text-align: left;
+      box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.015), 0 14px 36px rgba(0, 0, 0, 0.3);
+    }
+
+    .agent-node {
+      width: 220px;
+      min-height: 132px;
+      padding: 14px 15px;
+      cursor: pointer;
+    }
+
+    .agent-node:hover,
+    .agent-node:focus-visible,
+    .agent-node[aria-expanded="true"] {
+      outline: none;
+      box-shadow: 0 0 0 1px var(--node-color), 0 0 32px color-mix(in srgb, var(--node-color) 25%, transparent);
+    }
+
+    .agent-node[aria-expanded="true"]::after {
+      content: "−";
+    }
+
+    .agent-node::after {
+      content: "+";
+      position: absolute;
+      top: 9px;
+      right: 11px;
+      color: var(--node-color);
+      font-size: 20px;
+      line-height: 1;
+    }
+
+    .agent-index,
+    .node-kind {
+      display: block;
+      margin-bottom: 9px;
+      color: var(--node-color);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    .agent-name {
+      display: block;
+      padding-right: 18px;
+      font-size: 15px;
+      font-weight: 650;
+      line-height: 1.25;
+    }
+
+    .agent-now {
+      display: -webkit-box;
+      margin-top: 10px;
+      overflow: hidden;
+      color: #93a2a5;
+      font-size: 11px;
+      line-height: 1.45;
+      -webkit-box-orient: vertical;
+      -webkit-line-clamp: 2;
+    }
+
+    .resource-node {
+      width: 170px;
+      min-height: 82px;
+      padding: 11px 12px;
+    }
+
+    .resource-node strong {
+      display: block;
+      font-size: 12px;
+      font-weight: 650;
+      line-height: 1.25;
+    }
+
+    .resource-node small {
+      display: -webkit-box;
+      margin-top: 6px;
+      overflow: hidden;
+      color: #78888c;
+      font-size: 10px;
+      line-height: 1.35;
+      -webkit-box-orient: vertical;
+      -webkit-line-clamp: 2;
+    }
+
+    .statusbar {
+      position: relative;
+      z-index: 10;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      min-height: 36px;
+      padding: 7px 16px;
+      border-top: 1px solid #1d282a;
+      background: #050808;
+      color: #78878a;
+      font-size: 11px;
+    }
+
+    #activity-message { color: #a8b5b7; }
+    #snapshot-time { white-space: nowrap; }
+
+    .error-state {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      z-index: 5;
+      width: min(440px, calc(100% - 32px));
+      padding: 22px;
+      transform: translate(-50%, -50%);
+      border: 1px solid #7c3333;
+      background: #120909;
+      color: #ffb3b3;
+      font-size: 13px;
+      line-height: 1.6;
+    }
+
+    @media (max-width: 920px) {
+      .topbar {
+        grid-template-columns: 1fr auto;
+        gap: 8px 12px;
+      }
+      .summary {
+        grid-column: 1 / -1;
+        grid-row: 2;
+        justify-content: flex-start;
+        gap: 14px;
+        overflow-x: auto;
+        padding-top: 6px;
+        border-top: 1px solid #172124;
+      }
+      .controls { grid-column: 2; grid-row: 1; }
+      .controls .full-label { display: none; }
+      .statusbar { align-items: flex-start; flex-direction: column; gap: 3px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      * { scroll-behavior: auto !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="identity">
+      <span class="live-dot" aria-hidden="true"></span>
+      <h1>Agent Blackboard</h1>
+    </div>
+
+    <div class="summary" aria-label="Pipeline summary">
+      <div class="metric"><span>cycle</span><strong id="metric-cycle">—</strong></div>
+      <div class="metric"><span>certified</span><strong id="metric-certified">—</strong></div>
+      <div class="metric"><span>queued</span><strong id="metric-queued">—</strong></div>
+      <div class="metric"><span>pipeline</span><strong id="metric-pipeline">loading</strong></div>
+    </div>
+
+    <div class="controls" aria-label="Graph controls">
+      <button class="control" id="expand-all" data-testid="expand-all" type="button" aria-label="Expand all agents"><span aria-hidden="true">⊕</span><span class="full-label"> Expand all</span></button>
+      <button class="control" id="collapse-all" data-testid="collapse-all" type="button" aria-label="Collapse all agents"><span aria-hidden="true">⊖</span><span class="full-label"> Collapse</span></button>
+      <button class="control" id="zoom-out" type="button" aria-label="Zoom out">−</button>
+      <span class="control zoom-readout" id="zoom-readout" aria-live="polite">100%</span>
+      <button class="control" id="zoom-in" type="button" aria-label="Zoom in">+</button>
+      <button class="control" id="refresh" data-testid="blackboard-refresh" type="button" aria-label="Refresh snapshot">↻</button>
+    </div>
+  </header>
+
+  <main class="graph-viewport" id="graph-viewport" aria-label="Expandable agent dependency graph">
+    <div class="graph-stage" id="graph-stage">
+      <div class="graph-scene" id="graph-scene">
+        <svg class="edge-layer" id="edge-layer" aria-hidden="true"></svg>
+        <div class="node-layer" id="node-layer"></div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="statusbar">
+    <span id="activity-message">Click an agent to reveal its tools, inputs, outputs, and evidence.</span>
+    <span id="snapshot-time">Public state only</span>
+  </footer>
+
+  <script>
+    const AGENT_COLORS = {
+      rm: '#ffb454',
+      comp: '#52c7ff',
+      strat: '#b89cff',
+      form: '#7dffb2',
+      chron: '#ff7eb6'
+    };
+
+    const expandedAgents = new Set();
+    const validAgentIds = Object.keys(AGENT_COLORS);
+    let publicState = null;
+    let dispatches = [];
+    let agents = [];
+    let zoom = 1;
+    let sceneSize = { width: 1900, height: 920 };
+    let dragState = null;
+
+    function text(value, fallback = 'Not recorded') {
+      if (value === null || value === undefined || value === '') return fallback;
+      return String(value);
+    }
+
+    function compact(value, length = 34) {
+      const normalized = text(value);
+      return normalized.length > length ? `${normalized.slice(0, length - 1)}…` : normalized;
+    }
+
+    function makeNode(tag, className, content) {
+      const node = document.createElement(tag);
+      node.className = className;
+      if (content !== undefined) node.textContent = content;
+      return node;
+    }
+
+    function makeResource(kind, label, detail) {
+      return { kind, label, detail };
+    }
+
+    function buildAgentModel() {
+      const frontier = Array.isArray(publicState?.frontier) ? publicState.frontier : [];
+      const proven = new Set(publicState?.proven_knowledge_base || []);
+      const activeItem = frontier.find(item => item.status === 'IN_PROGRESS');
+      const readyItem = frontier.find(item =>
+        item.status === 'QUEUED' && (item.dependencies || []).every(id => proven.has(id))
+      );
+      const queuedCount = frontier.filter(item => item.status === 'QUEUED').length;
+      const cycles = Array.isArray(publicState?.daily_cycles) ? publicState.daily_cycles : [];
+      const lastCycle = cycles.at(-1) || null;
+      const lastId = lastCycle?.certified_items?.[0] || Array.from(proven).at(-1);
+      const lastItem = frontier.find(item => item.id === lastId) || null;
+      const focus = activeItem || readyItem || lastItem;
+      const latestVolume = dispatches.find(item => item.kind === 'volume') || null;
+      const lemma = focus?.lemma_name || focus?.declaration_name || 'No declaration selected';
+      const certificate = lastItem?.last_telemetry?.certificate_id;
+      const empiricalTask = focus?.empirical_task?.type || 'No scan queued';
+      const cycle = Number(publicState?.current_cycle || 1);
+      const pipeline = activeItem ? 'running' : readyItem ? 'ready' : 'planning';
+
+      document.getElementById('metric-cycle').textContent = `#${String(cycle).padStart(2, '0')}`;
+      document.getElementById('metric-certified').textContent = String(proven.size);
+      document.getElementById('metric-queued').textContent = String(queuedCount);
+      document.getElementById('metric-pipeline').textContent = pipeline;
+
+      return [
+        {
+          id: 'rm',
+          name: 'Research Manager',
+          status: activeItem ? 'ACTIVE' : readyItem ? 'READY' : 'PLANNING',
+          now: activeItem ? `Coordinating ${activeItem.id}` : readyItem ? `Preparing ${readyItem.id}` : 'Reviewing the curriculum frontier',
+          resources: [
+            makeResource('state', 'pm_state.json', `${frontier.length} curriculum items`),
+            makeResource('system', 'Curriculum DAG', `${proven.size} certified dependencies`),
+            makeResource('gate', 'Dependency gate', `${queuedCount} queued candidates`),
+            makeResource('input', 'Current focus', focus ? `${focus.id} · ${focus.title}` : 'No item selected'),
+            makeResource('output', 'Next assignment', activeItem?.id || readyItem?.id || 'Roadmap review'),
+            makeResource('evidence', 'Cycle ledger', lastCycle ? `Cycle ${lastCycle.cycle} recorded` : 'No cycle recorded')
+          ]
+        },
+        {
+          id: 'comp',
+          name: 'Computationalist',
+          status: activeItem ? 'CYCLE OPEN' : readyItem ? 'WAITING' : 'STANDBY',
+          now: activeItem ? `Scanning ${activeItem.id}` : readyItem ? `Waiting for ${readyItem.id}` : 'No empirical scan queued',
+          resources: [
+            makeResource('runtime', 'Python 3.14', 'Deterministic finite search'),
+            makeResource('tool', 'Experimenter', 'Candidate-specific analyzer'),
+            makeResource('gate', 'Counterexample gate', 'Rejects failed hypotheses'),
+            makeResource('input', 'Empirical task', empiricalTask),
+            makeResource('output', 'Test record', lastCycle ? `${lastCycle.empirical_tests || 0} tests in cycle ${lastCycle.cycle}` : 'No result'),
+            makeResource('evidence', 'Research log', 'Public aggregate only')
+          ]
+        },
+        {
+          id: 'strat',
+          name: 'Proof Strategist',
+          status: activeItem ? 'CYCLE OPEN' : readyItem ? 'WAITING' : 'STANDBY',
+          now: activeItem ? `Planning ${activeItem.id}` : 'No proof decomposition queued',
+          resources: [
+            makeResource('tool', 'Strategy catalog', 'Proof pattern selection'),
+            makeResource('method', 'Exact target map', 'Module + declaration contract'),
+            makeResource('gate', 'Proof obligation', 'No silent target substitution'),
+            makeResource('input', 'Lean module', focus?.module || 'No module selected'),
+            makeResource('output', 'Declaration', compact(lemma, 42)),
+            makeResource('evidence', 'Latest target', lastItem?.id || 'No completed target')
+          ]
+        },
+        {
+          id: 'form',
+          name: 'Formalizer',
+          status: activeItem ? 'CYCLE OPEN' : certificate ? 'CERTIFIED' : 'STANDBY',
+          now: activeItem ? `Verifying ${activeItem.id}` : 'Kernel idle after latest certificate',
+          resources: [
+            makeResource('runtime', 'Lean 4.34.0', 'Trusted verification kernel'),
+            makeResource('tool', 'lake build', 'Whole-library integrity check'),
+            makeResource('tool', 'lake env lean', 'Exact module compilation'),
+            makeResource('input', 'Declaration', compact(`Continuum.${lemma}`, 42)),
+            makeResource('output', 'Proof status', lastItem ? `${lastItem.id} · ${lastItem.status}` : 'No result'),
+            makeResource('evidence', 'Certificate', certificate ? `${certificate.slice(0, 18)}…` : 'No certificate')
+          ]
+        },
+        {
+          id: 'chron',
+          name: 'Scientific Chronicler',
+          status: activeItem ? 'WAITING' : latestVolume ? 'PUBLISHED' : 'STANDBY',
+          now: activeItem ? `Waiting on cycle ${cycle}` : latestVolume ? `${latestVolume.label} is public` : 'No publication queued',
+          resources: [
+            makeResource('tool', 'Markdown publisher', 'Daily and weekly artifacts'),
+            makeResource('state', 'dispatches.json', `${dispatches.length} public entries`),
+            makeResource('system', 'Static site index', 'Article mirror + metadata'),
+            makeResource('input', 'Cycle outcome', lastCycle ? `Cycle ${lastCycle.cycle}` : 'No outcome'),
+            makeResource('output', 'Latest dispatch', latestVolume?.filename || 'No volume'),
+            makeResource('evidence', 'Publication state', latestVolume?.status || 'No status')
+          ]
+        }
+      ];
+    }
+
+    function createEdge(svg, from, to, color, className, arrow = false) {
+      const line = document.createElementNS('http://www.w3.org/2000/svg', 'line');
+      line.setAttribute('x1', String(from.x));
+      line.setAttribute('y1', String(from.y));
+      line.setAttribute('x2', String(to.x));
+      line.setAttribute('y2', String(to.y));
+      line.setAttribute('stroke', color);
+      line.setAttribute('stroke-width', className === 'pipeline' ? '1.5' : '1');
+      line.setAttribute('stroke-opacity', className === 'pipeline' ? '0.66' : '0.42');
+      line.setAttribute('stroke-dasharray', className === 'resource' ? '4 5' : '0');
+      if (arrow) line.setAttribute('marker-end', 'url(#arrowhead)');
+      svg.appendChild(line);
+    }
+
+    function layoutFor(agentList) {
+      const narrow = window.innerWidth < 900;
+      if (narrow) {
+        const positions = agentList.map((agent, index) => ({
+          agent,
+          x: 250,
+          y: 175 + index * 430
+        }));
+        return { narrow, width: 720, height: 270 + agentList.length * 430, positions };
+      }
+      const positions = agentList.map((agent, index) => ({
+        agent,
+        x: 90 + index * 380,
+        y: 390
+      }));
+      return { narrow, width: 1900, height: 930, positions };
+    }
+
+    function resourcePositions(parent, narrow) {
+      if (narrow) {
+        return [
+          { x: 34, y: parent.y - 110 },
+          { x: 516, y: parent.y - 110 },
+          { x: 34, y: parent.y + 34 },
+          { x: 516, y: parent.y + 34 },
+          { x: 34, y: parent.y + 178 },
+          { x: 516, y: parent.y + 178 }
+        ];
+      }
+      return [
+        { x: parent.x - 30, y: 70 },
+        { x: parent.x + 150, y: 165 },
+        { x: parent.x - 30, y: 260 },
+        { x: parent.x + 150, y: 565 },
+        { x: parent.x - 30, y: 660 },
+        { x: parent.x + 150, y: 755 }
+      ];
+    }
+
+    function addAgentNode(layer, positioned, index) {
+      const { agent, x, y } = positioned;
+      const button = makeNode('button', 'agent-node');
+      button.type = 'button';
+      button.style.left = `${x}px`;
+      button.style.top = `${y}px`;
+      button.style.setProperty('--node-color', AGENT_COLORS[agent.id]);
+      button.dataset.agentId = agent.id;
+      button.dataset.testid = `agent-${agent.id}`;
+      button.setAttribute('aria-expanded', String(expandedAgents.has(agent.id)));
+      button.setAttribute('aria-label', `${agent.name}, ${agent.status}. Toggle connected resources.`);
+
+      const meta = makeNode('span', 'agent-index', `${String(index + 1).padStart(2, '0')} / ${agent.status}`);
+      const name = makeNode('span', 'agent-name', agent.name);
+      const now = makeNode('span', 'agent-now', agent.now);
+      button.append(meta, name, now);
+      button.addEventListener('click', () => toggleAgent(agent.id));
+      layer.appendChild(button);
+    }
+
+    function addResourceNode(layer, resource, position, agent) {
+      const node = makeNode('div', 'resource-node');
+      node.style.left = `${position.x}px`;
+      node.style.top = `${position.y}px`;
+      node.style.setProperty('--node-color', AGENT_COLORS[agent.id]);
+      node.dataset.agentResource = agent.id;
+
+      const kind = makeNode('span', 'node-kind', resource.kind);
+      const label = makeNode('strong', '', resource.label);
+      const detail = makeNode('small', '', resource.detail);
+      node.append(kind, label, detail);
+      layer.appendChild(node);
+    }
+
+    function renderGraph({ preserveScroll = true } = {}) {
+      const viewport = document.getElementById('graph-viewport');
+      const previous = { left: viewport.scrollLeft, top: viewport.scrollTop };
+      const layout = layoutFor(agents);
+      sceneSize = { width: layout.width, height: layout.height };
+
+      const stage = document.getElementById('graph-stage');
+      const scene = document.getElementById('graph-scene');
+      const svg = document.getElementById('edge-layer');
+      const layer = document.getElementById('node-layer');
+      stage.style.width = `${sceneSize.width * zoom}px`;
+      stage.style.height = `${sceneSize.height * zoom}px`;
+      scene.style.width = `${sceneSize.width}px`;
+      scene.style.height = `${sceneSize.height}px`;
+      scene.style.transform = `scale(${zoom})`;
+      svg.setAttribute('viewBox', `0 0 ${sceneSize.width} ${sceneSize.height}`);
+      svg.replaceChildren();
+      layer.replaceChildren();
+
+      const defs = document.createElementNS('http://www.w3.org/2000/svg', 'defs');
+      const marker = document.createElementNS('http://www.w3.org/2000/svg', 'marker');
+      marker.setAttribute('id', 'arrowhead');
+      marker.setAttribute('viewBox', '0 0 10 10');
+      marker.setAttribute('refX', '8');
+      marker.setAttribute('refY', '5');
+      marker.setAttribute('markerWidth', '6');
+      marker.setAttribute('markerHeight', '6');
+      marker.setAttribute('orient', 'auto-start-reverse');
+      const arrow = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+      arrow.setAttribute('d', 'M 0 0 L 10 5 L 0 10 z');
+      arrow.setAttribute('fill', '#596a6e');
+      marker.appendChild(arrow);
+      defs.appendChild(marker);
+      svg.appendChild(defs);
+
+      layout.positions.forEach((positioned, index) => {
+        addAgentNode(layer, positioned, index);
+        if (index < layout.positions.length - 1) {
+          const next = layout.positions[index + 1];
+          const from = layout.narrow
+            ? { x: positioned.x + 110, y: positioned.y + 132 }
+            : { x: positioned.x + 220, y: positioned.y + 66 };
+          const to = layout.narrow
+            ? { x: next.x + 110, y: next.y }
+            : { x: next.x, y: next.y + 66 };
+          createEdge(svg, from, to, '#596a6e', 'pipeline', true);
+        }
+
+        if (!expandedAgents.has(positioned.agent.id)) return;
+        const childPositions = resourcePositions(positioned, layout.narrow);
+        positioned.agent.resources.forEach((resource, resourceIndex) => {
+          const child = childPositions[resourceIndex];
+          const from = { x: positioned.x + 110, y: positioned.y + 66 };
+          const to = { x: child.x + 85, y: child.y + 41 };
+          createEdge(svg, from, to, AGENT_COLORS[positioned.agent.id], 'resource');
+          addResourceNode(layer, resource, child, positioned.agent);
+        });
+      });
+
+      document.getElementById('zoom-readout').textContent = `${Math.round(zoom * 100)}%`;
+      if (preserveScroll) {
+        viewport.scrollLeft = previous.left;
+        viewport.scrollTop = previous.top;
+      }
+    }
+
+    function toggleAgent(agentId) {
+      if (expandedAgents.has(agentId)) {
+        expandedAgents.delete(agentId);
+      } else {
+        expandedAgents.add(agentId);
+      }
+      const agent = agents.find(item => item.id === agentId);
+      document.getElementById('activity-message').textContent = expandedAgents.has(agentId)
+        ? `${agent.name}: showing six connected operational nodes.`
+        : `${agent.name}: resource cluster collapsed.`;
+      updateQuery();
+      renderGraph();
+    }
+
+    function updateQuery() {
+      const url = new URL(window.location.href);
+      url.searchParams.delete('agent');
+      if (expandedAgents.size) url.searchParams.set('expand', Array.from(expandedAgents).join(','));
+      else url.searchParams.delete('expand');
+      window.history.replaceState({}, '', url);
+    }
+
+    function setZoom(nextZoom) {
+      zoom = Math.min(1.35, Math.max(0.55, nextZoom));
+      renderGraph();
+    }
+
+    function restoreExpansionFromQuery() {
+      const params = new URLSearchParams(window.location.search);
+      const requested = params.get('expand')?.split(',') || [];
+      const legacyAgent = params.get('agent');
+      if (legacyAgent) requested.push(legacyAgent);
+      requested.filter(id => validAgentIds.includes(id)).forEach(id => expandedAgents.add(id));
+    }
+
+    async function loadSnapshot() {
+      const refresh = document.getElementById('refresh');
+      refresh.disabled = true;
+      try {
+        const [stateResponse, dispatchResponse] = await Promise.all([
+          fetch('/pm_state.json', { cache: 'no-store' }),
+          fetch('/dispatches.json', { cache: 'no-store' })
+        ]);
+        if (!stateResponse.ok || !dispatchResponse.ok) throw new Error('Public state endpoint unavailable');
+        publicState = await stateResponse.json();
+        dispatches = await dispatchResponse.json();
+        agents = buildAgentModel();
+        document.querySelector('.error-state')?.remove();
+        renderGraph();
+        document.getElementById('snapshot-time').textContent = `Snapshot ${new Date().toLocaleString()} · public state only`;
+      } catch (error) {
+        const existing = document.querySelector('.error-state');
+        if (!existing) {
+          const errorBox = makeNode('div', 'error-state', 'The public pipeline snapshot could not be loaded. Refresh the graph when the local server is available.');
+          document.getElementById('graph-viewport').appendChild(errorBox);
+        }
+        document.getElementById('metric-pipeline').textContent = 'offline';
+      } finally {
+        refresh.disabled = false;
+      }
+    }
+
+    function bindControls() {
+      document.getElementById('expand-all').addEventListener('click', () => {
+        validAgentIds.forEach(id => expandedAgents.add(id));
+        updateQuery();
+        renderGraph();
+        document.getElementById('activity-message').textContent = 'All agent resource clusters expanded.';
+      });
+      document.getElementById('collapse-all').addEventListener('click', () => {
+        expandedAgents.clear();
+        updateQuery();
+        renderGraph();
+        document.getElementById('activity-message').textContent = 'All agent resource clusters collapsed.';
+      });
+      document.getElementById('zoom-out').addEventListener('click', () => setZoom(zoom - 0.1));
+      document.getElementById('zoom-in').addEventListener('click', () => setZoom(zoom + 0.1));
+      document.getElementById('refresh').addEventListener('click', loadSnapshot);
+
+      const viewport = document.getElementById('graph-viewport');
+      viewport.addEventListener('pointerdown', event => {
+        if (event.target.closest('button')) return;
+        dragState = {
+          x: event.clientX,
+          y: event.clientY,
+          left: viewport.scrollLeft,
+          top: viewport.scrollTop
+        };
+        viewport.classList.add('dragging');
+        viewport.setPointerCapture(event.pointerId);
+      });
+      viewport.addEventListener('pointermove', event => {
+        if (!dragState) return;
+        viewport.scrollLeft = dragState.left - (event.clientX - dragState.x);
+        viewport.scrollTop = dragState.top - (event.clientY - dragState.y);
+      });
+      const stopDrag = () => {
+        dragState = null;
+        viewport.classList.remove('dragging');
+      };
+      viewport.addEventListener('pointerup', stopDrag);
+      viewport.addEventListener('pointercancel', stopDrag);
+    }
+
+    restoreExpansionFromQuery();
+    bindControls();
+    loadSnapshot();
+    window.addEventListener('resize', () => renderGraph());
+  </script>
+</body>
+</html>

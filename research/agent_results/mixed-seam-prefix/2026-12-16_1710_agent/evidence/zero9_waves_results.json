@@ -1,0 +1,210 @@
+[
+  {
+    "phase": "strip",
+    "name": "L4_2_10",
+    "P": 8,
+    "W": 10,
+    "status": "sat",
+    "sec": 2.07
+  },
+  {
+    "phase": "strip",
+    "name": "L4_2_10",
+    "P": 8,
+    "W": 12,
+    "status": "sat",
+    "sec": 4.5
+  },
+  {
+    "phase": "strip",
+    "name": "L4_2_10",
+    "P": 8,
+    "W": 14,
+    "status": "unknown",
+    "sec": 15.04
+  },
+  {
+    "phase": "phys",
+    "name": "L4_2_10",
+    "P": 8,
+    "n": 3,
+    "all_unsat": true
+  },
+  {
+    "phase": "phys",
+    "name": "L4_2_10",
+    "P": 8,
+    "n": 4,
+    "all_unsat": true
+  },
+  {
+    "phase": "phys",
+    "name": "L4_2_10",
+    "P": 8,
+    "n": 5,
+    "all_unsat": true
+  },
+  {
+    "phase": "phys",
+    "name": "L4_2_10",
+    "P": 8,
+    "n": 6,
+    "all_unsat": true
+  },
+  {
+    "phase": "phys",
+    "name": "L4_2_10",
+    "P": 8,
+    "n": 7,
+    "all_unsat": true
+  },
+  {
+    "phase": "phys",
+    "name": "L4_2_10",
+    "P": 8,
+    "n": 8,
+    "all_unsat": true
+  },
+  {
+    "phase": "phys",
+    "name": "L4_2_10",
+    "P": 8,
+    "n": 9,
+    "all_unsat": true
+  },
+  {
+    "phase": "phys",
+    "name": "L4_2_10",
+    "P": 8,
+    "n": 10,
+    "all_unsat": false
+  },
+  {
+    "phase": "strip",
+    "name": "L4_4_2",
+    "P": 8,
+    "W": 10,
+    "status": "sat",
+    "sec": 1.05
+  },
+  {
+    "phase": "strip",
+    "name": "L4_4_2",
+    "P": 8,
+    "W": 12,
+    "status": "unsat",
+    "sec": 1.25
+  },
+  {
+    "phase": "strip",
+    "name": "L4_14_16",
+    "P": 8,
+    "W": 10,
+    "status": "sat",
+    "sec": 1.53
+  },
+  {
+    "phase": "strip",
+    "name": "L4_14_16",
+    "P": 8,
+    "W": 12,
+    "status": "unsat",
+    "sec": 1.63
+  },
+  {
+    "phase": "strip",
+    "name": "L4_16_8",
+    "P": 8,
+    "W": 10,
+    "status": "sat",
+    "sec": 1.6
+  },
+  {
+    "phase": "strip",
+    "name": "L4_16_8",
+    "P": 8,
+    "W": 12,
+    "status": "sat",
+    "sec": 4.44
+  },
+  {
+    "phase": "strip",
+    "name": "L4_16_8",
+    "P": 8,
+    "W": 14,
+    "status": "unknown",
+    "sec": 15.03
+  },
+  {
+    "phase": "phys",
+    "name": "L4_16_8",
+    "P": 8,
+    "n": 3,
+    "all_unsat": true
+  },
+  {
+    "phase": "phys",
+    "name": "L4_16_8",
+    "P": 8,
+    "n": 4,
+    "all_unsat": true
+  },
+  {
+    "phase": "phys",
+    "name": "L4_16_8",
+    "P": 8,
+    "n": 5,
+    "all_unsat": true
+  },
+  {
+    "phase": "phys",
+    "name": "L4_16_8",
+    "P": 8,
+    "n": 6,
+    "all_unsat": true
+  },
+  {
+    "phase": "phys",
+    "name": "L4_16_8",
+    "P": 8,
+    "n": 7,
+    "all_unsat": true
+  },
+  {
+    "phase": "phys",
+    "name": "L4_16_8",
+    "P": 8,
+    "n": 8,
+    "all_unsat": true
+  },
+  {
+    "phase": "phys",
+    "name": "L4_16_8",
+    "P": 8,
+    "n": 9,
+    "all_unsat": true
+  },
+  {
+    "phase": "phys",
+    "name": "L4_16_8",
+    "P": 8,
+    "n": 10,
+    "all_unsat": false
+  },
+  {
+    "phase": "strip",
+    "name": "L3_18_0",
+    "P": 12,
+    "W": 10,
+    "status": "sat",
+    "sec": 5.71
+  },
+  {
+    "phase": "strip",
+    "name": "L3_18_0",
+    "P": 12,
+    "W": 12,
+    "status": "unsat",
+    "sec": 5.83
+  }
+]

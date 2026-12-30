@@ -1,0 +1,433 @@
+{
+  "results": [
+    {
+      "name": "CONTROL_w5_I0",
+      "L": 12,
+      "P": 48,
+      "jointP": 48,
+      "distinctPins": 2,
+      "ctrlSurvived": true,
+      "hits": [],
+      "pinResults": [
+        {
+          "pin": 0,
+          "firstNonRigid": 1,
+          "diedAt": null,
+          "cappedAt": 18,
+          "lastDepth": {
+            "d": 17,
+            "minE": 5329,
+            "maxE": 27339
+          },
+          "profile": "0:1 1:4 2:11 3:18 4:54 5:60 6:106 7:195 8:176 9:315 10:558 11:1246 12:1708 13:3424 14:4623 15:8319 16:16572 17:27339"
+        },
+        {
+          "pin": 1,
+          "firstNonRigid": 1,
+          "diedAt": null,
+          "cappedAt": 18,
+          "lastDepth": {
+            "d": 17,
+            "minE": 5722,
+            "maxE": 29247
+          },
+          "profile": "0:1 1:4 2:12 3:34 4:41 5:54 6:76 7:106 8:315 9:558 10:985 11:1255 12:2556 13:3421 14:6159 15:11280 16:18395 17:29247"
+        }
+      ],
+      "sec": 48.32
+    },
+    {
+      "name": "w8_L18_pairs4_idx0",
+      "L": 18,
+      "P": 72,
+      "jointP": 72,
+      "distinctPins": 1,
+      "ctrlSurvived": true,
+      "hits": [],
+      "pinResults": [
+        {
+          "pin": 0,
+          "firstNonRigid": 1,
+          "diedAt": null,
+          "cappedAt": 16,
+          "lastDepth": {
+            "d": 15,
+            "minE": 5093,
+            "maxE": 30783
+          },
+          "profile": "0:1 1:4 2:12 3:26 4:71 5:143 6:200 7:415 8:645 9:833 10:1553 11:2417 12:5564 13:10328 14:14930 15:30783"
+        }
+      ],
+      "sec": 28.45,
+      "w": 8,
+      "n_pairs": 4,
+      "zeroInternal9": true,
+      "tile": [
+        9,
+        12,
+        17,
+        12,
+        8,
+        8,
+        12,
+        17,
+        12,
+        9,
+        6,
+        1,
+        6,
+        10,
+        10,
+        6,
+        1,
+        6
+      ]
+    },
+    {
+      "name": "w10_L22_pairs2_idx1",
+      "L": 22,
+      "P": 44,
+      "jointP": 44,
+      "distinctPins": 1,
+      "ctrlSurvived": true,
+      "hits": [],
+      "pinResults": [
+        {
+          "pin": 0,
+          "firstNonRigid": 1,
+          "diedAt": null,
+          "cappedAt": null,
+          "lastDepth": {
+            "d": 18,
+            "minE": 1,
+            "maxE": 12
+          },
+          "profile": "0:1 1:2 2:3 3:5 4:12 5:12 6:12 7:12 8:12 9:12 10:12 11:12 12:12 13:12 14:12 15:12 16:12 17:12 18:12"
+        }
+      ],
+      "sec": 0.13,
+      "w": 10,
+      "n_pairs": 2,
+      "zeroInternal9": false,
+      "tile": [
+        9,
+        18,
+        0,
+        9,
+        18,
+        5,
+        5,
+        18,
+        9,
+        0,
+        18,
+        9,
+        0,
+        18,
+        9,
+        0,
+        13,
+        13,
+        0,
+        9,
+        18,
+        0
+      ]
+    },
+    {
+      "name": "w11_L24_pairs2_idx2",
+      "L": 24,
+      "P": 48,
+      "jointP": 48,
+      "distinctPins": 1,
+      "ctrlSurvived": true,
+      "hits": [],
+      "pinResults": [
+        {
+          "pin": 0,
+          "firstNonRigid": 1,
+          "diedAt": null,
+          "cappedAt": null,
+          "lastDepth": {
+            "d": 18,
+            "minE": 1,
+            "maxE": 5
+          },
+          "profile": "0:1 1:2 2:3 3:5 4:5 5:5 6:5 7:5 8:5 9:5 10:5 11:5 12:5 13:5 14:5 15:5 16:5 17:5 18:5"
+        }
+      ],
+      "sec": 0.1,
+      "w": 11,
+      "n_pairs": 2,
+      "zeroInternal9": false,
+      "tile": [
+        9,
+        18,
+        5,
+        5,
+        18,
+        9,
+        2,
+        9,
+        18,
+        5,
+        5,
+        18,
+        9,
+        0,
+        13,
+        13,
+        0,
+        9,
+        16,
+        9,
+        0,
+        13,
+        13,
+        0
+      ]
+    },
+    {
+      "name": "w11_L24_pairs4_idx3",
+      "L": 24,
+      "P": 48,
+      "jointP": 48,
+      "distinctPins": 2,
+      "ctrlSurvived": true,
+      "hits": [],
+      "pinResults": [
+        {
+          "pin": 0,
+          "firstNonRigid": 1,
+          "diedAt": null,
+          "cappedAt": 13,
+          "lastDepth": {
+            "d": 12,
+            "minE": 9247,
+            "maxE": 31015
+          },
+          "profile": "0:1 1:4 2:12 3:26 4:82 5:180 6:350 7:654 8:1327 9:2761 10:5782 11:14253 12:31015"
+        },
+        {
+          "pin": 1,
+          "firstNonRigid": 1,
+          "diedAt": null,
+          "cappedAt": 13,
+          "lastDepth": {
+            "d": 12,
+            "minE": 6537,
+            "maxE": 25876
+          },
+          "profile": "0:1 1:4 2:12 3:26 4:82 5:166 6:312 7:742 8:1431 9:2847 10:5878 11:11764 12:25876"
+        }
+      ],
+      "sec": 39.92,
+      "w": 11,
+      "n_pairs": 4,
+      "zeroInternal9": true,
+      "tile": [
+        9,
+        13,
+        8,
+        6,
+        4,
+        6,
+        8,
+        6,
+        4,
+        6,
+        8,
+        13,
+        9,
+        5,
+        10,
+        12,
+        14,
+        12,
+        10,
+        12,
+        14,
+        12,
+        10,
+        5
+      ]
+    },
+    {
+      "name": "w12_L26_pairs2_idx4",
+      "L": 26,
+      "P": 52,
+      "jointP": 52,
+      "distinctPins": 1,
+      "ctrlSurvived": true,
+      "hits": [],
+      "pinResults": [
+        {
+          "pin": 0,
+          "firstNonRigid": 1,
+          "diedAt": null,
+          "cappedAt": null,
+          "lastDepth": {
+            "d": 18,
+            "minE": 35,
+            "maxE": 386
+          },
+          "profile": "0:1 1:2 2:4 3:8 4:18 5:25 6:40 7:73 8:118 9:176 10:230 11:254 12:297 13:386 14:386 15:386 16:386 17:386 18:386"
+        }
+      ],
+      "sec": 0.83,
+      "w": 12,
+      "n_pairs": 2,
+      "zeroInternal9": false,
+      "tile": [
+        9,
+        11,
+        3,
+        15,
+        7,
+        9,
+        15,
+        15,
+        9,
+        7,
+        15,
+        3,
+        11,
+        9,
+        7,
+        15,
+        3,
+        11,
+        9,
+        3,
+        3,
+        9,
+        11,
+        3,
+        15,
+        7
+      ]
+    },
+    {
+      "name": "w12_L26_pairs4_idx5",
+      "L": 26,
+      "P": 104,
+      "jointP": 104,
+      "distinctPins": 1,
+      "ctrlSurvived": true,
+      "hits": [],
+      "pinResults": [
+        {
+          "pin": 0,
+          "firstNonRigid": 1,
+          "diedAt": null,
+          "cappedAt": 16,
+          "lastDepth": {
+            "d": 15,
+            "minE": 1992,
+            "maxE": 26820
+          },
+          "profile": "0:1 1:6 2:12 3:30 4:84 5:116 6:182 7:437 8:844 9:1317 10:1874 11:3648 12:5658 13:9235 14:16327 15:26820"
+        }
+      ],
+      "sec": 34.44,
+      "w": 12,
+      "n_pairs": 4,
+      "zeroInternal9": true,
+      "tile": [
+        9,
+        15,
+        8,
+        15,
+        2,
+        15,
+        4,
+        4,
+        15,
+        2,
+        15,
+        8,
+        15,
+        9,
+        3,
+        10,
+        3,
+        16,
+        3,
+        14,
+        14,
+        3,
+        16,
+        3,
+        10,
+        3
+      ]
+    },
+    {
+      "name": "w12_L26_pairs4_idx6",
+      "L": 26,
+      "P": 52,
+      "jointP": 52,
+      "distinctPins": 2,
+      "ctrlSurvived": true,
+      "hits": [],
+      "pinResults": [
+        {
+          "pin": 0,
+          "firstNonRigid": 1,
+          "diedAt": null,
+          "cappedAt": 14,
+          "lastDepth": {
+            "d": 13,
+            "minE": 4126,
+            "maxE": 26569
+          },
+          "profile": "0:1 1:4 2:10 3:18 4:48 5:119 6:168 7:416 8:811 9:1668 10:3728 11:6901 12:14119 13:26569"
+        },
+        {
+          "pin": 1,
+          "firstNonRigid": 1,
+          "diedAt": null,
+          "cappedAt": 14,
+          "lastDepth": {
+            "d": 13,
+            "minE": 4126,
+            "maxE": 26569
+          },
+          "profile": "0:1 1:4 2:10 3:18 4:48 5:119 6:168 7:416 8:811 9:1668 10:3728 11:6901 12:14119 13:26569"
+        }
+      ],
+      "sec": 30.81,
+      "w": 12,
+      "n_pairs": 4,
+      "zeroInternal9": false,
+      "tile": [
+        9,
+        12,
+        5,
+        10,
+        9,
+        17,
+        2,
+        2,
+        17,
+        9,
+        10,
+        5,
+        12,
+        9,
+        6,
+        13,
+        8,
+        9,
+        1,
+        16,
+        16,
+        1,
+        9,
+        8,
+        13,
+        6
+      ]
+    }
+  ]
+}

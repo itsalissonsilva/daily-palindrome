@@ -1,0 +1,154 @@
+{
+  "R_2_odd": {
+    "q0": 2,
+    "qi": 2,
+    "is_odd": true,
+    "leaves": [
+      "G",
+      "S"
+    ],
+    "pool_sizes": {
+      "G": 7,
+      "S": 1
+    },
+    "total_states": 8
+  },
+  "R_6_odd": {
+    "q0": 6,
+    "qi": 6,
+    "is_odd": true,
+    "leaves": [
+      "G",
+      "S"
+    ],
+    "pool_sizes": {
+      "G": 7,
+      "S": 1
+    },
+    "total_states": 8
+  },
+  "R_4_odd": {
+    "q0": 4,
+    "qi": 4,
+    "is_odd": true,
+    "leaves": [
+      "G",
+      "SG",
+      "SS"
+    ],
+    "pool_sizes": {
+      "G": 7,
+      "SG": 7,
+      "SS": 1
+    },
+    "total_states": 15
+  },
+  "R_8_odd": {
+    "q0": 8,
+    "qi": 8,
+    "is_odd": true,
+    "leaves": [
+      "G",
+      "SG",
+      "SSG",
+      "SSS"
+    ],
+    "pool_sizes": {
+      "G": 7,
+      "SG": 7,
+      "SSG": 7,
+      "SSS": 1
+    },
+    "total_states": 22
+  },
+  "R_3_even": {
+    "q0": 3,
+    "qi": 3,
+    "is_odd": false,
+    "leaves": [
+      "GG",
+      "SG",
+      "SS",
+      "GSG",
+      "GSSG",
+      "GSSSG",
+      "GSSSS"
+    ],
+    "pool_sizes": {
+      "GG": 0,
+      "SG": 2,
+      "SS": 0,
+      "GSG": 4,
+      "GSSG": 5,
+      "GSSSG": 8,
+      "GSSSS": 0
+    },
+    "total_states": 19
+  },
+  "R_6_even": {
+    "q0": 6,
+    "qi": 6,
+    "is_odd": false,
+    "leaves": [
+      "GG",
+      "GSG",
+      "SGG",
+      "SSG",
+      "SSS",
+      "GSSG",
+      "SGSG",
+      "GSSSG",
+      "GSSSS",
+      "SGSSG",
+      "SGSSSG",
+      "SGSSSS"
+    ],
+    "pool_sizes": {
+      "GG": 0,
+      "GSG": 88,
+      "SGG": 0,
+      "SSG": 2,
+      "SSS": 0,
+      "GSSG": 8,
+      "SGSG": 4,
+      "GSSSG": 8,
+      "GSSSS": 0,
+      "SGSSG": 5,
+      "SGSSSG": 8,
+      "SGSSSS": 0
+    },
+    "total_states": 123
+  },
+  "Q_c2_even": {
+    "q0": 2,
+    "qi": 4,
+    "is_odd": false,
+    "leaves": [
+      "GG",
+      "SS",
+      "GSG",
+      "SGG",
+      "GSSG",
+      "SGSG",
+      "GSSSG",
+      "GSSSS",
+      "SGSSG",
+      "SGSSSG",
+      "SGSSSS"
+    ],
+    "pool_sizes": {
+      "GG": 0,
+      "SS": 0,
+      "GSG": 14,
+      "SGG": 56,
+      "GSSG": 4,
+      "SGSG": 22,
+      "GSSSG": 68,
+      "GSSSS": 0,
+      "SGSSG": 14,
+      "SGSSSG": 300,
+      "SGSSSS": 0
+    },
+    "total_states": 478
+  }
+}

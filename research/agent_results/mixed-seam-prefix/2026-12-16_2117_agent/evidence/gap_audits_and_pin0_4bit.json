@@ -1,0 +1,282 @@
+{
+  "w1_audit": {
+    "all_4_phases": {
+      "0": {
+        "V8_size": 5,
+        "s_with_It": 5,
+        "good_decouple": 5,
+        "bad_decouple": 0,
+        "strict_ok": 3,
+        "strict_fail": 0,
+        "fail_examples": []
+      },
+      "1": {
+        "V8_size": 752,
+        "s_with_It": 82,
+        "good_decouple": 82,
+        "bad_decouple": 0,
+        "strict_ok": 48,
+        "strict_fail": 0,
+        "fail_examples": []
+      },
+      "2": {
+        "V8_size": 5,
+        "s_with_It": 5,
+        "good_decouple": 5,
+        "bad_decouple": 0,
+        "strict_ok": 3,
+        "strict_fail": 0,
+        "fail_examples": []
+      },
+      "3": {
+        "V8_size": 752,
+        "s_with_It": 82,
+        "good_decouple": 82,
+        "bad_decouple": 0,
+        "strict_ok": 48,
+        "strict_fail": 0,
+        "fail_examples": []
+      }
+    },
+    "small_n_1_7": {
+      "L1_t0": {
+        "starts17_in_V": 1,
+        "surv10": 0
+      },
+      "L1_t1": {
+        "starts17_in_V": 1,
+        "surv10": 0
+      },
+      "L1_t2": {
+        "starts17_in_V": 0,
+        "surv10": 0
+      },
+      "L1_t3": {
+        "starts17_in_V": 0,
+        "surv10": 0
+      },
+      "L2_t0": {
+        "starts17_in_V": 0,
+        "surv10": 0
+      },
+      "L2_t1": {
+        "starts17_in_V": 0,
+        "surv10": 0
+      },
+      "L2_t2": {
+        "starts17_in_V": 0,
+        "surv10": 0
+      },
+      "L2_t3": {
+        "starts17_in_V": 1,
+        "surv10": 0
+      },
+      "L3_t0": {
+        "starts17_in_V": 0,
+        "surv10": 0
+      },
+      "L3_t1": {
+        "starts17_in_V": 2,
+        "surv10": 0
+      },
+      "L3_t2": {
+        "starts17_in_V": 0,
+        "surv10": 0
+      },
+      "L3_t3": {
+        "starts17_in_V": 3,
+        "surv10": 0
+      },
+      "L4_t0": {
+        "starts17_in_V": 0,
+        "surv10": 0
+      },
+      "L4_t1": {
+        "starts17_in_V": 5,
+        "surv10": 0
+      },
+      "L4_t2": {
+        "starts17_in_V": 0,
+        "surv10": 0
+      },
+      "L4_t3": {
+        "starts17_in_V": 0,
+        "surv10": 0
+      },
+      "L5_t0": {
+        "starts17_in_V": 0,
+        "surv10": 0
+      },
+      "L5_t1": {
+        "starts17_in_V": 10,
+        "surv10": 0
+      },
+      "L5_t2": {
+        "starts17_in_V": 0,
+        "surv10": 0
+      },
+      "L5_t3": {
+        "starts17_in_V": 2,
+        "surv10": 0
+      },
+      "L6_t0": {
+        "starts17_in_V": 0,
+        "surv10": 0
+      },
+      "L6_t1": {
+        "starts17_in_V": 0,
+        "surv10": 0
+      },
+      "L6_t2": {
+        "starts17_in_V": 0,
+        "surv10": 0
+      },
+      "L6_t3": {
+        "starts17_in_V": 25,
+        "surv10": 0
+      },
+      "L7_t0": {
+        "starts17_in_V": 0,
+        "surv10": 0
+      },
+      "L7_t1": {
+        "starts17_in_V": 10,
+        "surv10": 0
+      },
+      "L7_t2": {
+        "starts17_in_V": 0,
+        "surv10": 0
+      },
+      "L7_t3": {
+        "starts17_in_V": 18,
+        "surv10": 0
+      }
+    }
+  },
+  "pin0_pin2_4bit": {
+    "pin2_free8_t3_4bit": {
+      "status": "unsat",
+      "sec": 4.54
+    },
+    "pin0_4bit": {
+      "free_6": {
+        "sat": [
+          5,
+          6,
+          7
+        ],
+        "unk": [],
+        "unsat": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23
+        ],
+        "alts": {
+          "5": {
+            "wave": 8,
+            "sat_vals": [
+              17
+            ],
+            "unk_vals": []
+          },
+          "6": {
+            "wave": 10,
+            "sat_vals": [
+              1
+            ],
+            "unk_vals": []
+          },
+          "7": {
+            "wave": 13,
+            "sat_vals": [
+              4
+            ],
+            "unk_vals": []
+          }
+        },
+        "sec": 9.4,
+        "single_disjunction_cert": {
+          "status": "unsat",
+          "sec": 3.33
+        }
+      },
+      "free_8": {
+        "sat": [
+          5,
+          6,
+          7
+        ],
+        "unk": [],
+        "unsat": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23
+        ],
+        "alts": {
+          "5": {
+            "wave": 8,
+            "sat_vals": [
+              17
+            ],
+            "unk_vals": []
+          },
+          "6": {
+            "wave": 10,
+            "sat_vals": [
+              1
+            ],
+            "unk_vals": []
+          },
+          "7": {
+            "wave": 13,
+            "sat_vals": [
+              4
+            ],
+            "unk_vals": []
+          }
+        },
+        "sec": 42.0,
+        "single_disjunction_cert": {
+          "status": "unsat",
+          "sec": 9.54
+        }
+      }
+    }
+  }
+}

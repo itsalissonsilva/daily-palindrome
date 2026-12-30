@@ -1,0 +1,74 @@
+[
+  {
+    "batch_id": "univ_zeroext_zeropulse_m17_pin1_tsh0",
+    "family": "w5_I0",
+    "m": 17,
+    "pin_col": 1,
+    "t_sh": 0,
+    "exterior": "NONE (exact A0=17 + proved LeftCore[5])",
+    "pulse_assumption": "NONE (all 2^48 profiles unrestricted!)",
+    "status": "unsat",
+    "elapsed_sec": 492.04,
+    "smt2": "univ_zeroext_zeropulse_m17_pin1_tsh0.smt2"
+  },
+  {
+    "batch_id": "univ_zeroext_zeropulse_m17_pin1_tsh1",
+    "family": "w5_I0",
+    "m": 17,
+    "pin_col": 1,
+    "t_sh": 1,
+    "exterior": "NONE (exact A0=17 + proved LeftCore[5])",
+    "pulse_assumption": "NONE (all 2^48 profiles unrestricted!)",
+    "status": "unsat",
+    "elapsed_sec": 338.52,
+    "smt2": "univ_zeroext_zeropulse_m17_pin1_tsh1.smt2"
+  },
+  {
+    "batch_id": "univ_zeroext_zeropulse_m17_pin1_tsh2",
+    "family": "w5_I0",
+    "m": 17,
+    "pin_col": 1,
+    "t_sh": 2,
+    "exterior": "NONE (exact A0=17 + proved LeftCore[5])",
+    "pulse_assumption": "NONE (all 2^48 profiles unrestricted!)",
+    "status": "unsat",
+    "elapsed_sec": 333.29,
+    "smt2": "univ_zeroext_zeropulse_m17_pin1_tsh2.smt2"
+  },
+  {
+    "batch_id": "univ_zeroext_zeropulse_m17_pin1_tsh3",
+    "family": "w5_I0",
+    "m": 17,
+    "pin_col": 1,
+    "t_sh": 3,
+    "exterior": "NONE (exact A0=17 + proved LeftCore[5])",
+    "pulse_assumption": "NONE (all 2^48 profiles unrestricted!)",
+    "status": "unsat",
+    "elapsed_sec": 530.08,
+    "smt2": "univ_zeroext_zeropulse_m17_pin1_tsh3.smt2"
+  },
+  {
+    "batch_id": "univ_zeroext_zeropulse_m18_pin1_tsh0",
+    "family": "w5_I0",
+    "m": 18,
+    "pin_col": 1,
+    "t_sh": 0,
+    "exterior": "NONE (exact A0=17 + proved LeftCore[5])",
+    "pulse_assumption": "NONE (all 2^48 profiles unrestricted!)",
+    "status": "unknown",
+    "elapsed_sec": 720.95,
+    "smt2": null
+  },
+  {
+    "batch_id": "univ_zeroext_zeropulse_m18_pin1_tsh1",
+    "family": "w5_I0",
+    "m": 18,
+    "pin_col": 1,
+    "t_sh": 1,
+    "exterior": "NONE (exact A0=17 + proved LeftCore[5])",
+    "pulse_assumption": "NONE (all 2^48 profiles unrestricted!)",
+    "status": "unknown",
+    "elapsed_sec": 720.41,
+    "smt2": null
+  }
+]

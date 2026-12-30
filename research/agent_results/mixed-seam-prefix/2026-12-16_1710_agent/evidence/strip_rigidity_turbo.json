@@ -1,0 +1,65 @@
+[
+  {
+    "name": "D_1_17_17_1",
+    "P": 4,
+    "free": 6,
+    "status": "unsat",
+    "sec": 0.12
+  },
+  {
+    "name": "w2_C11",
+    "P": 12,
+    "free": 8,
+    "status": "unsat",
+    "sec": 3.63
+  },
+  {
+    "name": "w2_C33",
+    "P": 12,
+    "free": 10,
+    "status": "sat",
+    "sec": 8.75
+  },
+  {
+    "name": "w2_C33",
+    "P": 12,
+    "free": 12,
+    "status": "unknown",
+    "sec": 25.01
+  },
+  {
+    "name": "w2_C11_b2",
+    "P": 24,
+    "free": 6,
+    "unit_t0": 0,
+    "status": "unsat",
+    "sec": 1.47
+  },
+  {
+    "name": "w5_I0",
+    "P": 48,
+    "free": 5,
+    "j_pin": 0,
+    "unit_t0": 0,
+    "status": "unsat",
+    "sec": 1.47
+  },
+  {
+    "name": "w5_I0",
+    "P": 48,
+    "free": 5,
+    "j_pin": 1,
+    "unit_t0": 0,
+    "status": "unsat",
+    "sec": 0.04
+  },
+  {
+    "name": "w5_I0",
+    "P": 48,
+    "free": 5,
+    "j_pin": 2,
+    "unit_t0": 0,
+    "status": "unsat",
+    "sec": 0.09
+  }
+]

@@ -1,0 +1,295 @@
+[
+  {
+    "name": "P0_baseline_B0_B1",
+    "part_states": 334,
+    "closed": false,
+    "sec": 0.1,
+    "chain_len": 2,
+    "chain": [
+      {
+        "in": 5960,
+        "in_color": [
+          0,
+          0,
+          2,
+          0
+        ],
+        "out": 6655,
+        "out_color": [
+          0,
+          1,
+          4,
+          0
+        ]
+      },
+      {
+        "in": 94,
+        "in_color": [
+          0,
+          1,
+          4,
+          0
+        ],
+        "out": 143,
+        "out_color": [
+          1,
+          0,
+          8,
+          1
+        ]
+      }
+    ],
+    "terminal": 440,
+    "terminal_color": [
+      1,
+      0,
+      8,
+      1
+    ]
+  },
+  {
+    "name": "P1_B0_B1_exc9",
+    "part_states": 478,
+    "closed": false,
+    "sec": 0.38,
+    "chain_len": 2,
+    "chain": [
+      {
+        "in": 9920,
+        "in_color": [
+          0,
+          0,
+          1,
+          2,
+          0
+        ],
+        "out": 10219,
+        "out_color": [
+          0,
+          1,
+          0,
+          4,
+          1
+        ]
+      },
+      {
+        "in": 931,
+        "in_color": [
+          0,
+          1,
+          0,
+          4,
+          1
+        ],
+        "out": 1070,
+        "out_color": [
+          1,
+          0,
+          0,
+          8,
+          0
+        ]
+      }
+    ],
+    "terminal": 80,
+    "terminal_color": [
+      1,
+      0,
+      0,
+      8,
+      0
+    ]
+  },
+  {
+    "name": "P2_B0_B1_no000_mod11",
+    "part_states": 6016,
+    "closed": false,
+    "sec": 3.89,
+    "chain_len": 2,
+    "chain": [
+      {
+        "in": 5960,
+        "in_color": [
+          0,
+          0,
+          1,
+          1,
+          2,
+          0
+        ],
+        "out": 6655,
+        "out_color": [
+          0,
+          1,
+          1,
+          1,
+          4,
+          0
+        ]
+      },
+      {
+        "in": 94,
+        "in_color": [
+          0,
+          1,
+          1,
+          1,
+          4,
+          0
+        ],
+        "out": 143,
+        "out_color": [
+          1,
+          0,
+          1,
+          1,
+          8,
+          1
+        ]
+      }
+    ],
+    "terminal": 440,
+    "terminal_color": [
+      1,
+      0,
+      1,
+      1,
+      8,
+      1
+    ]
+  },
+  {
+    "name": "P3_B0_B1_outer10_exc9_mod11",
+    "part_states": 4798,
+    "closed": false,
+    "sec": 5.51,
+    "chain_len": 2,
+    "chain": [
+      {
+        "in": 991001,
+        "in_color": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          2,
+          0
+        ],
+        "out": 1091200,
+        "out_color": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          4,
+          1
+        ]
+      },
+      {
+        "in": 19030,
+        "in_color": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          4,
+          1
+        ],
+        "out": 22121,
+        "out_color": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          8,
+          1
+        ]
+      }
+    ],
+    "terminal": 24200,
+    "terminal_color": [
+      1,
+      1,
+      0,
+      0,
+      1,
+      8,
+      1
+    ]
+  },
+  {
+    "name": "P4_B0_B1_B2",
+    "part_states": 4619,
+    "closed": false,
+    "sec": 2.53,
+    "chain_len": 3,
+    "chain": [
+      {
+        "in": 3980,
+        "in_color": [
+          0,
+          0,
+          0,
+          2,
+          0
+        ],
+        "out": 4873,
+        "out_color": [
+          0,
+          0,
+          1,
+          4,
+          0
+        ]
+      },
+      {
+        "in": 6970,
+        "in_color": [
+          0,
+          0,
+          1,
+          4,
+          0
+        ],
+        "out": 7766,
+        "out_color": [
+          0,
+          1,
+          0,
+          8,
+          0
+        ]
+      },
+      {
+        "in": 3950,
+        "in_color": [
+          0,
+          1,
+          0,
+          8,
+          0
+        ],
+        "out": 4543,
+        "out_color": [
+          1,
+          0,
+          0,
+          7,
+          0
+        ]
+      }
+    ],
+    "terminal": 70,
+    "terminal_color": [
+      1,
+      0,
+      0,
+      7,
+      0
+    ]
+  }
+]

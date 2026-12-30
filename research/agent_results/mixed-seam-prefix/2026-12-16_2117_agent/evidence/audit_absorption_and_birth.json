@@ -1,0 +1,84 @@
+{
+  "three_pos_birth": {
+    "free_left": [
+      {
+        "m": 5,
+        "frame1_birth": "sat",
+        "frame2_survive": "unsat"
+      },
+      {
+        "m": 6,
+        "frame1_birth": "sat",
+        "frame2_survive": "unsat"
+      }
+    ],
+    "physical_17": [
+      {
+        "m": 1,
+        "frame1_birth": "unsat",
+        "frame2_survive": "unsat"
+      },
+      {
+        "m": 2,
+        "frame1_birth": "unsat",
+        "frame2_survive": "unsat"
+      },
+      {
+        "m": 3,
+        "frame1_birth": "sat",
+        "frame2_survive": "unsat"
+      },
+      {
+        "m": 4,
+        "frame1_birth": "sat",
+        "frame2_survive": "unsat"
+      },
+      {
+        "m": 5,
+        "frame1_birth": "sat",
+        "frame2_survive": "unsat"
+      },
+      {
+        "m": 6,
+        "frame1_birth": "sat",
+        "frame2_survive": "unsat"
+      },
+      {
+        "m": 7,
+        "frame1_birth": "sat",
+        "frame2_survive": "unsat"
+      }
+    ]
+  },
+  "carry_absorption_sec4": {
+    "2_frame": {
+      "C6_solutions": [
+        [
+          3,
+          13,
+          0,
+          13,
+          3
+        ],
+        [
+          7,
+          14,
+          17,
+          5,
+          7
+        ]
+      ]
+    },
+    "3_frame": {
+      "C6_solutions": [
+        [
+          3,
+          13,
+          0,
+          13,
+          3
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "39": {
+    "H": 39,
+    "endW": 83,
+    "init_dag_states": 479,
+    "max_k": 3,
+    "trace": [
+      [
+        "GGGSSSSGSSSG",
+        132
+      ],
+      [
+        "GGGSSSSGSSSGSSSG",
+        152
+      ],
+      [
+        "GGGSSSSGSSSGSSSGSSSG",
+        66
+      ]
+    ],
+    "witness": {
+      "seed": "1355533145095764030633221904102454163982614542013091112260204674805412255520",
+      "start_width": 76,
+      "end_width": 83,
+      "depth": 23,
+      "schedule": "GGGSSSSGSSSGSSSGSSSGSSS",
+      "earlier_F_steps": []
+    }
+  },
+  "43": {
+    "H": 43,
+    "endW": 91,
+    "init_dag_states": 4185,
+    "max_k": 2,
+    "trace": [
+      [
+        "GGGSSSSGSSSG",
+        970
+      ],
+      [
+        "GGGSSSSGSSSGSSSG",
+        85
+      ]
+    ],
+    "witness": null
+  },
+  "44": {
+    "H": 44,
+    "endW": 93,
+    "init_dag_states": 4636,
+    "max_k": 2,
+    "trace": [
+      [
+        "GGGSSSSGSSSG",
+        1065
+      ],
+      [
+        "GGGSSSSGSSSGSSSG",
+        88
+      ]
+    ],
+    "witness": null
+  },
+  "45": {
+    "H": 45,
+    "endW": 95,
+    "init_dag_states": 2441,
+    "max_k": 2,
+    "trace": [
+      [
+        "GGGSSSSGSSSG",
+        857
+      ],
+      [
+        "GGGSSSSGSSSGSSSG",
+        196
+      ]
+    ],
+    "witness": null
+  },
+  "46": {
+    "H": 46,
+    "endW": 97,
+    "init_dag_states": 5750,
+    "max_k": 2,
+    "trace": [
+      [
+        "GGGSSSSGSSSG",
+        1941
+      ],
+      [
+        "GGGSSSSGSSSGSSSG",
+        643
+      ]
+    ],
+    "witness": null
+  },
+  "47": {
+    "H": 47,
+    "endW": 99,
+    "init_dag_states": 8175,
+    "max_k": 2,
+    "trace": [
+      [
+        "GGGSSSSGSSSG",
+        2342
+      ],
+      [
+        "GGGSSSSGSSSGSSSG",
+        572
+      ]
+    ],
+    "witness": null
+  },
+  "48": {
+    "H": 48,
+    "endW": 101,
+    "init_dag_states": 7046,
+    "max_k": 4,
+    "trace": [
+      [
+        "GGGSSSSGSSSG",
+        1932
+      ],
+      [
+        "GGGSSSSGSSSGSSSG",
+        2433
+      ],
+      [
+        "GGGSSSSGSSSGSSSGSSSG",
+        622
+      ],
+      [
+        "GGGSSSSGSSSGSSSGSSSGSSSG",
+        333
+      ]
+    ],
+    "witness": {
+      "seed": "135503071957928995561131253423191551070185704969306471060155191213251121064589728759060205520",
+      "start_width": 93,
+      "end_width": 101,
+      "depth": 27,
+      "schedule": "GGGSSSSGSSSGSSSGSSSGSSSGSSS",
+      "earlier_F_steps": []
+    }
+  },
+  "49": {
+    "H": 49,
+    "endW": 103,
+    "init_dag_states": 11308,
+    "max_k": 3,
+    "trace": [
+      [
+        "GGGSSSSGSSSG",
+        3479
+      ],
+      [
+        "GGGSSSSGSSSGSSSG",
+        705
+      ],
+      [
+        "GGGSSSSGSSSGSSSGSSSG",
+        98
+      ]
+    ],
+    "witness": {
+      "seed": "135553923910911967370804856111408235753434234387672422324257521804001647407062759119018328355520",
+      "start_width": 96,
+      "end_width": 103,
+      "depth": 23,
+      "schedule": "GGGSSSSGSSSGSSSGSSSGSSS",
+      "earlier_F_steps": []
+    }
+  },
+  "50": {
+    "H": 50,
+    "endW": 105,
+    "init_dag_states": 14024,
+    "max_k": 2,
+    "trace": [
+      [
+        "GGGSSSSGSSSG",
+        3226
+      ],
+      [
+        "GGGSSSSGSSSGSSSG",
+        1497
+      ]
+    ],
+    "witness": null
+  }
+}

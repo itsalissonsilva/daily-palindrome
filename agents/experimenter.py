@@ -6,6 +6,7 @@ for palindromic number theory.
 
 from typing import List, Dict, Any
 import time
+from agents import dynamics
 
 
 def _validate_base(base: int) -> None:
@@ -54,6 +55,43 @@ def is_palindrome(n: int, b: int = 10) -> bool:
         return False
     d = digits_in_base(n, b)
     return d == d[::-1]
+
+def decimal_first_hit(seed: int, bound: int):
+    """Return (positive step, palindrome), or None when the bound runs out."""
+    n = seed
+    for step in range(1, bound + 1):
+        n += value_from_digits(digits_in_base(n))
+        if is_palindrome(n):
+            return step, n
+    return None
+
+
+def check_decimal_hits_below_196() -> Dict[str, Any]:
+    start = time.perf_counter()
+    failures = []
+    hits = []
+    for seed in range(1, 196):
+        hit = decimal_first_hit(seed, 24)
+        # Independent string reversal also checks minimality of the reported step.
+        n = seed
+        reference = None
+        for step in range(1, 25):
+            n += int(str(n)[::-1])
+            if str(n) == str(n)[::-1]:
+                reference = (step, n)
+                break
+        if hit is None or hit != reference or (seed == 89 and hit != (24, 8813200023188)):
+            failures.append({"seed": seed, "hit": hit, "reference": reference})
+        if hit is not None:
+            hits.append({"seed": seed, "step": hit[0], "palindrome": hit[1]})
+    return {
+        "hypothesis": "All decimal seeds 1 through 195 hit within 24 additions, with 89 sharp",
+        "base": 10, "tested_count": 195, "counterexamples_found": len(failures),
+        "counterexamples": failures, "verified_empirically": not failures,
+        "elapsed_seconds": round(time.perf_counter() - start, 4),
+        "samples": [h for h in hits if h["step"] == 24], "first_hits": hits,
+    }
+
 
 def is_prime(n: int) -> bool:
     """Fast deterministic Miller-Rabin primality test for 64-bit integers."""
@@ -363,6 +401,1532 @@ class Experimenter:
             "base": f"{min_base}–{max_base}",
         }
 
+    def test_three_digit_middle_constructor_injective(
+        self, min_base: int = 2, max_base: int = 16
+    ) -> Dict[str, Any]:
+        """Check middle-digit injectivity for each fixed valid leading digit."""
+        result = self.test_three_digit_constructor_injective(min_base, max_base)
+        result["hypothesis"] = (
+            "For a fixed leading digit, distinct middle digits construct distinct "
+            "three-digit palindrome values"
+        )
+        return result
+
+    def test_three_digit_leading_constructor_injective(
+        self, min_base: int = 2, max_base: int = 16
+    ) -> Dict[str, Any]:
+        """Check leading-digit injectivity for each fixed middle digit."""
+        result = self.test_three_digit_constructor_injective(min_base, max_base)
+        result["hypothesis"] = (
+            "For a fixed middle digit, distinct valid leading digits construct distinct "
+            "three-digit palindrome values"
+        )
+        return result
+
+    def test_three_digit_fixed_leading_count(
+        self, min_base: int = 2, max_base: int = 16
+    ) -> Dict[str, Any]:
+        """Count distinct [leading, middle, leading] values for each leading digit."""
+        _validate_base(min_base)
+        if max_base < min_base:
+            raise ValueError("max_base must be at least min_base")
+        start_time = time.perf_counter()
+        tested_count = 0
+        counterexamples = []
+        samples = []
+        for base in range(min_base, max_base + 1):
+            for leading in range(1, base):
+                values = [base * (base * leading + middle) + leading
+                          for middle in range(base)]
+                tested_count += len(values)
+                if len(values) != base or len(set(values)) != base or not all(
+                    is_palindrome(value, base) for value in values
+                ):
+                    counterexamples.append({"base": base, "leading": leading})
+                if len(samples) < 5:
+                    samples.append({"base": base, "leading": leading,
+                                    "count": len(values), "values": values[:5]})
+        return {
+            "hypothesis": "Each valid fixed leading digit gives exactly b distinct three-digit palindromes",
+            "tested_count": tested_count,
+            "counterexamples_found": len(counterexamples),
+            "counterexamples": counterexamples[:5],
+            "verified_empirically": not counterexamples,
+            "elapsed_seconds": round(time.perf_counter() - start_time, 4),
+            "samples": samples,
+            "base": f"{min_base}–{max_base}",
+        }
+
+    def test_three_digit_palindrome_count(
+        self, min_base: int = 2, max_base: int = 16
+    ) -> Dict[str, Any]:
+        """Count all canonical [leading, middle, leading] values in each base."""
+        _validate_base(min_base)
+        if max_base < min_base:
+            raise ValueError("max_base must be at least min_base")
+        start_time = time.perf_counter()
+        tested_count = 0
+        counterexamples = []
+        samples = []
+        for base in range(min_base, max_base + 1):
+            values = [base * (base * leading + middle) + leading
+                      for leading in range(1, base) for middle in range(base)]
+            expected_count = base * (base - 1)
+            tested_count += len(values)
+            if (len(values) != expected_count or len(set(values)) != expected_count
+                    or not all(is_palindrome(value, base) for value in values)):
+                counterexamples.append({"base": base, "expected_count": expected_count})
+            if len(samples) < 5:
+                samples.append({"base": base, "count": len(values), "values": values[:5]})
+        return {
+            "hypothesis": "Base b has b(b - 1) distinct canonical three-digit palindromes",
+            "tested_count": tested_count,
+            "counterexamples_found": len(counterexamples),
+            "counterexamples": counterexamples,
+            "verified_empirically": not counterexamples,
+            "elapsed_seconds": round(time.perf_counter() - start_time, 4),
+            "samples": samples,
+            "base": f"{min_base}–{max_base}",
+        }
+
+    def test_four_digit_constructor_injective(
+        self, min_base: int = 2, max_base: int = 16
+    ) -> Dict[str, Any]:
+        """Check that [leading, inner, inner, leading] has no digit collisions."""
+        _validate_base(min_base)
+        if max_base < min_base:
+            raise ValueError("max_base must be at least min_base")
+        start_time = time.perf_counter()
+        tested_count = 0
+        counterexamples = []
+        samples = []
+        for base in range(min_base, max_base + 1):
+            values = []
+            for leading in range(1, base):
+                for inner in range(base):
+                    value = base * (base * (base * leading + inner) + inner) + leading
+                    tested_count += 1
+                    values.append(value)
+                    if digits_in_base(value, base)[::-1] != [leading, inner, inner, leading]:
+                        counterexamples.append({"base": base, "leading": leading, "inner": inner})
+            if len(set(values)) != len(values):
+                counterexamples.append({"base": base, "reason": "constructor collision"})
+            if len(samples) < 5:
+                samples.append({"base": base, "count": len(values), "values": values[:5]})
+        return {
+            "hypothesis": "The four-digit palindrome constructor uniquely determines both digits",
+            "tested_count": tested_count,
+            "counterexamples_found": len(counterexamples),
+            "counterexamples": counterexamples[:5],
+            "verified_empirically": not counterexamples,
+            "elapsed_seconds": round(time.perf_counter() - start_time, 4),
+            "samples": samples,
+            "base": f"{min_base}–{max_base}",
+        }
+
+    def test_four_digit_fixed_leading_count(
+        self, min_base: int = 2, max_base: int = 16
+    ) -> Dict[str, Any]:
+        """Count distinct four-digit palindromes for each fixed leading digit."""
+        _validate_base(min_base)
+        if max_base < min_base:
+            raise ValueError("max_base must be at least min_base")
+        start_time = time.perf_counter()
+        tested_count = 0
+        counterexamples = []
+        samples = []
+        for base in range(min_base, max_base + 1):
+            for leading in range(1, base):
+                values = [base * (base * (base * leading + inner) + inner) + leading
+                          for inner in range(base)]
+                tested_count += len(values)
+                if (len(values) != base or len(set(values)) != base
+                        or not all(digits_in_base(value, base)[::-1] ==
+                                   [leading, inner, inner, leading]
+                                   for inner, value in enumerate(values))):
+                    counterexamples.append({"base": base, "leading": leading})
+                if len(samples) < 5:
+                    samples.append({"base": base, "leading": leading,
+                                    "count": len(values), "values": values[:5]})
+        return {
+            "hypothesis": "Each fixed valid leading digit yields b distinct four-digit palindromes",
+            "tested_count": tested_count,
+            "counterexamples_found": len(counterexamples),
+            "counterexamples": counterexamples[:5],
+            "verified_empirically": not counterexamples,
+            "elapsed_seconds": round(time.perf_counter() - start_time, 4),
+            "samples": samples,
+            "base": f"{min_base}–{max_base}",
+        }
+
+    def test_four_digit_palindrome_count(
+        self, min_base: int = 2, max_base: int = 16
+    ) -> Dict[str, Any]:
+        """Count all distinct canonical four-digit palindromes in each base."""
+        _validate_base(min_base)
+        if max_base < min_base:
+            raise ValueError("max_base must be at least min_base")
+        start_time = time.perf_counter()
+        tested_count = 0
+        counterexamples = []
+        samples = []
+        for base in range(min_base, max_base + 1):
+            values = [base * (base * (base * leading + inner) + inner) + leading
+                      for leading in range(1, base) for inner in range(base)]
+            tested_count += len(values)
+            if (len(values) != base * (base - 1)
+                    or len(set(values)) != len(values)
+                    or not all(digits_in_base(value, base)[::-1] ==
+                               [leading, inner, inner, leading]
+                               for (leading, inner), value in zip(
+                                   ((leading, inner) for leading in range(1, base)
+                                    for inner in range(base)), values))):
+                counterexamples.append({"base": base})
+            if len(samples) < 5:
+                samples.append({"base": base, "count": len(values), "values": values[:5]})
+        return {
+            "hypothesis": "Base b has b(b - 1) distinct canonical four-digit palindromes",
+            "tested_count": tested_count,
+            "counterexamples_found": len(counterexamples),
+            "counterexamples": counterexamples,
+            "verified_empirically": not counterexamples,
+            "elapsed_seconds": round(time.perf_counter() - start_time, 4),
+            "samples": samples,
+            "base": f"{min_base}–{max_base}",
+        }
+
+    def test_five_digit_constructor_injective(
+        self, min_base: int = 2, max_base: int = 16
+    ) -> Dict[str, Any]:
+        """Check that [leading, inner, middle, inner, leading] has no collisions."""
+        _validate_base(min_base)
+        if max_base < min_base:
+            raise ValueError("max_base must be at least min_base")
+        start_time = time.perf_counter()
+        tested_count = 0
+        counterexamples = []
+        samples = []
+        for base in range(min_base, max_base + 1):
+            values = []
+            for leading in range(1, base):
+                for inner in range(base):
+                    for middle in range(base):
+                        value = base * (base * (base * (base * leading + inner) + middle) + inner) + leading
+                        tested_count += 1
+                        values.append(value)
+                        if digits_in_base(value, base)[::-1] != [leading, inner, middle, inner, leading]:
+                            counterexamples.append({"base": base, "leading": leading,
+                                                    "inner": inner, "middle": middle})
+            if len(set(values)) != len(values):
+                counterexamples.append({"base": base, "reason": "constructor collision"})
+            if len(samples) < 5:
+                samples.append({"base": base, "count": len(values), "values": values[:5]})
+        return {
+            "hypothesis": "The five-digit palindrome constructor uniquely determines all three digits",
+            "tested_count": tested_count,
+            "counterexamples_found": len(counterexamples),
+            "counterexamples": counterexamples[:5],
+            "verified_empirically": not counterexamples,
+            "elapsed_seconds": round(time.perf_counter() - start_time, 4),
+            "samples": samples,
+            "base": f"{min_base}–{max_base}",
+        }
+
+    def test_five_digit_fixed_outer_count(
+        self, min_base: int = 2, max_base: int = 16
+    ) -> Dict[str, Any]:
+        """Count the middle-digit values for each valid fixed leading/inner pair."""
+        _validate_base(min_base)
+        if max_base < min_base:
+            raise ValueError("max_base must be at least min_base")
+        start_time = time.perf_counter()
+        tested_count = 0
+        counterexamples = []
+        samples = []
+        for base in range(min_base, max_base + 1):
+            for leading in range(1, base):
+                for inner in range(base):
+                    values = [value_from_digits(
+                        [leading, inner, middle, inner, leading], base
+                    ) for middle in range(base)]
+                    tested_count += len(values)
+                    if (len(values) != base or len(set(values)) != base or not all(
+                        digits_in_base(value, base)[::-1] ==
+                        [leading, inner, middle, inner, leading]
+                        for middle, value in enumerate(values)
+                    )):
+                        counterexamples.append({"base": base, "leading": leading, "inner": inner})
+                    if len(samples) < 5:
+                        samples.append({"base": base, "leading": leading, "inner": inner,
+                                        "count": len(values), "values": values[:5]})
+        return {
+            "hypothesis": "Each fixed valid outer digit pair gives b distinct five-digit palindromes",
+            "tested_count": tested_count,
+            "counterexamples_found": len(counterexamples),
+            "counterexamples": counterexamples[:5],
+            "verified_empirically": not counterexamples,
+            "elapsed_seconds": round(time.perf_counter() - start_time, 4),
+            "samples": samples,
+            "base": f"{min_base}–{max_base}",
+        }
+
+    def test_five_digit_fixed_leading_count(
+        self, min_base: int = 2, max_base: int = 16
+    ) -> Dict[str, Any]:
+        """Count distinct five-digit values for each valid fixed leading digit."""
+        _validate_base(min_base)
+        if max_base < min_base:
+            raise ValueError("max_base must be at least min_base")
+        start_time = time.perf_counter()
+        tested_count = 0
+        counterexamples = []
+        samples = []
+        for base in range(min_base, max_base + 1):
+            for leading in range(1, base):
+                values = [value_from_digits(
+                    [leading, inner, middle, inner, leading], base
+                ) for inner in range(base) for middle in range(base)]
+                tested_count += len(values)
+                if (len(values) != base * base
+                        or len(set(values)) != base * base
+                        or not all(
+                            digits_in_base(value, base)[::-1] ==
+                            [leading, inner, middle, inner, leading]
+                            for (inner, middle), value in zip(
+                                ((inner, middle) for inner in range(base)
+                                 for middle in range(base)), values))):
+                    counterexamples.append({"base": base, "leading": leading})
+                if len(samples) < 5:
+                    samples.append({"base": base, "leading": leading,
+                                    "count": len(values), "values": values[:5]})
+        return {
+            "hypothesis": "Each fixed valid leading digit gives b squared distinct five-digit palindromes",
+            "tested_count": tested_count,
+            "counterexamples_found": len(counterexamples),
+            "counterexamples": counterexamples[:5],
+            "verified_empirically": not counterexamples,
+            "elapsed_seconds": round(time.perf_counter() - start_time, 4),
+            "samples": samples,
+            "base": f"{min_base}–{max_base}",
+        }
+
+    def test_five_digit_palindrome_count(
+        self, min_base: int = 2, max_base: int = 16
+    ) -> Dict[str, Any]:
+        """Count all canonical five-digit palindrome values in each base."""
+        _validate_base(min_base)
+        if max_base < min_base:
+            raise ValueError("max_base must be at least min_base")
+        start_time = time.perf_counter()
+        tested_count = 0
+        counterexamples = []
+        samples = []
+        for base in range(min_base, max_base + 1):
+            values = [value_from_digits(
+                [leading, inner, middle, inner, leading], base
+            ) for leading in range(1, base)
+              for inner in range(base) for middle in range(base)]
+            expected_count = base * base * (base - 1)
+            tested_count += len(values)
+            if (len(values) != expected_count
+                    or len(set(values)) != expected_count
+                    or not all(is_palindrome(value, base) for value in values)):
+                counterexamples.append({"base": base, "expected_count": expected_count})
+            if len(samples) < 5:
+                samples.append({"base": base, "count": len(values), "values": values[:5]})
+        return {
+            "hypothesis": "Base b has b squared times (b - 1) distinct canonical five-digit palindromes",
+            "tested_count": tested_count,
+            "counterexamples_found": len(counterexamples),
+            "counterexamples": counterexamples,
+            "verified_empirically": not counterexamples,
+            "elapsed_seconds": round(time.perf_counter() - start_time, 4),
+            "samples": samples,
+            "base": f"{min_base}–{max_base}",
+        }
+
+    def test_six_digit_constructor_injective(
+        self, min_base: int = 2, max_base: int = 16
+    ) -> Dict[str, Any]:
+        """Check that each canonical six-digit pattern has a unique value."""
+        _validate_base(min_base)
+        if max_base < min_base:
+            raise ValueError("max_base must be at least min_base")
+        start_time = time.perf_counter()
+        tested_count = 0
+        counterexamples = []
+        samples = []
+        for base in range(min_base, max_base + 1):
+            values = []
+            for leading in range(1, base):
+                for inner in range(base):
+                    for core in range(base):
+                        value = value_from_digits(
+                            [leading, inner, core, core, inner, leading], base
+                        )
+                        tested_count += 1
+                        values.append(value)
+                        if digits_in_base(value, base)[::-1] != [
+                            leading, inner, core, core, inner, leading
+                        ]:
+                            counterexamples.append({
+                                "base": base, "leading": leading,
+                                "inner": inner, "core": core,
+                            })
+            if len(set(values)) != len(values):
+                counterexamples.append({"base": base, "reason": "constructor collision"})
+            if len(samples) < 5:
+                samples.append({"base": base, "count": len(values), "values": values[:5]})
+        return {
+            "hypothesis": "The six-digit palindrome constructor uniquely determines all three digits",
+            "tested_count": tested_count,
+            "counterexamples_found": len(counterexamples),
+            "counterexamples": counterexamples[:5],
+            "verified_empirically": not counterexamples,
+            "elapsed_seconds": round(time.perf_counter() - start_time, 4),
+            "samples": samples,
+            "base": f"{min_base}–{max_base}",
+        }
+
+    def test_six_digit_fixed_outer_count(
+        self, min_base: int = 2, max_base: int = 16
+    ) -> Dict[str, Any]:
+        """Count distinct core-digit values for each valid fixed outer pair."""
+        _validate_base(min_base)
+        if max_base < min_base:
+            raise ValueError("max_base must be at least min_base")
+        start_time = time.perf_counter()
+        tested_count = 0
+        counterexamples = []
+        samples = []
+        for base in range(min_base, max_base + 1):
+            for leading in range(1, base):
+                for inner in range(base):
+                    values = [value_from_digits(
+                        [leading, inner, core, core, inner, leading], base
+                    ) for core in range(base)]
+                    tested_count += len(values)
+                    if len(set(values)) != base or not all(
+                        digits_in_base(value, base)[::-1] ==
+                        [leading, inner, core, core, inner, leading]
+                        for core, value in enumerate(values)
+                    ):
+                        counterexamples.append({"base": base, "leading": leading, "inner": inner})
+                    if len(samples) < 5:
+                        samples.append({"base": base, "leading": leading, "inner": inner,
+                                        "count": len(values), "values": values[:5]})
+        return {
+            "hypothesis": "Each fixed valid outer digit pair gives b distinct six-digit palindromes",
+            "tested_count": tested_count,
+            "counterexamples_found": len(counterexamples),
+            "counterexamples": counterexamples[:5],
+            "verified_empirically": not counterexamples,
+            "elapsed_seconds": round(time.perf_counter() - start_time, 4),
+            "samples": samples,
+            "base": f"{min_base}–{max_base}",
+        }
+
+    def test_six_digit_fixed_leading_count(
+        self, min_base: int = 2, max_base: int = 16
+    ) -> Dict[str, Any]:
+        """Count distinct six-digit values for each valid fixed leading digit."""
+        _validate_base(min_base)
+        if max_base < min_base:
+            raise ValueError("max_base must be at least min_base")
+        start_time = time.perf_counter()
+        tested_count = 0
+        counterexamples = []
+        samples = []
+        for base in range(min_base, max_base + 1):
+            for leading in range(1, base):
+                values = [value_from_digits(
+                    [leading, inner, core, core, inner, leading], base
+                ) for inner in range(base) for core in range(base)]
+                tested_count += len(values)
+                if (len(values) != base * base
+                        or len(set(values)) != base * base
+                        or not all(
+                            digits_in_base(value, base)[::-1] ==
+                            [leading, inner, core, core, inner, leading]
+                            for (inner, core), value in zip(
+                                ((inner, core) for inner in range(base)
+                                 for core in range(base)), values))):
+                    counterexamples.append({"base": base, "leading": leading})
+                if len(samples) < 5:
+                    samples.append({"base": base, "leading": leading,
+                                    "count": len(values), "values": values[:5]})
+        return {
+            "hypothesis": "Each fixed valid leading digit gives b squared distinct six-digit palindromes",
+            "tested_count": tested_count,
+            "counterexamples_found": len(counterexamples),
+            "counterexamples": counterexamples[:5],
+            "verified_empirically": not counterexamples,
+            "elapsed_seconds": round(time.perf_counter() - start_time, 4),
+            "samples": samples,
+            "base": f"{min_base}–{max_base}",
+        }
+
+    def test_six_digit_palindrome_count(
+        self, min_base: int = 2, max_base: int = 16
+    ) -> Dict[str, Any]:
+        """Count all canonical six-digit palindromes in each supported base."""
+        _validate_base(min_base)
+        if max_base < min_base:
+            raise ValueError("max_base must be at least min_base")
+        start_time = time.perf_counter()
+        tested_count = 0
+        counterexamples = []
+        samples = []
+        for base in range(min_base, max_base + 1):
+            values = [value_from_digits(
+                [leading, inner, core, core, inner, leading], base
+            ) for leading in range(1, base)
+                for inner in range(base) for core in range(base)]
+            expected = base * base * (base - 1)
+            tested_count += len(values)
+            if (len(values) != expected or len(set(values)) != expected
+                    or not all(digits_in_base(value, base) ==
+                               [leading, inner, core, core, inner, leading]
+                               for (leading, inner, core), value in zip(
+                                   ((leading, inner, core)
+                                    for leading in range(1, base)
+                                    for inner in range(base)
+                                    for core in range(base)), values))):
+                counterexamples.append({"base": base})
+            if len(samples) < 5:
+                samples.append({"base": base, "count": len(values),
+                                "values": values[:5]})
+        return {
+            "hypothesis": "All canonical six-digit palindromes have b squared times (b - 1) distinct values",
+            "tested_count": tested_count,
+            "counterexamples_found": len(counterexamples),
+            "counterexamples": counterexamples[:5],
+            "verified_empirically": not counterexamples,
+            "elapsed_seconds": round(time.perf_counter() - start_time, 4),
+            "samples": samples,
+            "base": f"{min_base}–{max_base}",
+        }
+
+    def test_two_digit_decimal_palindrome_count(self) -> Dict[str, Any]:
+        """Exhaust the nine canonical two-digit decimal palindromes."""
+        start_time = time.perf_counter()
+        values = [value_from_digits([digit, digit], 10) for digit in range(1, 10)]
+        valid = (len(values) == 9 and len(set(values)) == 9 and all(
+            digits_in_base(value, 10) == [digit, digit]
+            for digit, value in zip(range(1, 10), values)))
+        return {
+            "hypothesis": "Exactly nine distinct canonical two-digit decimal palindromes exist",
+            "tested_count": len(values),
+            "counterexamples_found": 0 if valid else 1,
+            "counterexamples": [] if valid else [{"base": 10}],
+            "verified_empirically": valid,
+            "elapsed_seconds": round(time.perf_counter() - start_time, 4),
+            "samples": [{"base": 10, "count": len(values), "values": values[:5]}],
+            "base": "10",
+        }
+
+    def test_two_digit_decimal_palindrome_divisible_count(self) -> Dict[str, Any]:
+        """Exhaust the nine canonical decimal digit pairs and check divisibility."""
+        start_time = time.perf_counter()
+        values = [value_from_digits([digit, digit], 10) for digit in range(1, 10)]
+        counterexamples = [{"value": value} for value in values if value % 11 != 0]
+        if len(values) != 9 or len(set(values)) != 9:
+            counterexamples.append({"error": "Canonical enumeration is not nine distinct values"})
+        return {
+            "hypothesis": "All nine canonical two-digit decimal palindromes are divisible by 11",
+            "tested_count": len(values),
+            "counterexamples_found": len(counterexamples),
+            "counterexamples": counterexamples[:5],
+            "verified_empirically": not counterexamples,
+            "elapsed_seconds": round(time.perf_counter() - start_time, 4),
+            "samples": [{"base": 10, "divisor": 11, "values": values[:5]}],
+            "base": "10",
+        }
+
+    def test_four_digit_decimal_palindrome_count(self) -> Dict[str, Any]:
+        """Exhaust the 90 canonical four-digit decimal digit pairs."""
+        start_time = time.perf_counter()
+        pairs = [(leading, inner) for leading in range(1, 10) for inner in range(10)]
+        values = [value_from_digits([leading, inner, inner, leading], 10)
+                  for leading, inner in pairs]
+        valid = (len(values) == 90 and len(set(values)) == 90 and all(
+            digits_in_base(value, 10) == [leading, inner, inner, leading]
+            for (leading, inner), value in zip(pairs, values)))
+        return {
+            "hypothesis": "Exactly 90 distinct canonical four-digit decimal palindromes exist",
+            "tested_count": len(values),
+            "counterexamples_found": 0 if valid else 1,
+            "counterexamples": [] if valid else [{"base": 10}],
+            "verified_empirically": valid,
+            "elapsed_seconds": round(time.perf_counter() - start_time, 4),
+            "samples": [{"base": 10, "count": len(values), "values": values[:5]}],
+            "base": "10",
+        }
+
+    def test_three_digit_decimal_palindrome_count(self) -> Dict[str, Any]:
+        """Exhaust the canonical three-digit decimal construction."""
+        start_time = time.perf_counter()
+        pairs = [(leading, middle) for leading in range(1, 10) for middle in range(10)]
+        values = [value_from_digits([leading, middle, leading], 10)
+                  for leading, middle in pairs]
+        valid = (len(values) == 90 and len(set(values)) == 90 and all(
+            digits_in_base(value, 10) == [leading, middle, leading]
+            for (leading, middle), value in zip(pairs, values)))
+        return {
+            "hypothesis": "Exactly 90 distinct canonical three-digit decimal palindromes exist",
+            "tested_count": len(values),
+            "counterexamples_found": 0 if valid else 1,
+            "counterexamples": [] if valid else [{"base": 10}],
+            "verified_empirically": valid,
+            "elapsed_seconds": round(time.perf_counter() - start_time, 4),
+            "samples": [{"base": 10, "count": len(values), "values": values[:5]}],
+            "base": "10",
+        }
+
+    def test_five_digit_decimal_palindrome_count(self) -> Dict[str, Any]:
+        """Exhaust the canonical five-digit decimal construction."""
+        start_time = time.perf_counter()
+        triples = [(leading, inner, middle) for leading in range(1, 10)
+                   for inner in range(10) for middle in range(10)]
+        values = [value_from_digits([leading, inner, middle, inner, leading], 10)
+                  for leading, inner, middle in triples]
+        valid = (len(values) == 900 and len(set(values)) == 900 and all(
+            digits_in_base(value, 10) == [leading, inner, middle, inner, leading]
+            for (leading, inner, middle), value in zip(triples, values)))
+        return {
+            "hypothesis": "Exactly 900 distinct canonical five-digit decimal palindromes exist",
+            "tested_count": len(values),
+            "counterexamples_found": 0 if valid else 1,
+            "counterexamples": [] if valid else [{"base": 10}],
+            "verified_empirically": valid,
+            "elapsed_seconds": round(time.perf_counter() - start_time, 4),
+            "samples": [{"base": 10, "count": len(values), "values": values[:5]}],
+            "base": "10",
+        }
+
+    def test_three_digit_decimal_fixed_leading_count(self) -> Dict[str, Any]:
+        """Check all ten middle digits for each nonzero decimal leading digit."""
+        start_time = time.perf_counter()
+        counterexamples = []
+        samples = []
+        for leading in range(1, 10):
+            values = [value_from_digits([leading, middle, leading], 10)
+                      for middle in range(10)]
+            valid = (len(values) == 10 and len(set(values)) == 10 and all(
+                digits_in_base(value, 10) == [leading, middle, leading]
+                for middle, value in enumerate(values)))
+            if not valid:
+                counterexamples.append({"leading": leading})
+            if len(samples) < 5:
+                samples.append({"leading": leading, "count": len(values), "values": values[:5]})
+        return {
+            "hypothesis": "Each nonzero decimal leading digit yields exactly ten distinct three-digit palindromes",
+            "tested_count": 90,
+            "counterexamples_found": len(counterexamples),
+            "counterexamples": counterexamples,
+            "verified_empirically": not counterexamples,
+            "elapsed_seconds": round(time.perf_counter() - start_time, 4),
+            "samples": samples,
+            "base": "10",
+        }
+
+    def test_three_digit_fixed_middle_count(
+        self, min_base: int = 2, max_base: int = 16
+    ) -> Dict[str, Any]:
+        """Count nonzero leading digits for every fixed middle digit in each base."""
+        _validate_base(min_base)
+        if max_base < min_base:
+            raise ValueError("max_base must be at least min_base")
+        start_time = time.perf_counter()
+        counterexamples = []
+        samples = []
+        tested_count = 0
+        for base in range(min_base, max_base + 1):
+            for middle in range(base):
+                values = [value_from_digits([leading, middle, leading], base)
+                          for leading in range(1, base)]
+                tested_count += len(values)
+                valid = (len(values) == base - 1 and len(set(values)) == base - 1
+                         and all(digits_in_base(value, base) ==
+                                 [leading, middle, leading]
+                                 for leading, value in zip(range(1, base), values)))
+                if not valid:
+                    counterexamples.append({"base": base, "middle": middle})
+                if len(samples) < 5:
+                    samples.append({"base": base, "middle": middle,
+                                    "count": len(values), "values": values[:5]})
+        return {
+            "hypothesis": "Each fixed middle digit in base b gives b - 1 distinct three-digit palindromes",
+            "tested_count": tested_count,
+            "counterexamples_found": len(counterexamples),
+            "counterexamples": counterexamples[:5],
+            "verified_empirically": not counterexamples,
+            "elapsed_seconds": round(time.perf_counter() - start_time, 4),
+            "samples": samples,
+            "base": f"{min_base}–{max_base}",
+        }
+
+    def test_four_digit_fixed_inner_count(
+        self, min_base: int = 2, max_base: int = 16
+    ) -> Dict[str, Any]:
+        """Count nonzero leading digits for every fixed inner digit in each base."""
+        _validate_base(min_base)
+        if max_base < min_base:
+            raise ValueError("max_base must be at least min_base")
+        start_time = time.perf_counter()
+        counterexamples = []
+        samples = []
+        tested_count = 0
+        for base in range(min_base, max_base + 1):
+            for inner in range(base):
+                values = [value_from_digits([leading, inner, inner, leading], base)
+                          for leading in range(1, base)]
+                tested_count += len(values)
+                valid = (len(values) == base - 1 and len(set(values)) == base - 1
+                         and all(digits_in_base(value, base) ==
+                                 [leading, inner, inner, leading]
+                                 for leading, value in zip(range(1, base), values)))
+                if not valid:
+                    counterexamples.append({"base": base, "inner": inner})
+                if len(samples) < 5:
+                    samples.append({"base": base, "inner": inner,
+                                    "count": len(values), "values": values[:5]})
+        return {
+            "hypothesis": "Each fixed inner digit in base b gives b - 1 distinct four-digit palindromes",
+            "tested_count": tested_count,
+            "counterexamples_found": len(counterexamples),
+            "counterexamples": counterexamples[:5],
+            "verified_empirically": not counterexamples,
+            "elapsed_seconds": round(time.perf_counter() - start_time, 4),
+            "samples": samples,
+            "base": f"{min_base}–{max_base}",
+        }
+
+    def test_five_digit_fixed_inner_middle_count(
+        self, min_base: int = 2, max_base: int = 16
+    ) -> Dict[str, Any]:
+        """Check each inner and middle pair against all nonzero leading digits."""
+        _validate_base(min_base)
+        if max_base < min_base:
+            raise ValueError("max_base must be at least min_base")
+        start_time = time.perf_counter()
+        counterexamples = []
+        samples = []
+        tested_count = 0
+        for base in range(min_base, max_base + 1):
+            for inner in range(base):
+                for middle in range(base):
+                    values = [value_from_digits([leading, inner, middle, inner, leading], base)
+                              for leading in range(1, base)]
+                    tested_count += len(values)
+                    valid = (len(values) == base - 1 and len(set(values)) == base - 1
+                             and all(digits_in_base(value, base) ==
+                                     [leading, inner, middle, inner, leading]
+                                     for leading, value in zip(range(1, base), values)))
+                    if not valid:
+                        counterexamples.append({"base": base, "inner": inner, "middle": middle})
+                    if len(samples) < 5:
+                        samples.append({"base": base, "inner": inner, "middle": middle,
+                                        "count": len(values), "values": values[:5]})
+        return {
+            "hypothesis": "Each fixed inner and middle digit pair in base b gives b - 1 distinct five-digit palindromes",
+            "tested_count": tested_count,
+            "counterexamples_found": len(counterexamples),
+            "counterexamples": counterexamples[:5],
+            "verified_empirically": not counterexamples,
+            "elapsed_seconds": round(time.perf_counter() - start_time, 4),
+            "samples": samples,
+            "base": f"{min_base}–{max_base}",
+        }
+
+    def test_six_digit_fixed_inner_middle_count(
+        self, min_base: int = 2, max_base: int = 16
+    ) -> Dict[str, Any]:
+        """Check each inner and middle pair against all nonzero leading digits."""
+        _validate_base(min_base)
+        if max_base < min_base:
+            raise ValueError("max_base must be at least min_base")
+        start_time = time.perf_counter()
+        counterexamples = []
+        samples = []
+        tested_count = 0
+        for base in range(min_base, max_base + 1):
+            for inner in range(base):
+                for middle in range(base):
+                    values = [value_from_digits([leading, inner, middle, middle, inner, leading], base)
+                              for leading in range(1, base)]
+                    tested_count += len(values)
+                    valid = (len(values) == base - 1 and len(set(values)) == base - 1
+                             and all(digits_in_base(value, base) ==
+                                     [leading, inner, middle, middle, inner, leading]
+                                     for leading, value in zip(range(1, base), values)))
+                    if not valid:
+                        counterexamples.append({"base": base, "inner": inner, "middle": middle})
+                    if len(samples) < 5:
+                        samples.append({"base": base, "inner": inner, "middle": middle,
+                                        "count": len(values), "values": values[:5]})
+        return {
+            "hypothesis": "Each fixed inner and middle digit pair in base b gives b - 1 distinct six-digit palindromes",
+            "tested_count": tested_count,
+            "counterexamples_found": len(counterexamples),
+            "counterexamples": counterexamples[:5],
+            "verified_empirically": not counterexamples,
+            "elapsed_seconds": round(time.perf_counter() - start_time, 4),
+            "samples": samples,
+            "base": f"{min_base}–{max_base}",
+        }
+
+    def test_six_digit_fixed_inner_count(
+        self, min_base: int = 2, max_base: int = 16
+    ) -> Dict[str, Any]:
+        """Check every middle digit and leading digit for each fixed inner digit."""
+        _validate_base(min_base)
+        if max_base < min_base:
+            raise ValueError("max_base must be at least min_base")
+        start_time = time.perf_counter()
+        counterexamples = []
+        samples = []
+        tested_count = 0
+        for base in range(min_base, max_base + 1):
+            for inner in range(base):
+                configurations = [(leading, middle) for leading in range(1, base)
+                                  for middle in range(base)]
+                values = [value_from_digits([leading, inner, middle, middle, inner, leading], base)
+                          for leading, middle in configurations]
+                tested_count += len(values)
+                valid = (len(values) == base * (base - 1)
+                         and len(set(values)) == base * (base - 1)
+                         and all(digits_in_base(value, base) ==
+                                 [leading, inner, middle, middle, inner, leading]
+                                 for (leading, middle), value in zip(configurations, values)))
+                if not valid:
+                    counterexamples.append({"base": base, "inner": inner})
+                if len(samples) < 5:
+                    samples.append({"base": base, "inner": inner,
+                                    "count": len(values), "values": values[:5]})
+        return {
+            "hypothesis": "Each fixed inner digit in base b gives b(b - 1) distinct six-digit palindromes",
+            "tested_count": tested_count,
+            "counterexamples_found": len(counterexamples),
+            "counterexamples": counterexamples[:5],
+            "verified_empirically": not counterexamples,
+            "elapsed_seconds": round(time.perf_counter() - start_time, 4),
+            "samples": samples,
+            "base": f"{min_base}–{max_base}",
+        }
+
+    def test_five_digit_fixed_inner_count(
+        self, min_base: int = 2, max_base: int = 16
+    ) -> Dict[str, Any]:
+        """Check every middle and leading digit for each fixed inner digit."""
+        _validate_base(min_base)
+        if max_base < min_base:
+            raise ValueError("max_base must be at least min_base")
+        start_time = time.perf_counter()
+        counterexamples = []
+        samples = []
+        tested_count = 0
+        for base in range(min_base, max_base + 1):
+            for inner in range(base):
+                configurations = [(leading, middle) for leading in range(1, base)
+                                  for middle in range(base)]
+                values = [value_from_digits([leading, inner, middle, inner, leading], base)
+                          for leading, middle in configurations]
+                tested_count += len(values)
+                valid = (len(values) == base * (base - 1)
+                         and len(set(values)) == base * (base - 1)
+                         and all(digits_in_base(value, base) ==
+                                 [leading, inner, middle, inner, leading]
+                                 for (leading, middle), value in zip(configurations, values)))
+                if not valid:
+                    counterexamples.append({"base": base, "inner": inner})
+                if len(samples) < 5:
+                    samples.append({"base": base, "inner": inner,
+                                    "count": len(values), "values": values[:5]})
+        return {
+            "hypothesis": "Each fixed inner digit in base b gives b(b - 1) distinct five-digit palindromes",
+            "tested_count": tested_count,
+            "counterexamples_found": len(counterexamples),
+            "counterexamples": counterexamples[:5],
+            "verified_empirically": not counterexamples,
+            "elapsed_seconds": round(time.perf_counter() - start_time, 4),
+            "samples": samples,
+            "base": f"{min_base}–{max_base}",
+        }
+
+    def test_five_digit_fixed_middle_count(
+        self, min_base: int = 2, max_base: int = 16
+    ) -> Dict[str, Any]:
+        """Check every inner and leading digit for each fixed middle digit."""
+        _validate_base(min_base)
+        if max_base < min_base:
+            raise ValueError("max_base must be at least min_base")
+        start_time = time.perf_counter()
+        counterexamples = []
+        samples = []
+        tested_count = 0
+        for base in range(min_base, max_base + 1):
+            for middle in range(base):
+                configurations = [(leading, inner) for leading in range(1, base)
+                                  for inner in range(base)]
+                values = [value_from_digits([leading, inner, middle, inner, leading], base)
+                          for leading, inner in configurations]
+                tested_count += len(values)
+                valid = (len(values) == base * (base - 1)
+                         and len(set(values)) == base * (base - 1)
+                         and all(digits_in_base(value, base) ==
+                                 [leading, inner, middle, inner, leading]
+                                 for (leading, inner), value in zip(configurations, values)))
+                if not valid:
+                    counterexamples.append({"base": base, "middle": middle})
+                if len(samples) < 5:
+                    samples.append({"base": base, "middle": middle,
+                                    "count": len(values), "values": values[:5]})
+        return {
+            "hypothesis": "Each fixed middle digit in base b gives b(b - 1) distinct five-digit palindromes",
+            "tested_count": tested_count,
+            "counterexamples_found": len(counterexamples),
+            "counterexamples": counterexamples[:5],
+            "verified_empirically": not counterexamples,
+            "elapsed_seconds": round(time.perf_counter() - start_time, 4),
+            "samples": samples,
+            "base": f"{min_base}–{max_base}",
+        }
+
+    def test_six_digit_fixed_middle_count(
+        self, min_base: int = 2, max_base: int = 16
+    ) -> Dict[str, Any]:
+        """Check every inner and leading digit for each fixed middle digit."""
+        _validate_base(min_base)
+        if max_base < min_base:
+            raise ValueError("max_base must be at least min_base")
+        start_time = time.perf_counter()
+        counterexamples = []
+        samples = []
+        tested_count = 0
+        for base in range(min_base, max_base + 1):
+            for middle in range(base):
+                configurations = [(leading, inner) for leading in range(1, base)
+                                  for inner in range(base)]
+                values = [value_from_digits([leading, inner, middle, middle, inner, leading], base)
+                          for leading, inner in configurations]
+                tested_count += len(values)
+                valid = (len(values) == base * (base - 1)
+                         and len(set(values)) == base * (base - 1)
+                         and all(digits_in_base(value, base) ==
+                                 [leading, inner, middle, middle, inner, leading]
+                                 for (leading, inner), value in zip(configurations, values)))
+                if not valid:
+                    counterexamples.append({"base": base, "middle": middle})
+                if len(samples) < 5:
+                    samples.append({"base": base, "middle": middle,
+                                    "count": len(values), "values": values[:5]})
+        return {
+            "hypothesis": "Each fixed middle digit in base b gives b(b - 1) distinct six-digit palindromes",
+            "tested_count": tested_count,
+            "counterexamples_found": len(counterexamples),
+            "counterexamples": counterexamples[:5],
+            "verified_empirically": not counterexamples,
+            "elapsed_seconds": round(time.perf_counter() - start_time, 4),
+            "samples": samples,
+            "base": f"{min_base}–{max_base}",
+        }
+
+    def test_two_digit_fixed_leading_count(
+        self, min_base: int = 2, max_base: int = 16
+    ) -> Dict[str, Any]:
+        """Check one two-digit palindrome for each valid fixed leading digit."""
+        _validate_base(min_base)
+        if max_base < min_base:
+            raise ValueError("max_base must be at least min_base")
+        start_time = time.perf_counter()
+        counterexamples = []
+        samples = []
+        tested_count = 0
+        for base in range(min_base, max_base + 1):
+            for leading in range(1, base):
+                value = value_from_digits([leading, leading], base)
+                tested_count += 1
+                if digits_in_base(value, base) != [leading, leading]:
+                    counterexamples.append({"base": base, "leading": leading})
+                if len(samples) < 5:
+                    samples.append({"base": base, "leading": leading, "value": value})
+        return {
+            "hypothesis": "Each valid leading digit in base b gives one two-digit palindrome",
+            "tested_count": tested_count,
+            "counterexamples_found": len(counterexamples),
+            "counterexamples": counterexamples[:5],
+            "verified_empirically": not counterexamples,
+            "elapsed_seconds": round(time.perf_counter() - start_time, 4),
+            "samples": samples,
+            "base": f"{min_base}–{max_base}",
+        }
+
+    def test_three_digit_fixed_digits_count(
+        self, min_base: int = 2, max_base: int = 16
+    ) -> Dict[str, Any]:
+        """Check the unique three-digit constructor for each valid fixed digit pair."""
+        _validate_base(min_base)
+        if max_base < min_base:
+            raise ValueError("max_base must be at least min_base")
+        start_time = time.perf_counter()
+        counterexamples = []
+        samples = []
+        tested_count = 0
+        for base in range(min_base, max_base + 1):
+            for leading in range(1, base):
+                for middle in range(base):
+                    value = value_from_digits([leading, middle, leading], base)
+                    tested_count += 1
+                    if digits_in_base(value, base) != [leading, middle, leading]:
+                        counterexamples.append({"base": base, "leading": leading,
+                                                "middle": middle})
+                    if len(samples) < 5:
+                        samples.append({"base": base, "leading": leading,
+                                        "middle": middle, "value": value})
+        return {
+            "hypothesis": "Each fixed valid leading and middle digit pair gives one three-digit palindrome",
+            "tested_count": tested_count,
+            "counterexamples_found": len(counterexamples),
+            "counterexamples": counterexamples[:5],
+            "verified_empirically": not counterexamples,
+            "elapsed_seconds": round(time.perf_counter() - start_time, 4),
+            "samples": samples,
+            "base": f"{min_base}–{max_base}",
+        }
+
+    def test_four_digit_fixed_digits_count(
+        self, min_base: int = 2, max_base: int = 16
+    ) -> Dict[str, Any]:
+        """Check the unique four-digit constructor for each valid fixed digit pair."""
+        _validate_base(min_base)
+        if max_base < min_base:
+            raise ValueError("max_base must be at least min_base")
+        start_time = time.perf_counter()
+        counterexamples = []
+        samples = []
+        tested_count = 0
+        for base in range(min_base, max_base + 1):
+            for leading in range(1, base):
+                for inner in range(base):
+                    digits = [leading, inner, inner, leading]
+                    value = value_from_digits(digits, base)
+                    tested_count += 1
+                    if digits_in_base(value, base) != digits:
+                        counterexamples.append({"base": base, "leading": leading,
+                                                "inner": inner})
+                    if len(samples) < 5:
+                        samples.append({"base": base, "leading": leading,
+                                        "inner": inner, "value": value})
+        return {
+            "hypothesis": "Each fixed valid leading and inner digit pair gives one four-digit palindrome",
+            "tested_count": tested_count,
+            "counterexamples_found": len(counterexamples),
+            "counterexamples": counterexamples[:5],
+            "verified_empirically": not counterexamples,
+            "elapsed_seconds": round(time.perf_counter() - start_time, 4),
+            "samples": samples,
+            "base": f"{min_base}–{max_base}",
+        }
+
+    def test_five_digit_fixed_digits_count(
+        self, min_base: int = 2, max_base: int = 16
+    ) -> Dict[str, Any]:
+        """Check the unique five-digit constructor for each valid fixed digit triple."""
+        _validate_base(min_base)
+        if max_base < min_base:
+            raise ValueError("max_base must be at least min_base")
+        start_time = time.perf_counter()
+        counterexamples = []
+        samples = []
+        tested_count = 0
+        for base in range(min_base, max_base + 1):
+            for leading in range(1, base):
+                for inner in range(base):
+                    for middle in range(base):
+                        digits = [leading, inner, middle, inner, leading]
+                        value = value_from_digits(digits, base)
+                        tested_count += 1
+                        if digits_in_base(value, base) != digits:
+                            counterexamples.append({"base": base, "leading": leading,
+                                                    "inner": inner, "middle": middle})
+                        if len(samples) < 5:
+                            samples.append({"base": base, "leading": leading,
+                                            "inner": inner, "middle": middle, "value": value})
+        return {
+            "hypothesis": "Each fixed valid leading, inner, and middle digit triple gives one five-digit palindrome",
+            "tested_count": tested_count,
+            "counterexamples_found": len(counterexamples),
+            "counterexamples": counterexamples[:5],
+            "verified_empirically": not counterexamples,
+            "elapsed_seconds": round(time.perf_counter() - start_time, 4),
+            "samples": samples,
+            "base": f"{min_base}–{max_base}",
+        }
+
+    def test_six_digit_fixed_digits_count(
+        self, min_base: int = 2, max_base: int = 16
+    ) -> Dict[str, Any]:
+        """Check the unique six-digit constructor for each valid fixed digit triple."""
+        _validate_base(min_base)
+        if max_base < min_base:
+            raise ValueError("max_base must be at least min_base")
+        start_time = time.perf_counter()
+        counterexamples = []
+        samples = []
+        tested_count = 0
+        for base in range(min_base, max_base + 1):
+            for leading in range(1, base):
+                for inner in range(base):
+                    for middle in range(base):
+                        digits = [leading, inner, middle, middle, inner, leading]
+                        value = value_from_digits(digits, base)
+                        tested_count += 1
+                        if digits_in_base(value, base) != digits:
+                            counterexamples.append({"base": base, "leading": leading,
+                                                    "inner": inner, "middle": middle})
+                        if len(samples) < 5:
+                            samples.append({"base": base, "leading": leading,
+                                            "inner": inner, "middle": middle, "value": value})
+        return {
+            "hypothesis": "Each fixed valid leading, inner, and middle digit triple gives one six-digit palindrome",
+            "tested_count": tested_count,
+            "counterexamples_found": len(counterexamples),
+            "counterexamples": counterexamples[:5],
+            "verified_empirically": not counterexamples,
+            "elapsed_seconds": round(time.perf_counter() - start_time, 4),
+            "samples": samples,
+            "base": f"{min_base}–{max_base}",
+        }
+
+    def test_three_digit_decimal_fixed_middle_count(self) -> Dict[str, Any]:
+        """Check all nine leading digits for each decimal middle digit."""
+        start_time = time.perf_counter()
+        counterexamples = []
+        samples = []
+        for middle in range(10):
+            values = [value_from_digits([leading, middle, leading], 10)
+                      for leading in range(1, 10)]
+            valid = (len(values) == 9 and len(set(values)) == 9 and all(
+                digits_in_base(value, 10) == [leading, middle, leading]
+                for leading, value in zip(range(1, 10), values)))
+            if not valid:
+                counterexamples.append({"middle": middle})
+            if len(samples) < 5:
+                samples.append({"middle": middle, "count": len(values), "values": values[:5]})
+        return {
+            "hypothesis": "Each decimal middle digit yields exactly nine distinct three-digit palindromes",
+            "tested_count": 90,
+            "counterexamples_found": len(counterexamples),
+            "counterexamples": counterexamples,
+            "verified_empirically": not counterexamples,
+            "elapsed_seconds": round(time.perf_counter() - start_time, 4),
+            "samples": samples,
+            "base": "10",
+        }
+
+    def test_four_digit_decimal_fixed_inner_count(self) -> Dict[str, Any]:
+        """Check all nine leading digits for each decimal inner digit."""
+        start_time = time.perf_counter()
+        counterexamples = []
+        samples = []
+        for inner in range(10):
+            values = [value_from_digits([leading, inner, inner, leading], 10)
+                      for leading in range(1, 10)]
+            valid = (len(values) == 9 and len(set(values)) == 9 and all(
+                digits_in_base(value, 10) == [leading, inner, inner, leading]
+                for leading, value in zip(range(1, 10), values)))
+            if not valid:
+                counterexamples.append({"inner": inner})
+            if len(samples) < 5:
+                samples.append({"inner": inner, "count": len(values), "values": values[:5]})
+        return {
+            "hypothesis": "Each decimal inner digit yields exactly nine distinct four-digit palindromes",
+            "tested_count": 90,
+            "counterexamples_found": len(counterexamples),
+            "counterexamples": counterexamples,
+            "verified_empirically": not counterexamples,
+            "elapsed_seconds": round(time.perf_counter() - start_time, 4),
+            "samples": samples,
+            "base": "10",
+        }
+
+    def test_five_digit_decimal_fixed_inner_middle_count(self) -> Dict[str, Any]:
+        """Check all leading digits for each fixed decimal inner and middle pair."""
+        start_time = time.perf_counter()
+        counterexamples = []
+        samples = []
+        for inner in range(10):
+            for middle in range(10):
+                values = [value_from_digits([leading, inner, middle, inner, leading], 10)
+                          for leading in range(1, 10)]
+                valid = (len(values) == 9 and len(set(values)) == 9 and all(
+                    digits_in_base(value, 10) == [leading, inner, middle, inner, leading]
+                    for leading, value in zip(range(1, 10), values)))
+                if not valid:
+                    counterexamples.append({"inner": inner, "middle": middle})
+                if len(samples) < 5:
+                    samples.append({"inner": inner, "middle": middle,
+                                    "count": len(values), "values": values[:5]})
+        return {
+            "hypothesis": "Each fixed decimal inner and middle digit pair yields exactly nine distinct five-digit palindromes",
+            "tested_count": 900,
+            "counterexamples_found": len(counterexamples),
+            "counterexamples": counterexamples,
+            "verified_empirically": not counterexamples,
+            "elapsed_seconds": round(time.perf_counter() - start_time, 4),
+            "samples": samples,
+            "base": "10",
+        }
+
+    def test_six_digit_decimal_fixed_inner_middle_count(self) -> Dict[str, Any]:
+        """Check every fixed inner and middle pair across nonzero leading digits."""
+        start_time = time.perf_counter()
+        counterexamples = []
+        samples = []
+        for inner in range(10):
+            for middle in range(10):
+                values = [value_from_digits([leading, inner, middle, middle, inner, leading], 10)
+                          for leading in range(1, 10)]
+                valid = (len(values) == 9 and len(set(values)) == 9 and all(
+                    digits_in_base(value, 10) == [leading, inner, middle, middle, inner, leading]
+                    for leading, value in zip(range(1, 10), values)))
+                if not valid:
+                    counterexamples.append({"inner": inner, "middle": middle})
+                if len(samples) < 5:
+                    samples.append({"inner": inner, "middle": middle,
+                                    "count": len(values), "values": values[:5]})
+        return {
+            "hypothesis": "Each fixed decimal inner and middle digit pair yields exactly nine distinct six-digit palindromes",
+            "tested_count": 900,
+            "counterexamples_found": len(counterexamples),
+            "counterexamples": counterexamples,
+            "verified_empirically": not counterexamples,
+            "elapsed_seconds": round(time.perf_counter() - start_time, 4),
+            "samples": samples,
+            "base": "10",
+        }
+
+    def test_five_digit_decimal_fixed_outer_count(self) -> Dict[str, Any]:
+        """Check every nonzero leading and inner digit across all middle digits."""
+        start_time = time.perf_counter()
+        counterexamples = []
+        samples = []
+        for leading in range(1, 10):
+            for inner in range(10):
+                values = [value_from_digits([leading, inner, middle, inner, leading], 10)
+                          for middle in range(10)]
+                valid = len(values) == 10 and len(set(values)) == 10 and all(
+                    digits_in_base(value, 10) == [leading, inner, middle, inner, leading]
+                    for middle, value in enumerate(values))
+                if not valid:
+                    counterexamples.append({"leading": leading, "inner": inner})
+                if len(samples) < 5:
+                    samples.append({"leading": leading, "inner": inner,
+                                    "count": len(values), "values": values[:5]})
+        return {
+            "hypothesis": "Each fixed nonzero decimal leading and inner digit pair yields exactly ten distinct five-digit palindromes",
+            "tested_count": 900,
+            "counterexamples_found": len(counterexamples),
+            "counterexamples": counterexamples,
+            "verified_empirically": not counterexamples,
+            "elapsed_seconds": round(time.perf_counter() - start_time, 4),
+            "samples": samples,
+            "base": "10",
+        }
+
+    def test_six_digit_decimal_fixed_outer_count(self) -> Dict[str, Any]:
+        """Check every nonzero leading and inner digit across all core digits."""
+        start_time = time.perf_counter()
+        counterexamples = []
+        samples = []
+        for leading in range(1, 10):
+            for inner in range(10):
+                values = [value_from_digits([leading, inner, core, core, inner, leading], 10)
+                          for core in range(10)]
+                valid = len(values) == 10 and len(set(values)) == 10 and all(
+                    digits_in_base(value, 10) == [leading, inner, core, core, inner, leading]
+                    for core, value in enumerate(values))
+                if not valid:
+                    counterexamples.append({"leading": leading, "inner": inner})
+                if len(samples) < 5:
+                    samples.append({"leading": leading, "inner": inner,
+                                    "count": len(values), "values": values[:5]})
+        return {
+            "hypothesis": "Each fixed nonzero decimal leading and inner digit pair yields exactly ten distinct six-digit palindromes",
+            "tested_count": 900,
+            "counterexamples_found": len(counterexamples),
+            "counterexamples": counterexamples,
+            "verified_empirically": not counterexamples,
+            "elapsed_seconds": round(time.perf_counter() - start_time, 4),
+            "samples": samples,
+            "base": "10",
+        }
+
+    def test_three_digit_decimal_fixed_digits_count(self) -> Dict[str, Any]:
+        """Check all admissible leading and middle decimal digits."""
+        start_time = time.perf_counter()
+        counterexamples = []
+        samples = []
+        for leading in range(1, 10):
+            for middle in range(10):
+                value = value_from_digits([leading, middle, leading], 10)
+                if digits_in_base(value, 10) != [leading, middle, leading]:
+                    counterexamples.append({"leading": leading, "middle": middle})
+                if len(samples) < 5:
+                    samples.append({"leading": leading, "middle": middle, "value": value})
+        return {
+            "hypothesis": "Each fixed nonzero leading and middle decimal digit pair determines one three-digit palindrome",
+            "tested_count": 90,
+            "counterexamples_found": len(counterexamples),
+            "counterexamples": counterexamples,
+            "verified_empirically": not counterexamples,
+            "elapsed_seconds": round(time.perf_counter() - start_time, 4),
+            "samples": samples,
+            "base": "10",
+        }
+
+    def test_four_digit_decimal_fixed_digits_count(self) -> Dict[str, Any]:
+        """Check each admissible leading and inner decimal digit pair."""
+        start_time = time.perf_counter()
+        counterexamples = []
+        samples = []
+        for leading in range(1, 10):
+            for inner in range(10):
+                value = value_from_digits([leading, inner, inner, leading], 10)
+                if digits_in_base(value, 10) != [leading, inner, inner, leading]:
+                    counterexamples.append({"leading": leading, "inner": inner})
+                if len(samples) < 5:
+                    samples.append({"leading": leading, "inner": inner, "value": value})
+        return {
+            "hypothesis": "Each fixed nonzero leading and inner decimal digit pair determines one four-digit palindrome",
+            "tested_count": 90,
+            "counterexamples_found": len(counterexamples),
+            "counterexamples": counterexamples,
+            "verified_empirically": not counterexamples,
+            "elapsed_seconds": round(time.perf_counter() - start_time, 4),
+            "samples": samples,
+            "base": "10",
+        }
+
+    def test_five_digit_decimal_fixed_digits_count(self) -> Dict[str, Any]:
+        """Check all admissible triples of free five-digit decimal digits."""
+        start_time = time.perf_counter()
+        counterexamples = []
+        samples = []
+        for leading in range(1, 10):
+            for inner in range(10):
+                for middle in range(10):
+                    digits = [leading, inner, middle, inner, leading]
+                    value = value_from_digits(digits, 10)
+                    if digits_in_base(value, 10) != digits:
+                        counterexamples.append({"leading": leading, "inner": inner, "middle": middle})
+                    if len(samples) < 5:
+                        samples.append({"leading": leading, "inner": inner, "middle": middle, "value": value})
+        return {
+            "hypothesis": "Each fixed nonzero leading, inner, and middle decimal digit triple determines one five-digit palindrome",
+            "tested_count": 900,
+            "counterexamples_found": len(counterexamples),
+            "counterexamples": counterexamples,
+            "verified_empirically": not counterexamples,
+            "elapsed_seconds": round(time.perf_counter() - start_time, 4),
+            "samples": samples,
+            "base": "10",
+        }
+
+    def test_six_digit_decimal_fixed_digits_count(self) -> Dict[str, Any]:
+        """Check all admissible triples of free six-digit decimal digits."""
+        start_time = time.perf_counter()
+        counterexamples = []
+        samples = []
+        for leading in range(1, 10):
+            for inner in range(10):
+                for middle in range(10):
+                    digits = [leading, inner, middle, middle, inner, leading]
+                    value = value_from_digits(digits, 10)
+                    if digits_in_base(value, 10) != digits:
+                        counterexamples.append({"leading": leading, "inner": inner, "middle": middle})
+                    if len(samples) < 5:
+                        samples.append({"leading": leading, "inner": inner, "middle": middle, "value": value})
+        return {
+            "hypothesis": "Each fixed nonzero leading, inner, and middle decimal digit triple determines one six-digit palindrome",
+            "tested_count": 900,
+            "counterexamples_found": len(counterexamples),
+            "counterexamples": counterexamples,
+            "verified_empirically": not counterexamples,
+            "elapsed_seconds": round(time.perf_counter() - start_time, 4),
+            "samples": samples,
+            "base": "10",
+        }
+
+    def test_two_digit_decimal_fixed_leading_count(self) -> Dict[str, Any]:
+        """Check the unique repeated-digit value for each nonzero decimal digit."""
+        start_time = time.perf_counter()
+        counterexamples = []
+        samples = []
+        for leading in range(1, 10):
+            values = [value_from_digits([leading, leading], 10)]
+            if len(values) != 1 or len(set(values)) != 1 or digits_in_base(values[0], 10) != [leading, leading]:
+                counterexamples.append({"leading": leading})
+            samples.append({"leading": leading, "count": len(values), "values": values})
+        return {
+            "hypothesis": "Each nonzero decimal leading digit yields exactly one two-digit palindrome",
+            "tested_count": 9,
+            "counterexamples_found": len(counterexamples),
+            "counterexamples": counterexamples,
+            "verified_empirically": not counterexamples,
+            "elapsed_seconds": round(time.perf_counter() - start_time, 4),
+            "samples": samples,
+            "base": "10",
+        }
+
+    def test_four_digit_decimal_fixed_leading_count(self) -> Dict[str, Any]:
+        """Check all ten inner digits for each nonzero decimal leading digit."""
+        start_time = time.perf_counter()
+        counterexamples = []
+        samples = []
+        for leading in range(1, 10):
+            values = [value_from_digits([leading, inner, inner, leading], 10)
+                      for inner in range(10)]
+            valid = (len(values) == 10 and len(set(values)) == 10 and all(
+                digits_in_base(value, 10) == [leading, inner, inner, leading]
+                for inner, value in enumerate(values)))
+            if not valid:
+                counterexamples.append({"leading": leading})
+            if len(samples) < 5:
+                samples.append({"leading": leading, "count": len(values), "values": values[:5]})
+        return {
+            "hypothesis": "Each nonzero decimal leading digit yields exactly ten distinct four-digit palindromes",
+            "tested_count": 90,
+            "counterexamples_found": len(counterexamples),
+            "counterexamples": counterexamples,
+            "verified_empirically": not counterexamples,
+            "elapsed_seconds": round(time.perf_counter() - start_time, 4),
+            "samples": samples,
+            "base": "10",
+        }
+
+    def test_five_digit_decimal_fixed_leading_count(self) -> Dict[str, Any]:
+        """Check all 100 five-digit decimal patterns for each nonzero leading digit."""
+        start_time = time.perf_counter()
+        tested_count = 0
+        counterexamples = []
+        samples = []
+        for leading in range(1, 10):
+            pairs = [(inner, middle) for inner in range(10) for middle in range(10)]
+            values = [value_from_digits([leading, inner, middle, inner, leading], 10)
+                      for inner, middle in pairs]
+            tested_count += len(values)
+            valid = (len(values) == 100 and len(set(values)) == 100 and all(
+                digits_in_base(value, 10) == [leading, inner, middle, inner, leading]
+                for (inner, middle), value in zip(pairs, values)))
+            if not valid:
+                counterexamples.append({"leading": leading})
+            if len(samples) < 5:
+                samples.append({"leading": leading, "count": len(values), "values": values[:5]})
+        return {
+            "hypothesis": "Each nonzero decimal leading digit yields exactly 100 distinct five-digit palindromes",
+            "tested_count": tested_count,
+            "counterexamples_found": len(counterexamples),
+            "counterexamples": counterexamples,
+            "verified_empirically": not counterexamples,
+            "elapsed_seconds": round(time.perf_counter() - start_time, 4),
+            "samples": samples,
+            "base": "10",
+        }
+
+    def test_six_digit_decimal_fixed_leading_count(self) -> Dict[str, Any]:
+        """Check all 100 six-digit decimal patterns for each nonzero leading digit."""
+        start_time = time.perf_counter()
+        tested_count = 0
+        counterexamples = []
+        samples = []
+        for leading in range(1, 10):
+            pairs = [(inner, core) for inner in range(10) for core in range(10)]
+            values = [value_from_digits([leading, inner, core, core, inner, leading], 10)
+                      for inner, core in pairs]
+            tested_count += len(values)
+            valid = (len(values) == 100 and len(set(values)) == 100 and all(
+                digits_in_base(value, 10) == [leading, inner, core, core, inner, leading]
+                for (inner, core), value in zip(pairs, values)))
+            if not valid:
+                counterexamples.append({"leading": leading})
+            if len(samples) < 5:
+                samples.append({"leading": leading, "count": len(values), "values": values[:5]})
+        return {
+            "hypothesis": "Each nonzero decimal leading digit yields exactly 100 distinct six-digit palindromes",
+            "tested_count": tested_count,
+            "counterexamples_found": len(counterexamples),
+            "counterexamples": counterexamples,
+            "verified_empirically": not counterexamples,
+            "elapsed_seconds": round(time.perf_counter() - start_time, 4),
+            "samples": samples,
+            "base": "10",
+        }
+
+    def test_six_digit_decimal_palindrome_count(self) -> Dict[str, Any]:
+        """Check the decimal specialization against every canonical digit triple."""
+        start_time = time.perf_counter()
+        values = [value_from_digits([leading, inner, core, core, inner, leading], 10)
+                  for leading in range(1, 10)
+                  for inner in range(10) for core in range(10)]
+        distinct = len(values) == 900 and len(set(values)) == 900
+        canonical = all(digits_in_base(value, 10) ==
+                        [leading, inner, core, core, inner, leading]
+                        for (leading, inner, core), value in zip(
+                            ((leading, inner, core) for leading in range(1, 10)
+                             for inner in range(10) for core in range(10)), values))
+        return {
+            "hypothesis": "Exactly 900 distinct canonical six-digit decimal palindromes exist",
+            "tested_count": len(values),
+            "counterexamples_found": 0 if distinct and canonical else 1,
+            "counterexamples": [] if distinct and canonical else [{"base": 10}],
+            "verified_empirically": distinct and canonical,
+            "elapsed_seconds": round(time.perf_counter() - start_time, 4),
+            "samples": [{"base": 10, "count": len(values), "values": values[:5]}],
+            "base": "10",
+        }
+
+    def test_six_digit_decimal_palindrome_divisible_count(self) -> Dict[str, Any]:
+        """Exhaust every canonical decimal digit triple and check divisibility by 11."""
+        start_time = time.perf_counter()
+        values = [value_from_digits([leading, inner, core, core, inner, leading], 10)
+                  for leading in range(1, 10)
+                  for inner in range(10) for core in range(10)]
+        counterexamples = [{"value": value} for value in values if value % 11 != 0]
+        if len(values) != 900 or len(set(values)) != 900:
+            counterexamples.append({"error": "Canonical enumeration is not 900 distinct values"})
+        return {
+            "hypothesis": "All 900 canonical six-digit decimal palindromes are divisible by 11",
+            "tested_count": len(values),
+            "counterexamples_found": len(counterexamples),
+            "counterexamples": counterexamples[:5],
+            "verified_empirically": not counterexamples,
+            "elapsed_seconds": round(time.perf_counter() - start_time, 4),
+            "samples": [{"base": 10, "divisor": 11, "values": values[:5]}],
+            "base": "10",
+        }
+
+    def test_four_digit_decimal_palindrome_divisible_count(self) -> Dict[str, Any]:
+        """Exhaust all canonical four-digit decimal values and check divisibility."""
+        start_time = time.perf_counter()
+        pairs = [(leading, inner) for leading in range(1, 10) for inner in range(10)]
+        values = [value_from_digits([leading, inner, inner, leading], 10)
+                  for leading, inner in pairs]
+        counterexamples = [{"value": value} for value in values if value % 11 != 0]
+        if len(values) != 90 or len(set(values)) != 90:
+            counterexamples.append({"error": "Canonical enumeration is not 90 distinct values"})
+        return {
+            "hypothesis": "All 90 canonical four-digit decimal palindromes are divisible by 11",
+            "tested_count": len(values),
+            "counterexamples_found": len(counterexamples),
+            "counterexamples": counterexamples[:5],
+            "verified_empirically": not counterexamples,
+            "elapsed_seconds": round(time.perf_counter() - start_time, 4),
+            "samples": [{"base": 10, "divisor": 11, "values": values[:5]}],
+            "base": "10",
+        }
+
     def analyze_candidate(self, candidate_id: str, payload: Dict[str, Any]) -> Dict[str, Any]:
         """Dispatcher for candidate hypotheses sent by PM."""
         task_type = payload.get("type")
@@ -411,10 +1975,566 @@ class Experimenter:
                 min_base=payload.get("min_base", 2),
                 max_base=payload.get("max_base", 16),
             )
+        elif task_type == "three_digit_middle_constructor_injective":
+            result = self.test_three_digit_middle_constructor_injective(
+                min_base=payload.get("min_base", 2),
+                max_base=payload.get("max_base", 16),
+            )
+        elif task_type == "three_digit_leading_constructor_injective":
+            result = self.test_three_digit_leading_constructor_injective(
+                min_base=payload.get("min_base", 2),
+                max_base=payload.get("max_base", 16),
+            )
+        elif task_type == "three_digit_fixed_leading_count":
+            result = self.test_three_digit_fixed_leading_count(
+                min_base=payload.get("min_base", 2),
+                max_base=payload.get("max_base", 16),
+            )
+        elif task_type == "three_digit_palindrome_count":
+            result = self.test_three_digit_palindrome_count(
+                min_base=payload.get("min_base", 2),
+                max_base=payload.get("max_base", 16),
+            )
+        elif task_type == "four_digit_constructor_injective":
+            result = self.test_four_digit_constructor_injective(
+                min_base=payload.get("min_base", 2),
+                max_base=payload.get("max_base", 16),
+            )
+        elif task_type == "four_digit_fixed_leading_count":
+            result = self.test_four_digit_fixed_leading_count(
+                min_base=payload.get("min_base", 2),
+                max_base=payload.get("max_base", 16),
+            )
+        elif task_type == "four_digit_palindrome_count":
+            result = self.test_four_digit_palindrome_count(
+                min_base=payload.get("min_base", 2),
+                max_base=payload.get("max_base", 16),
+            )
+        elif task_type == "five_digit_constructor_injective":
+            result = self.test_five_digit_constructor_injective(
+                min_base=payload.get("min_base", 2),
+                max_base=payload.get("max_base", 16),
+            )
+        elif task_type == "five_digit_fixed_outer_count":
+            result = self.test_five_digit_fixed_outer_count(
+                min_base=payload.get("min_base", 2),
+                max_base=payload.get("max_base", 16),
+            )
+        elif task_type == "five_digit_fixed_leading_count":
+            result = self.test_five_digit_fixed_leading_count(
+                min_base=payload.get("min_base", 2),
+                max_base=payload.get("max_base", 16),
+            )
+        elif task_type == "five_digit_palindrome_count":
+            result = self.test_five_digit_palindrome_count(
+                min_base=payload.get("min_base", 2),
+                max_base=payload.get("max_base", 16),
+            )
+        elif task_type == "six_digit_constructor_injective":
+            result = self.test_six_digit_constructor_injective(
+                min_base=payload.get("min_base", 2),
+                max_base=payload.get("max_base", 16),
+            )
+        elif task_type == "six_digit_fixed_outer_count":
+            result = self.test_six_digit_fixed_outer_count(
+                min_base=payload.get("min_base", 2),
+                max_base=payload.get("max_base", 16),
+            )
+        elif task_type == "six_digit_fixed_leading_count":
+            result = self.test_six_digit_fixed_leading_count(
+                min_base=payload.get("min_base", 2),
+                max_base=payload.get("max_base", 16),
+            )
+        elif task_type == "six_digit_palindrome_count":
+            result = self.test_six_digit_palindrome_count(
+                min_base=payload.get("min_base", 2),
+                max_base=payload.get("max_base", 16),
+            )
+        elif task_type == "two_digit_decimal_palindrome_count":
+            result = self.test_two_digit_decimal_palindrome_count()
+        elif task_type == "two_digit_decimal_palindrome_divisible_count":
+            result = self.test_two_digit_decimal_palindrome_divisible_count()
+        elif task_type == "four_digit_decimal_palindrome_count":
+            result = self.test_four_digit_decimal_palindrome_count()
+        elif task_type == "three_digit_decimal_palindrome_count":
+            result = self.test_three_digit_decimal_palindrome_count()
+        elif task_type == "five_digit_decimal_palindrome_count":
+            result = self.test_five_digit_decimal_palindrome_count()
+        elif task_type == "five_digit_decimal_fixed_leading_count":
+            result = self.test_five_digit_decimal_fixed_leading_count()
+        elif task_type == "three_digit_decimal_fixed_leading_count":
+            result = self.test_three_digit_decimal_fixed_leading_count()
+        elif task_type == "three_digit_fixed_middle_count":
+            result = self.test_three_digit_fixed_middle_count(
+                min_base=payload.get("min_base", 2),
+                max_base=payload.get("max_base", 16),
+            )
+        elif task_type == "four_digit_fixed_inner_count":
+            result = self.test_four_digit_fixed_inner_count(
+                min_base=payload.get("min_base", 2),
+                max_base=payload.get("max_base", 16),
+            )
+        elif task_type == "five_digit_fixed_inner_middle_count":
+            result = self.test_five_digit_fixed_inner_middle_count(
+                min_base=payload.get("min_base", 2),
+                max_base=payload.get("max_base", 16),
+            )
+        elif task_type == "six_digit_fixed_inner_middle_count":
+            result = self.test_six_digit_fixed_inner_middle_count(
+                min_base=payload.get("min_base", 2),
+                max_base=payload.get("max_base", 16),
+            )
+        elif task_type == "six_digit_fixed_inner_count":
+            result = self.test_six_digit_fixed_inner_count(
+                min_base=payload.get("min_base", 2),
+                max_base=payload.get("max_base", 16),
+            )
+        elif task_type == "five_digit_fixed_inner_count":
+            result = self.test_five_digit_fixed_inner_count(
+                min_base=payload.get("min_base", 2),
+                max_base=payload.get("max_base", 16),
+            )
+        elif task_type == "five_digit_fixed_middle_count":
+            result = self.test_five_digit_fixed_middle_count(
+                min_base=payload.get("min_base", 2),
+                max_base=payload.get("max_base", 16),
+            )
+        elif task_type == "six_digit_fixed_middle_count":
+            result = self.test_six_digit_fixed_middle_count(
+                min_base=payload.get("min_base", 2),
+                max_base=payload.get("max_base", 16),
+            )
+        elif task_type == "five_digit_decimal_fixed_middle_count":
+            result = self.test_five_digit_fixed_middle_count(10, 10)
+            result["hypothesis"] = "Each decimal middle digit gives 90 distinct five-digit palindromes"
+        elif task_type == "six_digit_decimal_fixed_middle_count":
+            result = self.test_six_digit_fixed_middle_count(10, 10)
+            result["hypothesis"] = "Each decimal middle digit gives 90 distinct six-digit palindromes"
+        elif task_type == "five_digit_decimal_fixed_inner_count":
+            result = self.test_five_digit_fixed_inner_count(10, 10)
+            result["hypothesis"] = "Each decimal inner digit gives 90 distinct five-digit palindromes"
+        elif task_type == "six_digit_decimal_fixed_inner_count":
+            result = self.test_six_digit_fixed_inner_count(10, 10)
+            result["hypothesis"] = "Each decimal inner digit gives 90 distinct six-digit palindromes"
+        elif task_type == "five_digit_fixed_leading_middle_count":
+            result = self.test_five_digit_fixed_leading_middle_count(
+                min_base=payload.get("min_base", 2), max_base=payload.get("max_base", 16))
+        elif task_type == "five_digit_decimal_fixed_leading_middle_count":
+            result = self.test_five_digit_fixed_leading_middle_count(10, 10)
+        elif task_type == "six_digit_fixed_leading_middle_count":
+            result = self.test_six_digit_fixed_leading_middle_count(
+                min_base=payload.get("min_base", 2), max_base=payload.get("max_base", 16))
+        elif task_type == "six_digit_decimal_fixed_leading_middle_count":
+            result = self.test_six_digit_fixed_leading_middle_count(10, 10)
+        elif task_type == "seven_digit_fixed_digits_count":
+            result = self.test_seven_digit_fixed_digits_count(
+                payload.get("min_base", 2), payload.get("max_base", 16))
+        elif task_type == "seven_digit_decimal_fixed_digits_count":
+            result = self.test_seven_digit_fixed_digits_count(10, 10)
+        elif task_type == "seven_digit_last_digit":
+            result = self.test_seven_digit_last_digit(
+                payload.get("min_base", 2), payload.get("max_base", 16))
+        elif task_type == "seven_digit_decimal_last_digit":
+            result = self.test_seven_digit_last_digit(10, 10)
+        elif task_type == "seven_digit_last_digit_nonzero":
+            result = self.test_seven_digit_last_digit_nonzero(
+                payload.get("min_base", 2), payload.get("max_base", 16))
+        elif task_type == "seven_digit_decimal_last_digit_nonzero":
+            result = self.test_seven_digit_last_digit_nonzero(10, 10)
+        elif task_type == "seven_digit_value_positive":
+            result = self.test_seven_digit_value_positive(
+                payload.get("min_base", 2), payload.get("max_base", 16))
+        elif task_type == "seven_digit_decimal_value_positive":
+            result = self.test_seven_digit_value_positive(10, 10)
+        elif task_type == "seven_digit_value_at_least_base":
+            result = self.test_seven_digit_value_at_least_base(
+                payload.get("min_base", 2), payload.get("max_base", 16))
+        elif task_type == "seven_digit_decimal_value_at_least_ten":
+            result = self.test_seven_digit_value_at_least_base(10, 10)
+        elif task_type == "seven_digit_value_exceeds_base":
+            result = self.test_seven_digit_value_exceeds_base(
+                payload.get("min_base", 2), payload.get("max_base", 16))
+        elif task_type == "seven_digit_decimal_value_exceeds_ten":
+            result = self.test_seven_digit_value_exceeds_base(10, 10)
+        elif task_type == "decimal_first_hits_below_196":
+            result = check_decimal_hits_below_196()
+        elif task_type in dynamics.STRATEGIES:
+            result = dynamics.analyze(task_type)
+        elif task_type == "seven_digit_value_at_least_base_squared":
+            result = self.test_seven_digit_value_at_least_base_squared(
+                payload.get("min_base", 2), payload.get("max_base", 16))
+        elif task_type == "seven_digit_decimal_value_at_least_hundred":
+            result = self.test_seven_digit_value_at_least_base_squared(10, 10)
+        elif task_type == "two_digit_fixed_leading_count":
+            result = self.test_two_digit_fixed_leading_count(
+                min_base=payload.get("min_base", 2),
+                max_base=payload.get("max_base", 16),
+            )
+        elif task_type == "three_digit_fixed_digits_count":
+            result = self.test_three_digit_fixed_digits_count(
+                min_base=payload.get("min_base", 2),
+                max_base=payload.get("max_base", 16),
+            )
+        elif task_type == "four_digit_fixed_digits_count":
+            result = self.test_four_digit_fixed_digits_count(
+                min_base=payload.get("min_base", 2),
+                max_base=payload.get("max_base", 16),
+            )
+        elif task_type == "five_digit_fixed_digits_count":
+            result = self.test_five_digit_fixed_digits_count(
+                min_base=payload.get("min_base", 2),
+                max_base=payload.get("max_base", 16),
+            )
+        elif task_type == "six_digit_fixed_digits_count":
+            result = self.test_six_digit_fixed_digits_count(
+                min_base=payload.get("min_base", 2),
+                max_base=payload.get("max_base", 16),
+            )
+        elif task_type == "three_digit_decimal_fixed_middle_count":
+            result = self.test_three_digit_decimal_fixed_middle_count()
+        elif task_type == "four_digit_decimal_fixed_inner_count":
+            result = self.test_four_digit_decimal_fixed_inner_count()
+        elif task_type == "six_digit_decimal_fixed_inner_middle_count":
+            result = self.test_six_digit_decimal_fixed_inner_middle_count()
+        elif task_type == "five_digit_decimal_fixed_inner_middle_count":
+            result = self.test_five_digit_decimal_fixed_inner_middle_count()
+        elif task_type == "five_digit_decimal_fixed_outer_count":
+            result = self.test_five_digit_decimal_fixed_outer_count()
+        elif task_type == "six_digit_decimal_fixed_outer_count":
+            result = self.test_six_digit_decimal_fixed_outer_count()
+        elif task_type == "three_digit_decimal_fixed_digits_count":
+            result = self.test_three_digit_decimal_fixed_digits_count()
+        elif task_type == "four_digit_decimal_fixed_digits_count":
+            result = self.test_four_digit_decimal_fixed_digits_count()
+        elif task_type == "five_digit_decimal_fixed_digits_count":
+            result = self.test_five_digit_decimal_fixed_digits_count()
+        elif task_type == "six_digit_decimal_fixed_digits_count":
+            result = self.test_six_digit_decimal_fixed_digits_count()
+        elif task_type == "two_digit_decimal_fixed_leading_count":
+            result = self.test_two_digit_decimal_fixed_leading_count()
+        elif task_type == "four_digit_decimal_fixed_leading_count":
+            result = self.test_four_digit_decimal_fixed_leading_count()
+        elif task_type == "six_digit_decimal_fixed_leading_count":
+            result = self.test_six_digit_decimal_fixed_leading_count()
+        elif task_type == "six_digit_decimal_palindrome_count":
+            result = self.test_six_digit_decimal_palindrome_count()
+        elif task_type == "six_digit_decimal_palindrome_divisible_count":
+            result = self.test_six_digit_decimal_palindrome_divisible_count()
+        elif task_type == "four_digit_decimal_palindrome_divisible_count":
+            result = self.test_four_digit_decimal_palindrome_divisible_count()
         else:
             return {"candidate_id": candidate_id, "error": f"Unknown task type: {task_type}"}
         result["candidate_id"] = candidate_id
         return result
+
+    def test_seven_digit_fixed_digits_count(
+        self, min_base: int = 2, max_base: int = 16
+    ) -> Dict[str, Any]:
+        _validate_base(min_base)
+        if max_base < min_base:
+            raise ValueError("max_base must be at least min_base")
+        start_time = time.perf_counter()
+        tested_count = 0
+        counterexamples = []
+        samples = []
+        for base in range(min_base, max_base + 1):
+            for leading in range(1, base):
+                for inner in range(base):
+                    for core in range(base):
+                        for middle in range(base):
+                            digits = [leading, inner, core, middle, core, inner, leading]
+                            value = value_from_digits(digits, base)
+                            tested_count += 1
+                            if digits_in_base(value, base)[::-1] != digits:
+                                counterexamples.append({"base": base, "digits": digits})
+                            if len(samples) < 5:
+                                samples.append({"base": base, "digits": digits, "value": value})
+        return {
+            "hypothesis": "Each valid four-digit prefix determines one seven-digit palindrome",
+            "tested_count": tested_count,
+            "counterexamples_found": len(counterexamples),
+            "counterexamples": counterexamples[:5],
+            "verified_empirically": not counterexamples,
+            "elapsed_seconds": round(time.perf_counter() - start_time, 4),
+            "samples": samples,
+            "base": f"{min_base}–{max_base}",
+        }
+
+    def test_seven_digit_last_digit(
+        self, min_base: int = 2, max_base: int = 16
+    ) -> Dict[str, Any]:
+        _validate_base(min_base)
+        if max_base < min_base:
+            raise ValueError("max_base must be at least min_base")
+        start_time = time.perf_counter()
+        tested_count = 0
+        counterexamples = []
+        samples = []
+        for base in range(min_base, max_base + 1):
+            for leading in range(1, base):
+                for inner in range(base):
+                    for core in range(base):
+                        for middle in range(base):
+                            value = value_from_digits(
+                                [leading, inner, core, middle, core, inner, leading], base)
+                            tested_count += 1
+                            if value % base != leading:
+                                counterexamples.append({"base": base, "value": value,
+                                                        "leading": leading})
+                            if len(samples) < 5:
+                                samples.append({"base": base, "value": value,
+                                                "leading": leading})
+        return {
+            "hypothesis": "The last digit of a seven-digit palindrome equals its leading digit",
+            "tested_count": tested_count,
+            "counterexamples_found": len(counterexamples),
+            "counterexamples": counterexamples[:5],
+            "verified_empirically": not counterexamples,
+            "elapsed_seconds": round(time.perf_counter() - start_time, 4),
+            "samples": samples,
+            "base": f"{min_base}–{max_base}",
+        }
+
+    def test_seven_digit_value_positive(
+        self, min_base: int = 2, max_base: int = 16
+    ) -> Dict[str, Any]:
+        _validate_base(min_base)
+        if max_base < min_base:
+            raise ValueError("max_base must be at least min_base")
+        start_time = time.perf_counter()
+        tested_count = 0
+        counterexamples = []
+        samples = []
+        for base in range(min_base, max_base + 1):
+            for leading in range(1, base):
+                for inner in range(base):
+                    for core in range(base):
+                        for middle in range(base):
+                            value = value_from_digits(
+                                [leading, inner, core, middle, core, inner, leading], base)
+                            tested_count += 1
+                            if value <= 0:
+                                counterexamples.append({"base": base, "value": value})
+                            if len(samples) < 5:
+                                samples.append({"base": base, "value": value})
+        return {
+            "hypothesis": "Every valid seven-digit palindrome has positive value",
+            "tested_count": tested_count,
+            "counterexamples_found": len(counterexamples),
+            "counterexamples": counterexamples[:5],
+            "verified_empirically": not counterexamples,
+            "elapsed_seconds": round(time.perf_counter() - start_time, 4),
+            "samples": samples,
+            "base": f"{min_base}–{max_base}",
+        }
+
+    def test_seven_digit_value_at_least_base_squared(
+        self, min_base: int = 2, max_base: int = 16
+    ) -> Dict[str, Any]:
+        _validate_base(min_base)
+        if max_base < min_base:
+            raise ValueError("max_base must be at least min_base")
+        start_time = time.perf_counter()
+        tested_count = 0
+        counterexamples = []
+        samples = []
+        for base in range(min_base, max_base + 1):
+            for leading in range(1, base):
+                for inner in range(base):
+                    for core in range(base):
+                        for middle in range(base):
+                            value = value_from_digits(
+                                [leading, inner, core, middle, core, inner, leading], base)
+                            tested_count += 1
+                            if value < base * base:
+                                counterexamples.append({"base": base, "value": value})
+                            if len(samples) < 5:
+                                samples.append({"base": base, "value": value})
+        return {
+            "hypothesis": "Every valid seven-digit palindrome is at least its base squared",
+            "tested_count": tested_count,
+            "counterexamples_found": len(counterexamples),
+            "counterexamples": counterexamples[:5],
+            "verified_empirically": not counterexamples,
+            "elapsed_seconds": round(time.perf_counter() - start_time, 4),
+            "samples": samples,
+            "base": f"{min_base}–{max_base}",
+        }
+
+    def test_seven_digit_value_exceeds_base(
+        self, min_base: int = 2, max_base: int = 16
+    ) -> Dict[str, Any]:
+        _validate_base(min_base)
+        if max_base < min_base:
+            raise ValueError("max_base must be at least min_base")
+        start_time = time.perf_counter()
+        tested_count = 0
+        counterexamples = []
+        samples = []
+        for base in range(min_base, max_base + 1):
+            for leading in range(1, base):
+                for inner in range(base):
+                    for core in range(base):
+                        for middle in range(base):
+                            value = value_from_digits(
+                                [leading, inner, core, middle, core, inner, leading], base)
+                            tested_count += 1
+                            if value <= base:
+                                counterexamples.append({"base": base, "value": value})
+                            if len(samples) < 5:
+                                samples.append({"base": base, "value": value})
+        return {
+            "hypothesis": "Every valid seven-digit palindrome exceeds its base",
+            "tested_count": tested_count,
+            "counterexamples_found": len(counterexamples),
+            "counterexamples": counterexamples[:5],
+            "verified_empirically": not counterexamples,
+            "elapsed_seconds": round(time.perf_counter() - start_time, 4),
+            "samples": samples,
+            "base": f"{min_base}–{max_base}",
+        }
+
+    def test_seven_digit_value_at_least_base(
+        self, min_base: int = 2, max_base: int = 16
+    ) -> Dict[str, Any]:
+        _validate_base(min_base)
+        if max_base < min_base:
+            raise ValueError("max_base must be at least min_base")
+        start_time = time.perf_counter()
+        tested_count = 0
+        counterexamples = []
+        samples = []
+        for base in range(min_base, max_base + 1):
+            for leading in range(1, base):
+                for inner in range(base):
+                    for core in range(base):
+                        for middle in range(base):
+                            value = value_from_digits(
+                                [leading, inner, core, middle, core, inner, leading], base)
+                            tested_count += 1
+                            if value < base:
+                                counterexamples.append({"base": base, "value": value})
+                            if len(samples) < 5:
+                                samples.append({"base": base, "value": value})
+        return {
+            "hypothesis": "Every valid seven-digit palindrome is at least its base",
+            "tested_count": tested_count,
+            "counterexamples_found": len(counterexamples),
+            "counterexamples": counterexamples[:5],
+            "verified_empirically": not counterexamples,
+            "elapsed_seconds": round(time.perf_counter() - start_time, 4),
+            "samples": samples,
+            "base": f"{min_base}–{max_base}",
+        }
+
+    def test_seven_digit_last_digit_nonzero(
+        self, min_base: int = 2, max_base: int = 16
+    ) -> Dict[str, Any]:
+        _validate_base(min_base)
+        if max_base < min_base:
+            raise ValueError("max_base must be at least min_base")
+        start_time = time.perf_counter()
+        tested_count = 0
+        counterexamples = []
+        samples = []
+        for base in range(min_base, max_base + 1):
+            for leading in range(1, base):
+                for inner in range(base):
+                    for core in range(base):
+                        for middle in range(base):
+                            value = value_from_digits(
+                                [leading, inner, core, middle, core, inner, leading], base)
+                            tested_count += 1
+                            if value % base == 0:
+                                counterexamples.append({"base": base, "value": value})
+                            if len(samples) < 5:
+                                samples.append({"base": base, "value": value})
+        return {
+            "hypothesis": "The final digit of a valid seven-digit palindrome is nonzero",
+            "tested_count": tested_count,
+            "counterexamples_found": len(counterexamples),
+            "counterexamples": counterexamples[:5],
+            "verified_empirically": not counterexamples,
+            "elapsed_seconds": round(time.perf_counter() - start_time, 4),
+            "samples": samples,
+            "base": f"{min_base}–{max_base}",
+        }
+
+    def test_five_digit_fixed_leading_middle_count(
+        self, min_base: int = 2, max_base: int = 16
+    ) -> Dict[str, Any]:
+        _validate_base(min_base)
+        if max_base < min_base:
+            raise ValueError("max_base must be at least min_base")
+        start_time = time.perf_counter()
+        tested_count = 0
+        counterexamples = []
+        samples = []
+        for base in range(min_base, max_base + 1):
+            for leading in range(1, base):
+                for middle in range(base):
+                    values = [value_from_digits(
+                        [leading, inner, middle, inner, leading], base
+                    ) for inner in range(base)]
+                    tested_count += len(values)
+                    if len(values) != base or len(set(values)) != base or not all(
+                        digits_in_base(value, base)[::-1] ==
+                        [leading, inner, middle, inner, leading]
+                        for inner, value in enumerate(values)
+                    ):
+                        counterexamples.append({"base": base, "leading": leading, "middle": middle})
+                    if len(samples) < 5:
+                        samples.append({"base": base, "leading": leading,
+                                        "middle": middle, "count": len(values),
+                                        "values": values[:5]})
+        return {
+            "hypothesis": "Each fixed leading and middle digit gives b distinct five-digit palindromes",
+            "tested_count": tested_count,
+            "counterexamples_found": len(counterexamples),
+            "counterexamples": counterexamples[:5],
+            "verified_empirically": not counterexamples,
+            "elapsed_seconds": round(time.perf_counter() - start_time, 4),
+            "samples": samples,
+            "base": f"{min_base}–{max_base}",
+        }
+
+    def test_six_digit_fixed_leading_middle_count(
+        self, min_base: int = 2, max_base: int = 16
+    ) -> Dict[str, Any]:
+        _validate_base(min_base)
+        if max_base < min_base:
+            raise ValueError("max_base must be at least min_base")
+        start_time = time.perf_counter()
+        tested_count = 0
+        counterexamples = []
+        samples = []
+        for base in range(min_base, max_base + 1):
+            for leading in range(1, base):
+                for middle in range(base):
+                    values = [value_from_digits(
+                        [leading, inner, middle, middle, inner, leading], base
+                    ) for inner in range(base)]
+                    tested_count += len(values)
+                    if len(values) != base or len(set(values)) != base or not all(
+                        digits_in_base(value, base)[::-1] ==
+                        [leading, inner, middle, middle, inner, leading]
+                        for inner, value in enumerate(values)
+                    ):
+                        counterexamples.append({"base": base, "leading": leading, "middle": middle})
+                    if len(samples) < 5:
+                        samples.append({"base": base, "leading": leading,
+                                        "middle": middle, "count": len(values),
+                                        "values": values[:5]})
+        return {
+            "hypothesis": "Each fixed leading and middle digit gives b distinct six-digit palindromes",
+            "tested_count": tested_count,
+            "counterexamples_found": len(counterexamples),
+            "counterexamples": counterexamples[:5],
+            "verified_empirically": not counterexamples,
+            "elapsed_seconds": round(time.perf_counter() - start_time, 4),
+            "samples": samples,
+            "base": f"{min_base}–{max_base}",
+        }
 
 if __name__ == "__main__":
     exp = Experimenter()

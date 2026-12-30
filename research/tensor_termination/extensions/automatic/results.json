@@ -1,0 +1,89 @@
+{
+  "basins": [
+    {
+      "accepted": 25,
+      "coefficient": "3",
+      "depth": 0,
+      "edges_checked": 159,
+      "new_odd_starts": [
+        13,
+        33,
+        83
+      ],
+      "period": 1,
+      "reachable_pairs": 79,
+      "vectors_per_target": 1
+    },
+    {
+      "accepted": 51,
+      "coefficient": "3/8",
+      "depth": 1,
+      "edges_checked": 771,
+      "new_odd_starts": [
+        5,
+        211,
+        531,
+        1331,
+        3379
+      ],
+      "period": 4,
+      "reachable_pairs": 385,
+      "vectors_per_target": 1
+    },
+    {
+      "accepted": 62,
+      "coefficient": "1/40",
+      "depth": 2,
+      "edges_checked": 3859,
+      "new_odd_starts": [
+        675,
+        1699,
+        2703,
+        4259,
+        6799
+      ],
+      "period": 20,
+      "reachable_pairs": 1929,
+      "vectors_per_target": 20
+    },
+    {
+      "accepted": 72,
+      "coefficient": "1/800",
+      "depth": 3,
+      "edges_checked": 19299,
+      "new_odd_starts": [
+        1081,
+        1359,
+        3407,
+        4321,
+        5439
+      ],
+      "period": 100,
+      "reachable_pairs": 9649,
+      "vectors_per_target": 10000
+    }
+  ],
+  "kernel_checks": [
+    {
+      "largest_t": 4,
+      "max_exponent": 4,
+      "offsets": 80,
+      "p": 3
+    },
+    {
+      "largest_t": 8,
+      "max_exponent": 4,
+      "offsets": 624,
+      "p": 5
+    }
+  ],
+  "limit": 8192,
+  "missing_83_control": {
+    "failure": 33
+  },
+  "odd_cycle": [
+    13,
+    33,
+    83
+  ]
+}

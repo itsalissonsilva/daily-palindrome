@@ -1,0 +1,1129 @@
+{
+  "cap": 1200000,
+  "maxD": 18,
+  "totalHits": 0,
+  "elapsed_sec": 709.54,
+  "results": [
+    {
+      "group": "shorter_clock",
+      "name": "L4_2_10",
+      "L": 4,
+      "P": 8,
+      "distinctPins": 1,
+      "minMClosed": 22,
+      "minFourClosed": 13,
+      "hits": [],
+      "pinResults": [
+        {
+          "pin": 0,
+          "maxDReached": 13,
+          "maxMClosed": 22,
+          "maxFourClosed": 13,
+          "cappedAt": 13,
+          "diedAt": null
+        }
+      ],
+      "sec": 55.63
+    },
+    {
+      "group": "shorter_clock",
+      "name": "w2_C33",
+      "L": 6,
+      "P": 12,
+      "distinctPins": 1,
+      "minMClosed": 27,
+      "minFourClosed": 18,
+      "hits": [],
+      "pinResults": [
+        {
+          "pin": 0,
+          "maxDReached": 18,
+          "maxMClosed": 27,
+          "maxFourClosed": 18,
+          "cappedAt": null,
+          "diedAt": null
+        }
+      ],
+      "sec": 53.57
+    },
+    {
+      "group": "shorter_clock",
+      "name": "w3_C0_14_0",
+      "L": 8,
+      "P": 48,
+      "distinctPins": 2,
+      "minMClosed": 27,
+      "minFourClosed": 18,
+      "hits": [],
+      "pinResults": [
+        {
+          "pin": 0,
+          "maxDReached": 18,
+          "maxMClosed": 27,
+          "maxFourClosed": 18,
+          "cappedAt": null,
+          "diedAt": null
+        },
+        {
+          "pin": 1,
+          "maxDReached": 18,
+          "maxMClosed": 27,
+          "maxFourClosed": 18,
+          "cappedAt": null,
+          "diedAt": null
+        }
+      ],
+      "sec": 2.47
+    },
+    {
+      "group": "shorter_clock",
+      "name": "w7_A",
+      "L": 16,
+      "P": 32,
+      "distinctPins": 2,
+      "minMClosed": 22,
+      "minFourClosed": 13,
+      "hits": [],
+      "pinResults": [
+        {
+          "pin": 0,
+          "maxDReached": 13,
+          "maxMClosed": 22,
+          "maxFourClosed": 13,
+          "cappedAt": 14,
+          "diedAt": null
+        },
+        {
+          "pin": 1,
+          "maxDReached": 13,
+          "maxMClosed": 22,
+          "maxFourClosed": 13,
+          "cappedAt": 14,
+          "diedAt": null
+        }
+      ],
+      "sec": 128.38
+    },
+    {
+      "group": "shorter_clock",
+      "name": "w7_B",
+      "L": 16,
+      "P": 32,
+      "distinctPins": 2,
+      "minMClosed": 22,
+      "minFourClosed": 13,
+      "hits": [],
+      "pinResults": [
+        {
+          "pin": 0,
+          "maxDReached": 13,
+          "maxMClosed": 22,
+          "maxFourClosed": 13,
+          "cappedAt": 14,
+          "diedAt": null
+        },
+        {
+          "pin": 1,
+          "maxDReached": 13,
+          "maxMClosed": 22,
+          "maxFourClosed": 13,
+          "cappedAt": 14,
+          "diedAt": null
+        }
+      ],
+      "sec": 100.07
+    },
+    {
+      "group": "longer_gs_w8_12",
+      "name": "w8_L18_pairs4_idx0",
+      "L": 18,
+      "P": 72,
+      "distinctPins": 1,
+      "minMClosed": 24,
+      "minFourClosed": 15,
+      "hits": [],
+      "pinResults": [
+        {
+          "pin": 0,
+          "maxDReached": 15,
+          "maxMClosed": 24,
+          "maxFourClosed": 15,
+          "cappedAt": 16,
+          "diedAt": null
+        }
+      ],
+      "sec": 20.84
+    },
+    {
+      "group": "longer_gs_w8_12",
+      "name": "w11_L24_pairs4_idx3",
+      "L": 24,
+      "P": 48,
+      "distinctPins": 2,
+      "minMClosed": 21,
+      "minFourClosed": 12,
+      "hits": [],
+      "pinResults": [
+        {
+          "pin": 0,
+          "maxDReached": 12,
+          "maxMClosed": 21,
+          "maxFourClosed": 12,
+          "cappedAt": 13,
+          "diedAt": null
+        },
+        {
+          "pin": 1,
+          "maxDReached": 12,
+          "maxMClosed": 21,
+          "maxFourClosed": 12,
+          "cappedAt": 13,
+          "diedAt": null
+        }
+      ],
+      "sec": 57.28
+    },
+    {
+      "group": "longer_gs_w8_12",
+      "name": "w12_L26_pairs4_idx5",
+      "L": 26,
+      "P": 104,
+      "distinctPins": 1,
+      "minMClosed": 24,
+      "minFourClosed": 15,
+      "hits": [],
+      "pinResults": [
+        {
+          "pin": 0,
+          "maxDReached": 15,
+          "maxMClosed": 24,
+          "maxFourClosed": 15,
+          "cappedAt": 16,
+          "diedAt": null
+        }
+      ],
+      "sec": 15.87
+    },
+    {
+      "group": "longer_gs_w8_12",
+      "name": "w12_L26_pairs4_idx6",
+      "L": 26,
+      "P": 52,
+      "distinctPins": 2,
+      "minMClosed": 23,
+      "minFourClosed": 14,
+      "hits": [],
+      "pinResults": [
+        {
+          "pin": 0,
+          "maxDReached": 14,
+          "maxMClosed": 23,
+          "maxFourClosed": 14,
+          "cappedAt": 15,
+          "diedAt": null
+        },
+        {
+          "pin": 1,
+          "maxDReached": 14,
+          "maxMClosed": 23,
+          "maxFourClosed": 14,
+          "cappedAt": 15,
+          "diedAt": null
+        }
+      ],
+      "sec": 53.58
+    },
+    {
+      "group": "catalog_sec5_4",
+      "name": "w6_L14_0_p56",
+      "L": 14,
+      "P": 56,
+      "distinctPins": 2,
+      "minMClosed": 27,
+      "minFourClosed": 18,
+      "hits": [],
+      "pinResults": [
+        {
+          "pin": 0,
+          "maxDReached": 18,
+          "maxMClosed": 27,
+          "maxFourClosed": 18,
+          "cappedAt": null,
+          "diedAt": null
+        },
+        {
+          "pin": 1,
+          "maxDReached": 18,
+          "maxMClosed": 27,
+          "maxFourClosed": 18,
+          "cappedAt": null,
+          "diedAt": null
+        }
+      ],
+      "sec": 19.6
+    },
+    {
+      "group": "catalog_sec5_4",
+      "name": "w6_L14_1_p56",
+      "L": 14,
+      "P": 56,
+      "distinctPins": 1,
+      "minMClosed": 27,
+      "minFourClosed": 18,
+      "hits": [],
+      "pinResults": [
+        {
+          "pin": 0,
+          "maxDReached": 18,
+          "maxMClosed": 27,
+          "maxFourClosed": 18,
+          "cappedAt": null,
+          "diedAt": null
+        }
+      ],
+      "sec": 0.38
+    },
+    {
+      "group": "catalog_sec5_4",
+      "name": "w6_L14_2_p70",
+      "L": 14,
+      "P": 70,
+      "distinctPins": 2,
+      "minMClosed": 27,
+      "minFourClosed": 18,
+      "hits": [],
+      "pinResults": [
+        {
+          "pin": 0,
+          "maxDReached": 18,
+          "maxMClosed": 27,
+          "maxFourClosed": 18,
+          "cappedAt": null,
+          "diedAt": null
+        },
+        {
+          "pin": 1,
+          "maxDReached": 18,
+          "maxMClosed": 27,
+          "maxFourClosed": 18,
+          "cappedAt": null,
+          "diedAt": null
+        }
+      ],
+      "sec": 23.26
+    },
+    {
+      "group": "catalog_sec5_4",
+      "name": "w6_L14_3_p84",
+      "L": 14,
+      "P": 84,
+      "distinctPins": 1,
+      "minMClosed": 27,
+      "minFourClosed": 18,
+      "hits": [],
+      "pinResults": [
+        {
+          "pin": 0,
+          "maxDReached": 18,
+          "maxMClosed": 27,
+          "maxFourClosed": 18,
+          "cappedAt": null,
+          "diedAt": null
+        }
+      ],
+      "sec": 6.17
+    },
+    {
+      "group": "catalog_sec5_4",
+      "name": "w6_L14_4_p147",
+      "L": 14,
+      "P": 147,
+      "distinctPins": 2,
+      "minMClosed": 26,
+      "minFourClosed": 17,
+      "hits": [],
+      "pinResults": [
+        {
+          "pin": 0,
+          "maxDReached": 17,
+          "maxMClosed": 26,
+          "maxFourClosed": 17,
+          "cappedAt": 18,
+          "diedAt": null
+        },
+        {
+          "pin": 1,
+          "maxDReached": 17,
+          "maxMClosed": 26,
+          "maxFourClosed": 17,
+          "cappedAt": 18,
+          "diedAt": null
+        }
+      ],
+      "sec": 34.52
+    },
+    {
+      "group": "catalog_sec5_4",
+      "name": "w6_L14_5_p2",
+      "L": 14,
+      "P": 2,
+      "distinctPins": 5,
+      "minMClosed": 19,
+      "minFourClosed": 10,
+      "hits": [],
+      "pinResults": [
+        {
+          "pin": 0,
+          "maxDReached": 11,
+          "maxMClosed": 20,
+          "maxFourClosed": 11,
+          "cappedAt": 12,
+          "diedAt": null
+        },
+        {
+          "pin": 1,
+          "maxDReached": 10,
+          "maxMClosed": 19,
+          "maxFourClosed": 10,
+          "cappedAt": 11,
+          "diedAt": null
+        },
+        {
+          "pin": 3,
+          "maxDReached": 10,
+          "maxMClosed": 19,
+          "maxFourClosed": 10,
+          "cappedAt": 11,
+          "diedAt": null
+        },
+        {
+          "pin": 4,
+          "maxDReached": 11,
+          "maxMClosed": 20,
+          "maxFourClosed": 11,
+          "cappedAt": 12,
+          "diedAt": null
+        },
+        {
+          "pin": 5,
+          "maxDReached": 12,
+          "maxMClosed": 21,
+          "maxFourClosed": 12,
+          "cappedAt": 12,
+          "diedAt": null
+        }
+      ],
+      "sec": 240.63
+    },
+    {
+      "group": "catalog_sec5_4",
+      "name": "L12_birth_0_p54",
+      "L": 12,
+      "P": 54,
+      "distinctPins": 6,
+      "minMClosed": 27,
+      "minFourClosed": 18,
+      "hits": [],
+      "pinResults": [
+        {
+          "pin": 0,
+          "maxDReached": 18,
+          "maxMClosed": 27,
+          "maxFourClosed": 18,
+          "cappedAt": null,
+          "diedAt": null
+        },
+        {
+          "pin": 1,
+          "maxDReached": 18,
+          "maxMClosed": 27,
+          "maxFourClosed": 18,
+          "cappedAt": null,
+          "diedAt": null
+        },
+        {
+          "pin": 2,
+          "maxDReached": 18,
+          "maxMClosed": 27,
+          "maxFourClosed": 18,
+          "cappedAt": null,
+          "diedAt": null
+        },
+        {
+          "pin": 3,
+          "maxDReached": 18,
+          "maxMClosed": 27,
+          "maxFourClosed": 18,
+          "cappedAt": null,
+          "diedAt": null
+        },
+        {
+          "pin": 4,
+          "maxDReached": 18,
+          "maxMClosed": 27,
+          "maxFourClosed": 18,
+          "cappedAt": null,
+          "diedAt": null
+        },
+        {
+          "pin": 5,
+          "maxDReached": 18,
+          "maxMClosed": 27,
+          "maxFourClosed": 18,
+          "cappedAt": null,
+          "diedAt": null
+        }
+      ],
+      "sec": 1.14
+    },
+    {
+      "group": "catalog_sec5_4",
+      "name": "L12_birth_1_p87",
+      "L": 12,
+      "P": 87,
+      "distinctPins": 4,
+      "minMClosed": 27,
+      "minFourClosed": 18,
+      "hits": [],
+      "pinResults": [
+        {
+          "pin": 0,
+          "maxDReached": 18,
+          "maxMClosed": 27,
+          "maxFourClosed": 18,
+          "cappedAt": null,
+          "diedAt": null
+        },
+        {
+          "pin": 1,
+          "maxDReached": 18,
+          "maxMClosed": 27,
+          "maxFourClosed": 18,
+          "cappedAt": null,
+          "diedAt": null
+        },
+        {
+          "pin": 2,
+          "maxDReached": 18,
+          "maxMClosed": 27,
+          "maxFourClosed": 18,
+          "cappedAt": null,
+          "diedAt": null
+        },
+        {
+          "pin": 3,
+          "maxDReached": 18,
+          "maxMClosed": 27,
+          "maxFourClosed": 18,
+          "cappedAt": null,
+          "diedAt": null
+        }
+      ],
+      "sec": 52.01
+    },
+    {
+      "group": "catalog_sec5_4",
+      "name": "L12_birth_2_p24",
+      "L": 12,
+      "P": 24,
+      "distinctPins": 4,
+      "minMClosed": 27,
+      "minFourClosed": 18,
+      "hits": [],
+      "pinResults": [
+        {
+          "pin": 0,
+          "maxDReached": 18,
+          "maxMClosed": 27,
+          "maxFourClosed": 18,
+          "cappedAt": null,
+          "diedAt": null
+        },
+        {
+          "pin": 1,
+          "maxDReached": 18,
+          "maxMClosed": 27,
+          "maxFourClosed": 18,
+          "cappedAt": null,
+          "diedAt": null
+        },
+        {
+          "pin": 2,
+          "maxDReached": 18,
+          "maxMClosed": 27,
+          "maxFourClosed": 18,
+          "cappedAt": null,
+          "diedAt": null
+        },
+        {
+          "pin": 3,
+          "maxDReached": 18,
+          "maxMClosed": 27,
+          "maxFourClosed": 18,
+          "cappedAt": null,
+          "diedAt": null
+        }
+      ],
+      "sec": 0.98
+    },
+    {
+      "group": "catalog_sec5_4",
+      "name": "L6_birth_0_p18",
+      "L": 6,
+      "P": 18,
+      "distinctPins": 6,
+      "minMClosed": 27,
+      "minFourClosed": 18,
+      "hits": [],
+      "pinResults": [
+        {
+          "pin": 0,
+          "maxDReached": 18,
+          "maxMClosed": 27,
+          "maxFourClosed": 18,
+          "cappedAt": null,
+          "diedAt": null
+        },
+        {
+          "pin": 1,
+          "maxDReached": 18,
+          "maxMClosed": 27,
+          "maxFourClosed": 18,
+          "cappedAt": null,
+          "diedAt": null
+        },
+        {
+          "pin": 2,
+          "maxDReached": 18,
+          "maxMClosed": 27,
+          "maxFourClosed": 18,
+          "cappedAt": null,
+          "diedAt": null
+        },
+        {
+          "pin": 3,
+          "maxDReached": 18,
+          "maxMClosed": 27,
+          "maxFourClosed": 18,
+          "cappedAt": null,
+          "diedAt": null
+        },
+        {
+          "pin": 4,
+          "maxDReached": 18,
+          "maxMClosed": 27,
+          "maxFourClosed": 18,
+          "cappedAt": null,
+          "diedAt": null
+        },
+        {
+          "pin": 5,
+          "maxDReached": 18,
+          "maxMClosed": 27,
+          "maxFourClosed": 18,
+          "cappedAt": null,
+          "diedAt": null
+        }
+      ],
+      "sec": 68.59
+    },
+    {
+      "group": "catalog_sec5_4",
+      "name": "L6_birth_1_p18",
+      "L": 6,
+      "P": 18,
+      "distinctPins": 6,
+      "minMClosed": 27,
+      "minFourClosed": 18,
+      "hits": [],
+      "pinResults": [
+        {
+          "pin": 0,
+          "maxDReached": 18,
+          "maxMClosed": 27,
+          "maxFourClosed": 18,
+          "cappedAt": null,
+          "diedAt": null
+        },
+        {
+          "pin": 1,
+          "maxDReached": 18,
+          "maxMClosed": 27,
+          "maxFourClosed": 18,
+          "cappedAt": null,
+          "diedAt": null
+        },
+        {
+          "pin": 2,
+          "maxDReached": 18,
+          "maxMClosed": 27,
+          "maxFourClosed": 18,
+          "cappedAt": null,
+          "diedAt": null
+        },
+        {
+          "pin": 3,
+          "maxDReached": 18,
+          "maxMClosed": 27,
+          "maxFourClosed": 18,
+          "cappedAt": null,
+          "diedAt": null
+        },
+        {
+          "pin": 4,
+          "maxDReached": 18,
+          "maxMClosed": 27,
+          "maxFourClosed": 18,
+          "cappedAt": null,
+          "diedAt": null
+        },
+        {
+          "pin": 5,
+          "maxDReached": 18,
+          "maxMClosed": 27,
+          "maxFourClosed": 18,
+          "cappedAt": null,
+          "diedAt": null
+        }
+      ],
+      "sec": 66.47
+    },
+    {
+      "group": "catalog_sec5_4",
+      "name": "L8_birth_1_p48",
+      "L": 8,
+      "P": 48,
+      "distinctPins": 4,
+      "minMClosed": 27,
+      "minFourClosed": 18,
+      "hits": [],
+      "pinResults": [
+        {
+          "pin": 0,
+          "maxDReached": 18,
+          "maxMClosed": 27,
+          "maxFourClosed": 18,
+          "cappedAt": null,
+          "diedAt": null
+        },
+        {
+          "pin": 1,
+          "maxDReached": 18,
+          "maxMClosed": 27,
+          "maxFourClosed": 18,
+          "cappedAt": null,
+          "diedAt": null
+        },
+        {
+          "pin": 2,
+          "maxDReached": 18,
+          "maxMClosed": 27,
+          "maxFourClosed": 18,
+          "cappedAt": null,
+          "diedAt": null
+        },
+        {
+          "pin": 3,
+          "maxDReached": 18,
+          "maxMClosed": 27,
+          "maxFourClosed": 18,
+          "cappedAt": null,
+          "diedAt": null
+        }
+      ],
+      "sec": 14.8
+    },
+    {
+      "group": "catalog_sec5_4",
+      "name": "L8_birth_2_p48",
+      "L": 8,
+      "P": 48,
+      "distinctPins": 4,
+      "minMClosed": 27,
+      "minFourClosed": 18,
+      "hits": [],
+      "pinResults": [
+        {
+          "pin": 0,
+          "maxDReached": 18,
+          "maxMClosed": 27,
+          "maxFourClosed": 18,
+          "cappedAt": null,
+          "diedAt": null
+        },
+        {
+          "pin": 1,
+          "maxDReached": 18,
+          "maxMClosed": 27,
+          "maxFourClosed": 18,
+          "cappedAt": null,
+          "diedAt": null
+        },
+        {
+          "pin": 2,
+          "maxDReached": 18,
+          "maxMClosed": 27,
+          "maxFourClosed": 18,
+          "cappedAt": null,
+          "diedAt": null
+        },
+        {
+          "pin": 3,
+          "maxDReached": 18,
+          "maxMClosed": 27,
+          "maxFourClosed": 18,
+          "cappedAt": null,
+          "diedAt": null
+        }
+      ],
+      "sec": 15.1
+    },
+    {
+      "group": "catalog_sec5_4",
+      "name": "L8_birth_3_p48",
+      "L": 8,
+      "P": 48,
+      "distinctPins": 1,
+      "minMClosed": 27,
+      "minFourClosed": 18,
+      "hits": [],
+      "pinResults": [
+        {
+          "pin": 0,
+          "maxDReached": 18,
+          "maxMClosed": 27,
+          "maxFourClosed": 18,
+          "cappedAt": null,
+          "diedAt": null
+        }
+      ],
+      "sec": 0.94
+    },
+    {
+      "group": "catalog_sec5_4",
+      "name": "L8_birth_4_p48",
+      "L": 8,
+      "P": 48,
+      "distinctPins": 1,
+      "minMClosed": 27,
+      "minFourClosed": 18,
+      "hits": [],
+      "pinResults": [
+        {
+          "pin": 0,
+          "maxDReached": 18,
+          "maxMClosed": 27,
+          "maxFourClosed": 18,
+          "cappedAt": null,
+          "diedAt": null
+        }
+      ],
+      "sec": 0.68
+    },
+    {
+      "group": "catalog_sec5_4",
+      "name": "L8_birth_5_p48",
+      "L": 8,
+      "P": 48,
+      "distinctPins": 1,
+      "minMClosed": 27,
+      "minFourClosed": 18,
+      "hits": [],
+      "pinResults": [
+        {
+          "pin": 0,
+          "maxDReached": 18,
+          "maxMClosed": 27,
+          "maxFourClosed": 18,
+          "cappedAt": null,
+          "diedAt": null
+        }
+      ],
+      "sec": 0.75
+    },
+    {
+      "group": "catalog_sec5_4",
+      "name": "L8_birth_8_p16",
+      "L": 8,
+      "P": 16,
+      "distinctPins": 2,
+      "minMClosed": 25,
+      "minFourClosed": 16,
+      "hits": [],
+      "pinResults": [
+        {
+          "pin": 0,
+          "maxDReached": 16,
+          "maxMClosed": 25,
+          "maxFourClosed": 16,
+          "cappedAt": 17,
+          "diedAt": null
+        },
+        {
+          "pin": 1,
+          "maxDReached": 17,
+          "maxMClosed": 26,
+          "maxFourClosed": 17,
+          "cappedAt": 18,
+          "diedAt": null
+        }
+      ],
+      "sec": 44.83
+    },
+    {
+      "group": "catalog_sec5_4",
+      "name": "L8_birth_10_p16",
+      "L": 8,
+      "P": 16,
+      "distinctPins": 2,
+      "minMClosed": 25,
+      "minFourClosed": 16,
+      "hits": [],
+      "pinResults": [
+        {
+          "pin": 0,
+          "maxDReached": 17,
+          "maxMClosed": 26,
+          "maxFourClosed": 17,
+          "cappedAt": 18,
+          "diedAt": null
+        },
+        {
+          "pin": 1,
+          "maxDReached": 16,
+          "maxMClosed": 25,
+          "maxFourClosed": 16,
+          "cappedAt": 17,
+          "diedAt": null
+        }
+      ],
+      "sec": 44.34
+    },
+    {
+      "group": "catalog_sec5_4",
+      "name": "L8_birth_14_p48",
+      "L": 8,
+      "P": 48,
+      "distinctPins": 1,
+      "minMClosed": 22,
+      "minFourClosed": 13,
+      "hits": [],
+      "pinResults": [
+        {
+          "pin": 0,
+          "maxDReached": 13,
+          "maxMClosed": 22,
+          "maxFourClosed": 13,
+          "cappedAt": 14,
+          "diedAt": null
+        }
+      ],
+      "sec": 10.07
+    },
+    {
+      "group": "catalog_sec5_4",
+      "name": "L8_birth_15_p48",
+      "L": 8,
+      "P": 48,
+      "distinctPins": 1,
+      "minMClosed": 22,
+      "minFourClosed": 13,
+      "hits": [],
+      "pinResults": [
+        {
+          "pin": 0,
+          "maxDReached": 13,
+          "maxMClosed": 22,
+          "maxFourClosed": 13,
+          "cappedAt": 14,
+          "diedAt": null
+        }
+      ],
+      "sec": 10.37
+    },
+    {
+      "group": "catalog_sec5_4",
+      "name": "L8_birth_16_p48",
+      "L": 8,
+      "P": 48,
+      "distinctPins": 1,
+      "minMClosed": 27,
+      "minFourClosed": 18,
+      "hits": [],
+      "pinResults": [
+        {
+          "pin": 0,
+          "maxDReached": 18,
+          "maxMClosed": 27,
+          "maxFourClosed": 18,
+          "cappedAt": null,
+          "diedAt": null
+        }
+      ],
+      "sec": 2.21
+    },
+    {
+      "group": "catalog_sec5_4",
+      "name": "L8_birth_18_p48",
+      "L": 8,
+      "P": 48,
+      "distinctPins": 2,
+      "minMClosed": 23,
+      "minFourClosed": 14,
+      "hits": [],
+      "pinResults": [
+        {
+          "pin": 0,
+          "maxDReached": 15,
+          "maxMClosed": 24,
+          "maxFourClosed": 15,
+          "cappedAt": 15,
+          "diedAt": null
+        },
+        {
+          "pin": 1,
+          "maxDReached": 14,
+          "maxMClosed": 23,
+          "maxFourClosed": 14,
+          "cappedAt": 15,
+          "diedAt": null
+        }
+      ],
+      "sec": 15.64
+    },
+    {
+      "group": "catalog_sec5_4",
+      "name": "L8_birth_19_p48",
+      "L": 8,
+      "P": 48,
+      "distinctPins": 1,
+      "minMClosed": 26,
+      "minFourClosed": 17,
+      "hits": [],
+      "pinResults": [
+        {
+          "pin": 0,
+          "maxDReached": 17,
+          "maxMClosed": 26,
+          "maxFourClosed": 17,
+          "cappedAt": 18,
+          "diedAt": null
+        }
+      ],
+      "sec": 15.03
+    },
+    {
+      "group": "catalog_sec5_4",
+      "name": "L8_birth_20_p48",
+      "L": 8,
+      "P": 48,
+      "distinctPins": 1,
+      "minMClosed": 27,
+      "minFourClosed": 18,
+      "hits": [],
+      "pinResults": [
+        {
+          "pin": 0,
+          "maxDReached": 18,
+          "maxMClosed": 27,
+          "maxFourClosed": 18,
+          "cappedAt": null,
+          "diedAt": null
+        }
+      ],
+      "sec": 1.88
+    },
+    {
+      "group": "catalog_sec5_4",
+      "name": "L8_birth_21_p16",
+      "L": 8,
+      "P": 16,
+      "distinctPins": 1,
+      "minMClosed": 27,
+      "minFourClosed": 18,
+      "hits": [],
+      "pinResults": [
+        {
+          "pin": 0,
+          "maxDReached": 18,
+          "maxMClosed": 27,
+          "maxFourClosed": 18,
+          "cappedAt": null,
+          "diedAt": null
+        }
+      ],
+      "sec": 0.21
+    },
+    {
+      "group": "catalog_sec5_4",
+      "name": "L8_birth_22_p48",
+      "L": 8,
+      "P": 48,
+      "distinctPins": 1,
+      "minMClosed": 26,
+      "minFourClosed": 17,
+      "hits": [],
+      "pinResults": [
+        {
+          "pin": 0,
+          "maxDReached": 17,
+          "maxMClosed": 26,
+          "maxFourClosed": 17,
+          "cappedAt": 18,
+          "diedAt": null
+        }
+      ],
+      "sec": 17.18
+    },
+    {
+      "group": "catalog_sec5_4",
+      "name": "L8_birth_23_p48",
+      "L": 8,
+      "P": 48,
+      "distinctPins": 2,
+      "minMClosed": 23,
+      "minFourClosed": 14,
+      "hits": [],
+      "pinResults": [
+        {
+          "pin": 0,
+          "maxDReached": 15,
+          "maxMClosed": 24,
+          "maxFourClosed": 15,
+          "cappedAt": 15,
+          "diedAt": null
+        },
+        {
+          "pin": 1,
+          "maxDReached": 14,
+          "maxMClosed": 23,
+          "maxFourClosed": 14,
+          "cappedAt": 15,
+          "diedAt": null
+        }
+      ],
+      "sec": 13.07
+    },
+    {
+      "group": "catalog_sec5_4",
+      "name": "L8_birth_24_p16",
+      "L": 8,
+      "P": 16,
+      "distinctPins": 1,
+      "minMClosed": 27,
+      "minFourClosed": 18,
+      "hits": [],
+      "pinResults": [
+        {
+          "pin": 0,
+          "maxDReached": 18,
+          "maxMClosed": 27,
+          "maxFourClosed": 18,
+          "cappedAt": null,
+          "diedAt": null
+        }
+      ],
+      "sec": 0.21
+    }
+  ]
+}

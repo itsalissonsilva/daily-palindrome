@@ -1,0 +1,967 @@
+{
+  "ggsg_diag": {
+    "F_even_firstF=False": [
+      [
+        "G",
+        30
+      ],
+      [
+        "G",
+        359
+      ],
+      [
+        "S",
+        1302
+      ],
+      [
+        "G",
+        0
+      ]
+    ],
+    "F_even_firstF=True": [
+      [
+        "G",
+        30
+      ],
+      [
+        "G",
+        359
+      ],
+      [
+        "S",
+        1302
+      ],
+      [
+        "G",
+        0
+      ]
+    ],
+    "F_odd_firstF=False": [
+      [
+        "G",
+        34
+      ],
+      [
+        "G",
+        331
+      ],
+      [
+        "S",
+        1250
+      ],
+      [
+        "G",
+        0
+      ]
+    ],
+    "F_odd_firstF=True": [
+      [
+        "G",
+        34
+      ],
+      [
+        "G",
+        331
+      ],
+      [
+        "S",
+        1250
+      ],
+      [
+        "G",
+        0
+      ]
+    ],
+    "outer_L2": [
+      90,
+      90,
+      10,
+      6,
+      2
+    ],
+    "outer_L3": [
+      900,
+      1185,
+      96,
+      57,
+      7
+    ],
+    "outer_L4": [
+      9000,
+      14250,
+      1188,
+      664,
+      15
+    ]
+  },
+  "const_quotients": {
+    "Q_c1_even": {
+      "closed": true,
+      "max_d_seen": 4,
+      "deepest_sched": "GSSS",
+      "deepest_min_w": 11,
+      "closed_empty": 6,
+      "closed_finite": 0,
+      "closed_prefix": 0,
+      "open_count": 0,
+      "open_sample": []
+    },
+    "Q_c1_odd": {
+      "closed": false,
+      "max_d_seen": 8,
+      "deepest_sched": "GSSSGGGS",
+      "deepest_min_w": 29,
+      "closed_empty": 14,
+      "closed_finite": 0,
+      "closed_prefix": 3,
+      "open_count": 4,
+      "open_sample": [
+        [
+          "GGGSSS",
+          5216,
+          8
+        ],
+        [
+          "GSSSGGGS",
+          469,
+          14
+        ],
+        [
+          "GSSSGGSS",
+          1613,
+          15
+        ],
+        [
+          "GSSSGSSS",
+          967,
+          3
+        ]
+      ]
+    },
+    "Q_c2_even": {
+      "closed": true,
+      "max_d_seen": 5,
+      "deepest_sched": "SGSSS",
+      "deepest_min_w": 11,
+      "closed_empty": 11,
+      "closed_finite": 0,
+      "closed_prefix": 0,
+      "open_count": 0,
+      "open_sample": []
+    },
+    "Q_c2_odd": {
+      "closed": false,
+      "max_d_seen": 8,
+      "deepest_sched": "SGGGSSGS",
+      "deepest_min_w": 21,
+      "closed_empty": 15,
+      "closed_finite": 0,
+      "closed_prefix": 3,
+      "open_count": 4,
+      "open_sample": [
+        [
+          "SGGGSSS",
+          5216,
+          8
+        ],
+        [
+          "SGSSSGGG",
+          129,
+          14
+        ],
+        [
+          "SGSSSGGS",
+          432,
+          15
+        ],
+        [
+          "SGSSSGSS",
+          263,
+          3
+        ]
+      ]
+    },
+    "Q_c3_even": {
+      "closed": false,
+      "max_d_seen": 8,
+      "deepest_sched": "GSSSGSGS",
+      "deepest_min_w": 67,
+      "closed_empty": 7,
+      "closed_finite": 0,
+      "closed_prefix": 1,
+      "open_count": 2,
+      "open_sample": [
+        [
+          "GSSSGSGS",
+          1953,
+          33
+        ],
+        [
+          "GSSSGSSS",
+          3045,
+          14
+        ]
+      ]
+    },
+    "Q_c3_odd": {
+      "closed": false,
+      "max_d_seen": 8,
+      "deepest_sched": "GSSSGSGS",
+      "deepest_min_w": 28,
+      "closed_empty": 14,
+      "closed_finite": 0,
+      "closed_prefix": 2,
+      "open_count": 2,
+      "open_sample": [
+        [
+          "GSSSGSGS",
+          1984,
+          14
+        ],
+        [
+          "GSSSGSSS",
+          3044,
+          4
+        ]
+      ]
+    },
+    "Q_c4_even": {
+      "closed": false,
+      "max_d_seen": 8,
+      "deepest_sched": "GSSGSGSG",
+      "deepest_min_w": 32,
+      "closed_empty": 17,
+      "closed_finite": 0,
+      "closed_prefix": 2,
+      "open_count": 4,
+      "open_sample": [
+        [
+          "GSSGSGSG",
+          1860,
+          16
+        ],
+        [
+          "GSSGSGSS",
+          2584,
+          6
+        ],
+        [
+          "GSSGSSGS",
+          2812,
+          0
+        ],
+        [
+          "GSSGSSSG",
+          2087,
+          4
+        ]
+      ]
+    },
+    "Q_c4_odd": {
+      "closed": false,
+      "max_d_seen": 8,
+      "deepest_sched": "GSSGSGSG",
+      "deepest_min_w": 3,
+      "closed_empty": 19,
+      "closed_finite": 0,
+      "closed_prefix": 4,
+      "open_count": 8,
+      "open_sample": [
+        [
+          "GSSGSGSG",
+          1856,
+          1
+        ],
+        [
+          "GSSGSGSS",
+          2612,
+          5
+        ],
+        [
+          "GSSGSSGS",
+          2846,
+          2
+        ],
+        [
+          "GSSGSSSG",
+          2115,
+          7
+        ],
+        [
+          "SSGGGSSG",
+          2036,
+          10
+        ],
+        [
+          "SSGGGSSS",
+          5216,
+          8
+        ],
+        [
+          "SSGSSSGG",
+          123,
+          15
+        ],
+        [
+          "SSGSSSGS",
+          78,
+          3
+        ]
+      ]
+    }
+  },
+  "gggssssgs_settlement": {
+    "first_f_trace": [
+      [
+        "G",
+        5
+      ],
+      [
+        "G",
+        13
+      ],
+      [
+        "G",
+        99
+      ],
+      [
+        "S",
+        363
+      ],
+      [
+        "S",
+        1361
+      ],
+      [
+        "S",
+        5343
+      ],
+      [
+        "S",
+        18435
+      ],
+      [
+        "G",
+        49156
+      ],
+      [
+        "S",
+        187122
+      ]
+    ],
+    "shortest_witness": {
+      "seed": "31125571717190576456985458964456408070717442002",
+      "start_width": 47,
+      "end_width": 51,
+      "depth": 9,
+      "schedule": "GGGSSSSGS",
+      "earlier_F_steps": []
+    },
+    "states": 177809,
+    "min_half_len": 23,
+    "prefix_counts": {
+      "10": 192,
+      "11": 384,
+      "12": 768,
+      "13": 2880,
+      "14": 6816,
+      "15": 12864,
+      "16": 23808,
+      "17": 49056,
+      "18": "EXCEEDED_CAP"
+    },
+    "prefix_trees": {
+      "10": {
+        "L": 10,
+        "min_half_len": 23,
+        "initial_count": 192,
+        "completely_dead": false,
+        "max_r_used": 16,
+        "all_widths_covered": false,
+        "surviving_at_max_r": {
+          "SSGGGSSGSGSGSSSS": 16264,
+          "SSGGGSSGSSSGGGSG": 4801,
+          "SSGGGSSGSSSGGGSS": 7709,
+          "SSGGGSSGSSSGSGSS": 11712,
+          "SSGGGSSSGSGSSGSG": 5665,
+          "SSGGGSSSGSGSSGSS": 27150,
+          "SSGGGSSSSGGGSSGS": 17526,
+          "SSGGGSSSSGGGSSSG": 35304,
+          "SSGGGSSSSGGGSSSS": 10625,
+          "SSGGGSSSSGSGSSGS": 4186,
+          "SSGGGSSSSGSSSGGS": 17694,
+          "SSGGGSSSSGSSSGSG": 14626,
+          "SSGGGSSSSGSSSGSS": 15782,
+          "SSGGSSGSGSGSSSSG": 149,
+          "SSGGSSGSSSGGGSGS": 12977,
+          "SSGGSSGSSSGGGSSG": 40558,
+          "SSGGSSGSSSGGGSSS": 7660,
+          "SSGGSSGSSSGSGSSG": 13430,
+          "SSGGSSGSSSGSGSSS": 8219,
+          "SSGGSSSGGGSSSGSG": 7416,
+          "SSGGSSSGGGSSSGSS": 3007,
+          "SSGGSSSGSGSSGSGS": 202,
+          "SSGGSSSGSGSSGSSS": 3137,
+          "SSGGSSSGSSGSGSGS": 28715,
+          "SSGGSSSGSSGSGSSG": 39006,
+          "SSGGSSSGSSGSGSSS": 18969,
+          "SSGGSSSGSSGSSSGS": 669,
+          "SSGGSSSGSSSGGGSS": 27698,
+          "SSGGSSSGSSSGGSSG": 28176,
+          "SSGGSSSGSSSGGSSS": 9901,
+          "SSGGSSSGSSSGSGSS": 2844,
+          "SSGSGSSGSSGSSGSS": 5952,
+          "SSGSSSGGGSSGSGSS": 1801,
+          "SSGSSSGGGSSGSSSG": 4032,
+          "SSGSSSGGGSSSGSSS": 386,
+          "SSGSSSGGGSSSSGGG": 10464,
+          "SSGSSSGGGSSSSGGS": 4345,
+          "SSGSSSGGGSSSSGSS": 6497,
+          "SSGSSSGGSSGSGSSS": 481,
+          "SSGSSSGGSSGSSSGS": 2670,
+          "SSGSSSGGSSSGGSSG": 31106,
+          "SSGSSSGGSSSGGSSS": 17821,
+          "SSGSSSGGSSSGSGSS": 15890,
+          "SSGSSSGGSSSGSSGS": 39038,
+          "SSGSSSGGSSSGSSSG": 40122,
+          "SSGSSSGSSSGGGSSG": 6648,
+          "SSGSSSGSSSGGGSSS": 6054,
+          "SSGSSSGSSSGGSSSG": 21008
+        },
+        "capped_leaves": {
+          "SSGSSSGGSSSGGG": 60001,
+          "SSGSSSGSSSGGSSG": 60001,
+          "SSGSSSGSSSGSSSG": 60001,
+          "SSGGGSSGSGSGSSGS": 60001,
+          "SSGGGSSSSGSSSGGG": 60001,
+          "SSGGSSSGSSSGSSSG": 60001
+        },
+        "dead_leaves_count": 165,
+        "depth_summary": [
+          {
+            "r": 1,
+            "surviving_schedules": 1,
+            "total_prefixes": 452,
+            "schedules": {
+              "S": 452
+            },
+            "capped_so_far": 0
+          },
+          {
+            "r": 2,
+            "surviving_schedules": 2,
+            "total_prefixes": 8216,
+            "schedules": {
+              "SG": 7476,
+              "SS": 740
+            },
+            "capped_so_far": 0
+          },
+          {
+            "r": 3,
+            "surviving_schedules": 2,
+            "total_prefixes": 19712,
+            "schedules": {
+              "SGS": 7554,
+              "SSG": 12158
+            },
+            "capped_so_far": 0
+          },
+          {
+            "r": 4,
+            "surviving_schedules": 3,
+            "total_prefixes": 19353,
+            "schedules": {
+              "SGSS": 1555,
+              "SSGG": 7194,
+              "SSGS": 10604
+            },
+            "capped_so_far": 0
+          },
+          {
+            "r": 5,
+            "surviving_schedules": 5,
+            "total_prefixes": 38714,
+            "schedules": {
+              "SGSSS": 1211,
+              "SSGGG": 14674,
+              "SSGGS": 6519,
+              "SSGSG": 8510,
+              "SSGSS": 7800
+            },
+            "capped_so_far": 0
+          },
+          {
+            "r": 6,
+            "surviving_schedules": 4,
+            "total_prefixes": 31352,
+            "schedules": {
+              "SSGGGS": 13188,
+              "SSGGSS": 5812,
+              "SSGSGS": 5897,
+              "SSGSSS": 6455
+            },
+            "capped_so_far": 0
+          },
+          {
+            "r": 7,
+            "surviving_schedules": 5,
+            "total_prefixes": 65741,
+            "schedules": {
+              "SSGGGSS": 12608,
+              "SSGGSSG": 15360,
+              "SSGGSSS": 6299,
+              "SSGSGSS": 6236,
+              "SSGSSSG": 25238
+            },
+            "capped_so_far": 0
+          },
+          {
+            "r": 8,
+            "surviving_schedules": 8,
+            "total_prefixes": 135973,
+            "schedules": {
+              "SSGGGSSG": 33564,
+              "SSGGGSSS": 14789,
+              "SSGGSSGS": 14272,
+              "SSGGSSSG": 29426,
+              "SSGSGSSG": 1562,
+              "SSGSGSSS": 6093,
+              "SSGSSSGG": 16474,
+              "SSGSSSGS": 19793
+            },
+            "capped_so_far": 0
+          },
+          {
+            "r": 9,
+            "surviving_schedules": 12,
+            "total_prefixes": 135434,
+            "schedules": {
+              "SSGGGSSGS": 24115,
+              "SSGGGSSSG": 7022,
+              "SSGGGSSSS": 10260,
+              "SSGGSSGSG": 2996,
+              "SSGGSSGSS": 7075,
+              "SSGGSSSGG": 2679,
+              "SSGGSSSGS": 20246,
+              "SSGSGSSGS": 1831,
+              "SSGSSSGGG": 28700,
+              "SSGSSSGGS": 12661,
+              "SSGSSSGSG": 40,
+              "SSGSSSGSS": 17809
+            },
+            "capped_so_far": 0
+          },
+          {
+            "r": 10,
+            "surviving_schedules": 16,
+            "total_prefixes": 224503,
+            "schedules": {
+              "SSGGGSSGSG": 50568,
+              "SSGGGSSGSS": 17409,
+              "SSGGGSSSGS": 5450,
+              "SSGGGSSSSG": 36792,
+              "SSGGSSGSGS": 4808,
+              "SSGGSSGSSS": 5944,
+              "SSGGSSSGGG": 192,
+              "SSGGSSSGGS": 1620,
+              "SSGGSSSGSG": 18829,
+              "SSGGSSSGSS": 17338,
+              "SSGSGSSGSS": 1816,
+              "SSGSSSGGGS": 26261,
+              "SSGSSSGGSS": 9463,
+              "SSGSSSGSGS": 90,
+              "SSGSSSGSSG": 13541,
+              "SSGSSSGSSS": 14382
+            },
+            "capped_so_far": 0
+          },
+          {
+            "r": 11,
+            "surviving_schedules": 21,
+            "total_prefixes": 291505,
+            "schedules": {
+              "SSGGGSSGSGS": 38607,
+              "SSGGGSSGSSS": 19522,
+              "SSGGGSSSGSG": 5168,
+              "SSGGGSSSGSS": 4683,
+              "SSGGGSSSSGG": 27373,
+              "SSGGGSSSSGS": 29512,
+              "SSGGSSGSGSG": 5744,
+              "SSGGSSGSGSS": 5629,
+              "SSGGSSGSSSG": 26877,
+              "SSGGSSSGGGS": 240,
+              "SSGGSSSGGSS": 1717,
+              "SSGGSSSGSGS": 13850
+            },
+            "capped_so_far": 0
+          },
+          {
+            "r": 12,
+            "surviving_schedules": 27,
+            "total_prefixes": 431056,
+            "schedules": {
+              "SSGGGSSGSGSG": 58479,
+              "SSGGGSSGSGSS": 15178,
+              "SSGGGSSGSSSG": 22040,
+              "SSGGGSSSGSGS": 4080,
+              "SSGGGSSSGSSS": 3699,
+              "SSGGGSSSSGGG": 37754,
+              "SSGGGSSSSGGS": 19752,
+              "SSGGGSSSSGSG": 5777,
+              "SSGGGSSSSGSS": 21193,
+              "SSGGSSGSGSGS": 5588,
+              "SSGGSSGSGSSS": 4419,
+              "SSGGSSGSSSGG": 7427
+            },
+            "capped_so_far": 0
+          },
+          {
+            "r": 13,
+            "surviving_schedules": 32,
+            "total_prefixes": 439465,
+            "schedules": {
+              "SSGGGSSGSGSGS": 45521,
+              "SSGGGSSGSGSSS": 10686,
+              "SSGGGSSGSSSGG": 13336,
+              "SSGGGSSGSSSGS": 18516,
+              "SSGGGSSSGSGSS": 4077,
+              "SSGGGSSSSGGGS": 28670,
+              "SSGGGSSSSGGSS": 18568,
+              "SSGGGSSSSGSGS": 7730,
+              "SSGGGSSSSGSSS": 17163,
+              "SSGGSSGSGSGSS": 3803,
+              "SSGGSSGSSSGGG": 11925,
+              "SSGGSSGSSSGSG": 22704
+            },
+            "capped_so_far": 0
+          },
+          {
+            "r": 14,
+            "surviving_schedules": 38,
+            "total_prefixes": 539581,
+            "schedules": {
+              "SSGGGSSGSGSGSS": 40916,
+              "SSGGGSSGSSSGGG": 6016,
+              "SSGGGSSGSSSGSG": 18242,
+              "SSGGGSSGSSSGSS": 13819,
+              "SSGGGSSSGSGSSG": 57356,
+              "SSGGGSSSGSGSSS": 3749,
+              "SSGGGSSSSGGGSS": 20103,
+              "SSGGGSSSSGGSSS": 13366,
+              "SSGGGSSSSGSGSS": 7033,
+              "SSGGGSSSSGSSSG": 37726,
+              "SSGGSSGSGSGSSS": 2364,
+              "SSGGSSGSSSGGGS": 6302
+            },
+            "capped_so_far": 1
+          },
+          {
+            "r": 15,
+            "surviving_schedules": 41,
+            "total_prefixes": 577014,
+            "schedules": {
+              "SSGGGSSGSGSGSSG": 49652,
+              "SSGGGSSGSGSGSSS": 28048,
+              "SSGGGSSGSSSGGGS": 4405,
+              "SSGGGSSGSSSGSGS": 15261,
+              "SSGGGSSGSSSGSSS": 11125,
+              "SSGGGSSSGSGSSGS": 33105,
+              "SSGGGSSSSGGGSSG": 25352,
+              "SSGGGSSSSGGGSSS": 16059,
+              "SSGGGSSSSGSGSSG": 5256,
+              "SSGGGSSSSGSGSSS": 3497,
+              "SSGGGSSSSGSSSGG": 24922,
+              "SSGGGSSSSGSSSGS": 27796
+            },
+            "capped_so_far": 3
+          },
+          {
+            "r": 16,
+            "surviving_schedules": 48,
+            "total_prefixes": 656092,
+            "schedules": {
+              "SSGGGSSGSGSGSSSS": 16264,
+              "SSGGGSSGSSSGGGSG": 4801,
+              "SSGGGSSGSSSGGGSS": 7709,
+              "SSGGGSSGSSSGSGSS": 11712,
+              "SSGGGSSSGSGSSGSG": 5665,
+              "SSGGGSSSGSGSSGSS": 27150,
+              "SSGGGSSSSGGGSSGS": 17526,
+              "SSGGGSSSSGGGSSSG": 35304,
+              "SSGGGSSSSGGGSSSS": 10625,
+              "SSGGGSSSSGSGSSGS": 4186,
+              "SSGGGSSSSGSSSGGS": 17694,
+              "SSGGGSSSSGSSSGSG": 14626
+            },
+            "capped_so_far": 6
+          }
+        ]
+      },
+      "12": {
+        "L": 12,
+        "min_half_len": 23,
+        "initial_count": 768,
+        "completely_dead": false,
+        "max_r_used": 15,
+        "all_widths_covered": false,
+        "surviving_at_max_r": {
+          "SSGGGSSSGSGSSGSG": 80,
+          "SSGGGSSSGSGSSGSS": 7255
+        },
+        "capped_leaves": {
+          "SSGGSSG": 60001,
+          "SSGSSSG": 60001,
+          "SSGGGSSG": 60001,
+          "SSGGSSSG": 60001,
+          "SSGGGSSSSG": 60001,
+          "SSGSGSSGSSG": 60001
+        },
+        "dead_leaves_count": 31,
+        "depth_summary": [
+          {
+            "r": 1,
+            "surviving_schedules": 1,
+            "total_prefixes": 1668,
+            "schedules": {
+              "S": 1668
+            },
+            "capped_so_far": 0
+          },
+          {
+            "r": 2,
+            "surviving_schedules": 2,
+            "total_prefixes": 14476,
+            "schedules": {
+              "SG": 11782,
+              "SS": 2694
+            },
+            "capped_so_far": 0
+          },
+          {
+            "r": 3,
+            "surviving_schedules": 2,
+            "total_prefixes": 47431,
+            "schedules": {
+              "SGS": 13483,
+              "SSG": 33948
+            },
+            "capped_so_far": 0
+          },
+          {
+            "r": 4,
+            "surviving_schedules": 3,
+            "total_prefixes": 42202,
+            "schedules": {
+              "SGSS": 2507,
+              "SSGG": 11314,
+              "SSGS": 28381
+            },
+            "capped_so_far": 0
+          },
+          {
+            "r": 5,
+            "surviving_schedules": 5,
+            "total_prefixes": 95671,
+            "schedules": {
+              "SGSSS": 2060,
+              "SSGGG": 30999,
+              "SSGGS": 11230,
+              "SSGSG": 30732,
+              "SSGSS": 20650
+            },
+            "capped_so_far": 0
+          },
+          {
+            "r": 6,
+            "surviving_schedules": 4,
+            "total_prefixes": 79565,
+            "schedules": {
+              "SSGGGS": 31106,
+              "SSGGSS": 10221,
+              "SSGSGS": 21383,
+              "SSGSSS": 16855
+            },
+            "capped_so_far": 0
+          },
+          {
+            "r": 7,
+            "surviving_schedules": 3,
+            "total_prefixes": 61893,
+            "schedules": {
+              "SSGGGSS": 27985,
+              "SSGGSSS": 10812,
+              "SSGSGSS": 23096
+            },
+            "capped_so_far": 2
+          },
+          {
+            "r": 8,
+            "surviving_schedules": 3,
+            "total_prefixes": 66792,
+            "schedules": {
+              "SSGGGSSS": 28944,
+              "SSGSGSSG": 13975,
+              "SSGSGSSS": 23873
+            },
+            "capped_so_far": 4
+          },
+          {
+            "r": 9,
+            "surviving_schedules": 3,
+            "total_prefixes": 42723,
+            "schedules": {
+              "SSGGGSSSG": 4494,
+              "SSGGGSSSS": 21412,
+              "SSGSGSSGS": 16817
+            },
+            "capped_so_far": 4
+          },
+          {
+            "r": 10,
+            "surviving_schedules": 2,
+            "total_prefixes": 18689,
+            "schedules": {
+              "SSGGGSSSGS": 3668,
+              "SSGSGSSGSS": 15021
+            },
+            "capped_so_far": 5
+          },
+          {
+            "r": 11,
+            "surviving_schedules": 3,
+            "total_prefixes": 11269,
+            "schedules": {
+              "SSGGGSSSGSG": 200,
+              "SSGGGSSSGSS": 3725,
+              "SSGSGSSGSSS": 7344
+            },
+            "capped_so_far": 6
+          },
+          {
+            "r": 12,
+            "surviving_schedules": 2,
+            "total_prefixes": 3587,
+            "schedules": {
+              "SSGGGSSSGSGS": 180,
+              "SSGGGSSSGSSS": 3407
+            },
+            "capped_so_far": 6
+          },
+          {
+            "r": 13,
+            "surviving_schedules": 1,
+            "total_prefixes": 350,
+            "schedules": {
+              "SSGGGSSSGSGSS": 350
+            },
+            "capped_so_far": 6
+          },
+          {
+            "r": 14,
+            "surviving_schedules": 2,
+            "total_prefixes": 7667,
+            "schedules": {
+              "SSGGGSSSGSGSSG": 7040,
+              "SSGGGSSSGSGSSS": 627
+            },
+            "capped_so_far": 6
+          },
+          {
+            "r": 15,
+            "surviving_schedules": 1,
+            "total_prefixes": 6400,
+            "schedules": {
+              "SSGGGSSSGSGSSGS": 6400
+            },
+            "capped_so_far": 6
+          },
+          {
+            "r": 16,
+            "surviving_schedules": 2,
+            "total_prefixes": 7335,
+            "schedules": {
+              "SSGGGSSSGSGSSGSG": 80,
+              "SSGGGSSSGSGSSGSS": 7255
+            },
+            "capped_so_far": 6
+          }
+        ]
+      },
+      "14": {
+        "L": 14,
+        "min_half_len": 23,
+        "initial_count": 6816,
+        "completely_dead": false,
+        "max_r_used": 3,
+        "all_widths_covered": false,
+        "surviving_at_max_r": {},
+        "capped_leaves": {
+          "SG": 60001,
+          "SSG": 60001
+        },
+        "dead_leaves_count": 2,
+        "depth_summary": [
+          {
+            "r": 1,
+            "surviving_schedules": 1,
+            "total_prefixes": 14435,
+            "schedules": {
+              "S": 14435
+            },
+            "capped_so_far": 0
+          },
+          {
+            "r": 2,
+            "surviving_schedules": 1,
+            "total_prefixes": 21984,
+            "schedules": {
+              "SS": 21984
+            },
+            "capped_so_far": 1
+          },
+          {
+            "r": 3,
+            "surviving_schedules": 0,
+            "total_prefixes": 0,
+            "schedules": {},
+            "capped_so_far": 2
+          }
+        ]
+      },
+      "16": {
+        "L": 16,
+        "min_half_len": 23,
+        "initial_count": 23808,
+        "completely_dead": false,
+        "max_r_used": 1,
+        "all_widths_covered": false,
+        "surviving_at_max_r": {},
+        "capped_leaves": {
+          "SG": 60001,
+          "SS": 60001
+        },
+        "dead_leaves_count": 1,
+        "depth_summary": [
+          {
+            "r": 1,
+            "surviving_schedules": 1,
+            "total_prefixes": 51119,
+            "schedules": {
+              "S": 51119
+            },
+            "capped_so_far": 0
+          },
+          {
+            "r": 2,
+            "surviving_schedules": 0,
+            "total_prefixes": 0,
+            "schedules": {},
+            "capped_so_far": 2
+          }
+        ]
+      }
+    },
+    "killed": false
+  }
+}

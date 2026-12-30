@@ -1,0 +1,1159 @@
+{
+  "total_closed_k4_k5": 135,
+  "true_all_palindrome_exclusions": 135,
+  "breakdown_by_p196_status": {
+    "leadone": 8,
+    "nodecap": 86,
+    "cycle": 33,
+    "lean_offline": 6,
+    "search_only": 2
+  },
+  "counts_by_method": {
+    "1step_k4": 111,
+    "2step_k4": 16,
+    "k5": 8
+  },
+  "newly_closed_3digit_cells": [
+    [
+      "120",
+      [
+        [
+          "1200",
+          "leadone",
+          "1step_k4",
+          0,
+          0
+        ],
+        [
+          "1201",
+          "leadone",
+          "1step_k4",
+          0,
+          0
+        ],
+        [
+          "1202",
+          "leadone",
+          "1step_k4",
+          0,
+          0
+        ]
+      ]
+    ],
+    [
+      "131",
+      [
+        [
+          "1319",
+          "nodecap",
+          "1step_k4",
+          0,
+          0
+        ]
+      ]
+    ],
+    [
+      "142",
+      [
+        [
+          "1429",
+          "cycle",
+          "1step_k4",
+          0,
+          0
+        ]
+      ]
+    ],
+    [
+      "153",
+      [
+        [
+          "1539",
+          "nodecap",
+          "1step_k4",
+          0,
+          0
+        ]
+      ]
+    ],
+    [
+      "164",
+      [
+        [
+          "1649",
+          "nodecap",
+          "1step_k4",
+          0,
+          0
+        ]
+      ]
+    ],
+    [
+      "175",
+      [
+        [
+          "1759",
+          "nodecap",
+          "1step_k4",
+          0,
+          0
+        ]
+      ]
+    ],
+    [
+      "186",
+      [
+        [
+          "1869",
+          "cycle",
+          "1step_k4",
+          0,
+          0
+        ]
+      ]
+    ],
+    [
+      "275",
+      [
+        [
+          "2750",
+          "nodecap",
+          "2step_k4",
+          177,
+          15
+        ]
+      ]
+    ],
+    [
+      "351",
+      [
+        [
+          "3519",
+          "nodecap",
+          "1step_k4",
+          2,
+          1
+        ]
+      ]
+    ],
+    [
+      "362",
+      [
+        [
+          "3629",
+          "cycle",
+          "1step_k4",
+          2,
+          1
+        ]
+      ]
+    ],
+    [
+      "373",
+      [
+        [
+          "3739",
+          "search_only",
+          "1step_k4",
+          2,
+          1
+        ]
+      ]
+    ],
+    [
+      "483",
+      [
+        [
+          "4839",
+          "nodecap",
+          "1step_k4",
+          70,
+          8
+        ]
+      ]
+    ],
+    [
+      "670",
+      [
+        [
+          "6709",
+          "cycle",
+          "1step_k4",
+          15,
+          5
+        ]
+      ]
+    ],
+    [
+      "681",
+      [
+        [
+          "6819",
+          "nodecap",
+          "1step_k4",
+          35,
+          8
+        ]
+      ]
+    ],
+    [
+      "692",
+      [
+        [
+          "6929",
+          "cycle",
+          "1step_k4",
+          23,
+          5
+        ]
+      ]
+    ]
+  ],
+  "all_closed": {
+    "1110": {
+      "method": "1step_k4",
+      "p196_status": "leadone",
+      "nodes": 0,
+      "rank": 0,
+      "in_ov4": false
+    },
+    "1120": {
+      "method": "1step_k4",
+      "p196_status": "leadone",
+      "nodes": 0,
+      "rank": 0,
+      "in_ov4": false
+    },
+    "1121": {
+      "method": "1step_k4",
+      "p196_status": "leadone",
+      "nodes": 0,
+      "rank": 0,
+      "in_ov4": false
+    },
+    "1200": {
+      "method": "1step_k4",
+      "p196_status": "leadone",
+      "nodes": 0,
+      "rank": 0,
+      "in_ov4": false
+    },
+    "1201": {
+      "method": "1step_k4",
+      "p196_status": "leadone",
+      "nodes": 0,
+      "rank": 0,
+      "in_ov4": false
+    },
+    "1202": {
+      "method": "1step_k4",
+      "p196_status": "leadone",
+      "nodes": 0,
+      "rank": 0,
+      "in_ov4": false
+    },
+    "1212": {
+      "method": "1step_k5",
+      "p196_status": "leadone",
+      "nodes": 360,
+      "rank": 8,
+      "in_ov4": false
+    },
+    "1220": {
+      "method": "1step_k4",
+      "p196_status": "leadone",
+      "nodes": 0,
+      "rank": 0,
+      "in_ov4": false
+    },
+    "1231": {
+      "method": "1step_k4",
+      "p196_status": "nodecap",
+      "nodes": 0,
+      "rank": 0,
+      "in_ov4": false
+    },
+    "1242": {
+      "method": "1step_k4",
+      "p196_status": "nodecap",
+      "nodes": 0,
+      "rank": 0,
+      "in_ov4": false
+    },
+    "1253": {
+      "method": "1step_k4",
+      "p196_status": "nodecap",
+      "nodes": 0,
+      "rank": 0,
+      "in_ov4": false
+    },
+    "1264": {
+      "method": "1step_k4",
+      "p196_status": "cycle",
+      "nodes": 0,
+      "rank": 0,
+      "in_ov4": false
+    },
+    "1275": {
+      "method": "1step_k4",
+      "p196_status": "nodecap",
+      "nodes": 0,
+      "rank": 0,
+      "in_ov4": false
+    },
+    "1286": {
+      "method": "1step_k4",
+      "p196_status": "nodecap",
+      "nodes": 0,
+      "rank": 0,
+      "in_ov4": false
+    },
+    "1297": {
+      "method": "1step_k4",
+      "p196_status": "nodecap",
+      "nodes": 0,
+      "rank": 0,
+      "in_ov4": false
+    },
+    "1319": {
+      "method": "1step_k4",
+      "p196_status": "nodecap",
+      "nodes": 0,
+      "rank": 0,
+      "in_ov4": false
+    },
+    "1330": {
+      "method": "1step_k4",
+      "p196_status": "nodecap",
+      "nodes": 0,
+      "rank": 0,
+      "in_ov4": false
+    },
+    "1341": {
+      "method": "1step_k4",
+      "p196_status": "nodecap",
+      "nodes": 0,
+      "rank": 0,
+      "in_ov4": false
+    },
+    "1352": {
+      "method": "1step_k4",
+      "p196_status": "nodecap",
+      "nodes": 0,
+      "rank": 0,
+      "in_ov4": false
+    },
+    "1363": {
+      "method": "1step_k4",
+      "p196_status": "nodecap",
+      "nodes": 0,
+      "rank": 0,
+      "in_ov4": false
+    },
+    "1374": {
+      "method": "1step_k4",
+      "p196_status": "cycle",
+      "nodes": 0,
+      "rank": 0,
+      "in_ov4": false
+    },
+    "1385": {
+      "method": "1step_k4",
+      "p196_status": "nodecap",
+      "nodes": 0,
+      "rank": 0,
+      "in_ov4": false
+    },
+    "1396": {
+      "method": "1step_k4",
+      "p196_status": "nodecap",
+      "nodes": 0,
+      "rank": 0,
+      "in_ov4": false
+    },
+    "1429": {
+      "method": "1step_k4",
+      "p196_status": "cycle",
+      "nodes": 0,
+      "rank": 0,
+      "in_ov4": false
+    },
+    "1440": {
+      "method": "1step_k4",
+      "p196_status": "nodecap",
+      "nodes": 0,
+      "rank": 0,
+      "in_ov4": false
+    },
+    "1451": {
+      "method": "1step_k4",
+      "p196_status": "nodecap",
+      "nodes": 0,
+      "rank": 0,
+      "in_ov4": false
+    },
+    "1462": {
+      "method": "1step_k4",
+      "p196_status": "nodecap",
+      "nodes": 0,
+      "rank": 0,
+      "in_ov4": false
+    },
+    "1473": {
+      "method": "1step_k4",
+      "p196_status": "nodecap",
+      "nodes": 0,
+      "rank": 0,
+      "in_ov4": false
+    },
+    "1484": {
+      "method": "1step_k4",
+      "p196_status": "nodecap",
+      "nodes": 0,
+      "rank": 0,
+      "in_ov4": false
+    },
+    "1495": {
+      "method": "1step_k4",
+      "p196_status": "nodecap",
+      "nodes": 0,
+      "rank": 0,
+      "in_ov4": false
+    },
+    "1539": {
+      "method": "1step_k4",
+      "p196_status": "nodecap",
+      "nodes": 0,
+      "rank": 0,
+      "in_ov4": false
+    },
+    "1550": {
+      "method": "1step_k4",
+      "p196_status": "cycle",
+      "nodes": 0,
+      "rank": 0,
+      "in_ov4": false
+    },
+    "1561": {
+      "method": "1step_k4",
+      "p196_status": "cycle",
+      "nodes": 0,
+      "rank": 0,
+      "in_ov4": false
+    },
+    "1572": {
+      "method": "1step_k4",
+      "p196_status": "nodecap",
+      "nodes": 0,
+      "rank": 0,
+      "in_ov4": false
+    },
+    "1583": {
+      "method": "1step_k4",
+      "p196_status": "nodecap",
+      "nodes": 0,
+      "rank": 0,
+      "in_ov4": false
+    },
+    "1594": {
+      "method": "1step_k4",
+      "p196_status": "nodecap",
+      "nodes": 0,
+      "rank": 0,
+      "in_ov4": false
+    },
+    "1649": {
+      "method": "1step_k4",
+      "p196_status": "nodecap",
+      "nodes": 0,
+      "rank": 0,
+      "in_ov4": false
+    },
+    "1660": {
+      "method": "1step_k4",
+      "p196_status": "lean_offline",
+      "nodes": 0,
+      "rank": 0,
+      "in_ov4": false
+    },
+    "1671": {
+      "method": "1step_k4",
+      "p196_status": "nodecap",
+      "nodes": 0,
+      "rank": 0,
+      "in_ov4": false
+    },
+    "1682": {
+      "method": "1step_k4",
+      "p196_status": "nodecap",
+      "nodes": 0,
+      "rank": 0,
+      "in_ov4": false
+    },
+    "1693": {
+      "method": "1step_k4",
+      "p196_status": "nodecap",
+      "nodes": 0,
+      "rank": 0,
+      "in_ov4": false
+    },
+    "1759": {
+      "method": "1step_k4",
+      "p196_status": "nodecap",
+      "nodes": 0,
+      "rank": 0,
+      "in_ov4": false
+    },
+    "1770": {
+      "method": "1step_k4",
+      "p196_status": "nodecap",
+      "nodes": 0,
+      "rank": 0,
+      "in_ov4": false
+    },
+    "1781": {
+      "method": "1step_k4",
+      "p196_status": "cycle",
+      "nodes": 0,
+      "rank": 0,
+      "in_ov4": false
+    },
+    "1792": {
+      "method": "1step_k4",
+      "p196_status": "nodecap",
+      "nodes": 0,
+      "rank": 0,
+      "in_ov4": false
+    },
+    "1869": {
+      "method": "1step_k4",
+      "p196_status": "cycle",
+      "nodes": 0,
+      "rank": 0,
+      "in_ov4": false
+    },
+    "1880": {
+      "method": "1step_k4",
+      "p196_status": "cycle",
+      "nodes": 0,
+      "rank": 0,
+      "in_ov4": false
+    },
+    "1891": {
+      "method": "1step_k4",
+      "p196_status": "nodecap",
+      "nodes": 0,
+      "rank": 0,
+      "in_ov4": false
+    },
+    "1990": {
+      "method": "1step_k4",
+      "p196_status": "nodecap",
+      "nodes": 0,
+      "rank": 0,
+      "in_ov4": false
+    },
+    "2112": {
+      "method": "2step_k4",
+      "p196_status": "nodecap",
+      "nodes": 0,
+      "rank": 1,
+      "in_ov4": false
+    },
+    "2221": {
+      "method": "1step_k4",
+      "p196_status": "nodecap",
+      "nodes": 52,
+      "rank": 9,
+      "in_ov4": false
+    },
+    "2243": {
+      "method": "1step_k4",
+      "p196_status": "nodecap",
+      "nodes": 18,
+      "rank": 7,
+      "in_ov4": false
+    },
+    "2265": {
+      "method": "1step_k4",
+      "p196_status": "nodecap",
+      "nodes": 23,
+      "rank": 7,
+      "in_ov4": false
+    },
+    "2287": {
+      "method": "1step_k4",
+      "p196_status": "nodecap",
+      "nodes": 22,
+      "rank": 7,
+      "in_ov4": false
+    },
+    "2320": {
+      "method": "1step_k4",
+      "p196_status": "cycle",
+      "nodes": 0,
+      "rank": 0,
+      "in_ov4": false
+    },
+    "2331": {
+      "method": "1step_k4",
+      "p196_status": "nodecap",
+      "nodes": 1,
+      "rank": 1,
+      "in_ov4": false
+    },
+    "2353": {
+      "method": "1step_k4",
+      "p196_status": "nodecap",
+      "nodes": 1,
+      "rank": 1,
+      "in_ov4": false
+    },
+    "2375": {
+      "method": "1step_k4",
+      "p196_status": "nodecap",
+      "nodes": 1,
+      "rank": 1,
+      "in_ov4": false
+    },
+    "2386": {
+      "method": "1step_k4",
+      "p196_status": "lean_offline",
+      "nodes": 1,
+      "rank": 1,
+      "in_ov4": false
+    },
+    "2430": {
+      "method": "1step_k5",
+      "p196_status": "nodecap",
+      "nodes": 102,
+      "rank": 10,
+      "in_ov4": false
+    },
+    "2540": {
+      "method": "1step_k4",
+      "p196_status": "nodecap",
+      "nodes": 0,
+      "rank": 0,
+      "in_ov4": false
+    },
+    "2651": {
+      "method": "2step_k4",
+      "p196_status": "cycle",
+      "nodes": 20,
+      "rank": 4,
+      "in_ov4": false
+    },
+    "2673": {
+      "method": "2step_k4",
+      "p196_status": "nodecap",
+      "nodes": 17,
+      "rank": 4,
+      "in_ov4": false
+    },
+    "2750": {
+      "method": "2step_k4",
+      "p196_status": "nodecap",
+      "nodes": 177,
+      "rank": 15,
+      "in_ov4": false
+    },
+    "2893": {
+      "method": "2step_k4",
+      "p196_status": "nodecap",
+      "nodes": 84,
+      "rank": 10,
+      "in_ov4": false
+    },
+    "3519": {
+      "method": "1step_k4",
+      "p196_status": "nodecap",
+      "nodes": 2,
+      "rank": 1,
+      "in_ov4": false
+    },
+    "3530": {
+      "method": "1step_k4",
+      "p196_status": "cycle",
+      "nodes": 0,
+      "rank": 0,
+      "in_ov4": false
+    },
+    "3541": {
+      "method": "1step_k4",
+      "p196_status": "nodecap",
+      "nodes": 1,
+      "rank": 1,
+      "in_ov4": false
+    },
+    "3552": {
+      "method": "1step_k4",
+      "p196_status": "nodecap",
+      "nodes": 1,
+      "rank": 1,
+      "in_ov4": false
+    },
+    "3563": {
+      "method": "1step_k4",
+      "p196_status": "nodecap",
+      "nodes": 1,
+      "rank": 1,
+      "in_ov4": false
+    },
+    "3585": {
+      "method": "1step_k4",
+      "p196_status": "lean_offline",
+      "nodes": 1,
+      "rank": 1,
+      "in_ov4": false
+    },
+    "3596": {
+      "method": "1step_k4",
+      "p196_status": "cycle",
+      "nodes": 1,
+      "rank": 1,
+      "in_ov4": false
+    },
+    "3629": {
+      "method": "1step_k4",
+      "p196_status": "cycle",
+      "nodes": 2,
+      "rank": 1,
+      "in_ov4": false
+    },
+    "3640": {
+      "method": "1step_k4",
+      "p196_status": "nodecap",
+      "nodes": 1,
+      "rank": 1,
+      "in_ov4": false
+    },
+    "3651": {
+      "method": "1step_k4",
+      "p196_status": "cycle",
+      "nodes": 1,
+      "rank": 1,
+      "in_ov4": false
+    },
+    "3662": {
+      "method": "1step_k4",
+      "p196_status": "nodecap",
+      "nodes": 1,
+      "rank": 1,
+      "in_ov4": false
+    },
+    "3673": {
+      "method": "1step_k4",
+      "p196_status": "cycle",
+      "nodes": 1,
+      "rank": 1,
+      "in_ov4": false
+    },
+    "3695": {
+      "method": "1step_k4",
+      "p196_status": "nodecap",
+      "nodes": 2,
+      "rank": 1,
+      "in_ov4": false
+    },
+    "3739": {
+      "method": "1step_k4",
+      "p196_status": "search_only",
+      "nodes": 2,
+      "rank": 1,
+      "in_ov4": false
+    },
+    "3783": {
+      "method": "1step_k4",
+      "p196_status": "nodecap",
+      "nodes": 1,
+      "rank": 1,
+      "in_ov4": false
+    },
+    "3860": {
+      "method": "1step_k4",
+      "p196_status": "nodecap",
+      "nodes": 1,
+      "rank": 1,
+      "in_ov4": false
+    },
+    "3871": {
+      "method": "1step_k4",
+      "p196_status": "nodecap",
+      "nodes": 1,
+      "rank": 1,
+      "in_ov4": false
+    },
+    "3882": {
+      "method": "1step_k4",
+      "p196_status": "nodecap",
+      "nodes": 1,
+      "rank": 1,
+      "in_ov4": false
+    },
+    "3893": {
+      "method": "1step_k4",
+      "p196_status": "search_only",
+      "nodes": 2,
+      "rank": 1,
+      "in_ov4": false
+    },
+    "3916": {
+      "method": "2step_k4",
+      "p196_status": "lean_offline",
+      "nodes": 0,
+      "rank": 1,
+      "in_ov4": false
+    },
+    "4312": {
+      "method": "2step_k4",
+      "p196_status": "nodecap",
+      "nodes": 1,
+      "rank": 2,
+      "in_ov4": false
+    },
+    "4356": {
+      "method": "2step_k4",
+      "p196_status": "nodecap",
+      "nodes": 1,
+      "rank": 2,
+      "in_ov4": false
+    },
+    "4378": {
+      "method": "2step_k4",
+      "p196_status": "nodecap",
+      "nodes": 33,
+      "rank": 8,
+      "in_ov4": false
+    },
+    "4432": {
+      "method": "1step_k4",
+      "p196_status": "cycle",
+      "nodes": 4,
+      "rank": 3,
+      "in_ov4": false
+    },
+    "4454": {
+      "method": "1step_k5",
+      "p196_status": "nodecap",
+      "nodes": 70,
+      "rank": 8,
+      "in_ov4": false
+    },
+    "4476": {
+      "method": "1step_k4",
+      "p196_status": "nodecap",
+      "nodes": 6,
+      "rank": 5,
+      "in_ov4": false
+    },
+    "4498": {
+      "method": "1step_k5",
+      "p196_status": "cycle",
+      "nodes": 53,
+      "rank": 6,
+      "in_ov4": false
+    },
+    "4520": {
+      "method": "1step_k4",
+      "p196_status": "cycle",
+      "nodes": 0,
+      "rank": 0,
+      "in_ov4": false
+    },
+    "4564": {
+      "method": "1step_k5",
+      "p196_status": "nodecap",
+      "nodes": 2323,
+      "rank": 34,
+      "in_ov4": false
+    },
+    "4631": {
+      "method": "2step_k4",
+      "p196_status": "nodecap",
+      "nodes": 58,
+      "rank": 7,
+      "in_ov4": false
+    },
+    "4751": {
+      "method": "1step_k4",
+      "p196_status": "nodecap",
+      "nodes": 2,
+      "rank": 2,
+      "in_ov4": false
+    },
+    "4839": {
+      "method": "1step_k4",
+      "p196_status": "nodecap",
+      "nodes": 70,
+      "rank": 8,
+      "in_ov4": false
+    },
+    "4850": {
+      "method": "1step_k5",
+      "p196_status": "cycle",
+      "nodes": 84,
+      "rank": 10,
+      "in_ov4": false
+    },
+    "4960": {
+      "method": "1step_k4",
+      "p196_status": "nodecap",
+      "nodes": 0,
+      "rank": 0,
+      "in_ov4": false
+    },
+    "4982": {
+      "method": "1step_k4",
+      "p196_status": "cycle",
+      "nodes": 2,
+      "rank": 2,
+      "in_ov4": false
+    },
+    "5730": {
+      "method": "1step_k4",
+      "p196_status": "cycle",
+      "nodes": 0,
+      "rank": 0,
+      "in_ov4": false
+    },
+    "5741": {
+      "method": "1step_k4",
+      "p196_status": "nodecap",
+      "nodes": 2,
+      "rank": 2,
+      "in_ov4": false
+    },
+    "5752": {
+      "method": "1step_k4",
+      "p196_status": "cycle",
+      "nodes": 1,
+      "rank": 1,
+      "in_ov4": false
+    },
+    "5763": {
+      "method": "1step_k4",
+      "p196_status": "nodecap",
+      "nodes": 2,
+      "rank": 2,
+      "in_ov4": false
+    },
+    "5774": {
+      "method": "1step_k4",
+      "p196_status": "lean_offline",
+      "nodes": 2,
+      "rank": 2,
+      "in_ov4": false
+    },
+    "5785": {
+      "method": "1step_k4",
+      "p196_status": "cycle",
+      "nodes": 2,
+      "rank": 2,
+      "in_ov4": false
+    },
+    "5796": {
+      "method": "1step_k4",
+      "p196_status": "nodecap",
+      "nodes": 2,
+      "rank": 2,
+      "in_ov4": false
+    },
+    "5840": {
+      "method": "1step_k4",
+      "p196_status": "cycle",
+      "nodes": 2,
+      "rank": 2,
+      "in_ov4": false
+    },
+    "6610": {
+      "method": "1step_k4",
+      "p196_status": "nodecap",
+      "nodes": 5,
+      "rank": 4,
+      "in_ov4": false
+    },
+    "6621": {
+      "method": "1step_k4",
+      "p196_status": "nodecap",
+      "nodes": 14,
+      "rank": 5,
+      "in_ov4": false
+    },
+    "6632": {
+      "method": "1step_k4",
+      "p196_status": "cycle",
+      "nodes": 7,
+      "rank": 4,
+      "in_ov4": false
+    },
+    "6643": {
+      "method": "1step_k4",
+      "p196_status": "nodecap",
+      "nodes": 16,
+      "rank": 5,
+      "in_ov4": false
+    },
+    "6654": {
+      "method": "1step_k4",
+      "p196_status": "nodecap",
+      "nodes": 5,
+      "rank": 4,
+      "in_ov4": false
+    },
+    "6665": {
+      "method": "1step_k4",
+      "p196_status": "cycle",
+      "nodes": 13,
+      "rank": 5,
+      "in_ov4": false
+    },
+    "6698": {
+      "method": "1step_k4",
+      "p196_status": "lean_offline",
+      "nodes": 6,
+      "rank": 5,
+      "in_ov4": false
+    },
+    "6709": {
+      "method": "1step_k4",
+      "p196_status": "cycle",
+      "nodes": 15,
+      "rank": 5,
+      "in_ov4": false
+    },
+    "6786": {
+      "method": "1step_k4",
+      "p196_status": "nodecap",
+      "nodes": 2,
+      "rank": 2,
+      "in_ov4": false
+    },
+    "6797": {
+      "method": "1step_k4",
+      "p196_status": "nodecap",
+      "nodes": 18,
+      "rank": 5,
+      "in_ov4": false
+    },
+    "6819": {
+      "method": "1step_k4",
+      "p196_status": "nodecap",
+      "nodes": 35,
+      "rank": 8,
+      "in_ov4": false
+    },
+    "6830": {
+      "method": "1step_k4",
+      "p196_status": "nodecap",
+      "nodes": 21,
+      "rank": 8,
+      "in_ov4": false
+    },
+    "6841": {
+      "method": "1step_k4",
+      "p196_status": "nodecap",
+      "nodes": 26,
+      "rank": 8,
+      "in_ov4": false
+    },
+    "6852": {
+      "method": "1step_k4",
+      "p196_status": "nodecap",
+      "nodes": 37,
+      "rank": 8,
+      "in_ov4": false
+    },
+    "6863": {
+      "method": "1step_k4",
+      "p196_status": "nodecap",
+      "nodes": 13,
+      "rank": 5,
+      "in_ov4": false
+    },
+    "6874": {
+      "method": "1step_k4",
+      "p196_status": "nodecap",
+      "nodes": 15,
+      "rank": 5,
+      "in_ov4": false
+    },
+    "6929": {
+      "method": "1step_k4",
+      "p196_status": "cycle",
+      "nodes": 23,
+      "rank": 5,
+      "in_ov4": false
+    },
+    "7128": {
+      "method": "2step_k4",
+      "p196_status": "cycle",
+      "nodes": 1,
+      "rank": 2,
+      "in_ov4": false
+    },
+    "7304": {
+      "method": "2step_k4",
+      "p196_status": "nodecap",
+      "nodes": 1,
+      "rank": 2,
+      "in_ov4": false
+    },
+    "7326": {
+      "method": "2step_k4",
+      "p196_status": "nodecap",
+      "nodes": 1,
+      "rank": 2,
+      "in_ov4": false
+    },
+    "7348": {
+      "method": "2step_k4",
+      "p196_status": "cycle",
+      "nodes": 1,
+      "rank": 2,
+      "in_ov4": false
+    },
+    "8854": {
+      "method": "1step_k5",
+      "p196_status": "cycle",
+      "nodes": 182,
+      "rank": 12,
+      "in_ov4": false
+    },
+    "8876": {
+      "method": "1step_k4",
+      "p196_status": "cycle",
+      "nodes": 7,
+      "rank": 5,
+      "in_ov4": false
+    },
+    "8920": {
+      "method": "1step_k4",
+      "p196_status": "nodecap",
+      "nodes": 0,
+      "rank": 0,
+      "in_ov4": false
+    },
+    "9328": {
+      "method": "2step_k4",
+      "p196_status": "cycle",
+      "nodes": 2,
+      "rank": 3,
+      "in_ov4": false
+    },
+    "9548": {
+      "method": "2step_k4",
+      "p196_status": "nodecap",
+      "nodes": 2,
+      "rank": 3,
+      "in_ov4": false
+    },
+    "9965": {
+      "method": "1step_k5",
+      "p196_status": "nodecap",
+      "nodes": 2752,
+      "rank": 32,
+      "in_ov4": false
+    }
+  }
+}

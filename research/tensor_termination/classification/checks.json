@@ -1,0 +1,17 @@
+{
+  "action_starts": 2187,
+  "action_steps": 12391,
+  "normalized_products": 29484,
+  "syntactic_contexts": 4008,
+  "private_rows": 4622,
+  "switch_starts": 1024,
+  "double_counter_times": [
+    3,
+    6,
+    20,
+    264,
+    65552
+  ],
+  "diagonal_checks": 2500,
+  "excursion_peaks": 69
+}

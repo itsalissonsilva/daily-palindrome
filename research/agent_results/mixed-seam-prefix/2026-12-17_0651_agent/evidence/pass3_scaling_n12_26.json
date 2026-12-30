@@ -1,0 +1,41 @@
+[
+  {
+    "n": 12,
+    "t_sh": 0,
+    "suf3": [
+      6,
+      4,
+      7
+    ],
+    "threads": 1,
+    "status": "unknown",
+    "build_sec": 7.9,
+    "solve_sec": 75.92
+  },
+  {
+    "n": 12,
+    "t_sh": 0,
+    "suf3": [
+      6,
+      4,
+      7
+    ],
+    "threads": 2,
+    "status": "unknown",
+    "build_sec": 6.48,
+    "solve_sec": 80.35
+  },
+  {
+    "n": 14,
+    "t_sh": 0,
+    "suf3": [
+      6,
+      4,
+      7
+    ],
+    "threads": 1,
+    "status": "unknown",
+    "build_sec": 7.54,
+    "solve_sec": 75.4
+  }
+]

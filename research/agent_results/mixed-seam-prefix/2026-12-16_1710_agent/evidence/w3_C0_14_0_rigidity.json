@@ -1,0 +1,50 @@
+[
+  {
+    "j_pin": 0,
+    "free": 6,
+    "status": "sat",
+    "sec": 9.82
+  },
+  {
+    "j_pin": 0,
+    "free": 8,
+    "status": "unknown",
+    "sec": 20.05
+  },
+  {
+    "j_pin": 1,
+    "free": 6,
+    "status": "sat",
+    "sec": 12.8
+  },
+  {
+    "j_pin": 1,
+    "free": 8,
+    "status": "unknown",
+    "sec": 20.11
+  },
+  {
+    "j_pin": 2,
+    "free": 6,
+    "status": "sat",
+    "sec": 2.79
+  },
+  {
+    "j_pin": 2,
+    "free": 8,
+    "status": "unknown",
+    "sec": 20.04
+  },
+  {
+    "j_pin": 3,
+    "free": 6,
+    "status": "sat",
+    "sec": 3.5
+  },
+  {
+    "j_pin": 3,
+    "free": 8,
+    "status": "unknown",
+    "sec": 20.14
+  }
+]

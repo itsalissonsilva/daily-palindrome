@@ -1,0 +1,54 @@
+[
+  {
+    "batch_id": "univ_m18_col3split_pin0_tsh0",
+    "family": "w5_I0",
+    "m": 18,
+    "pin_col": 0,
+    "t_sh": 0,
+    "status": "unknown",
+    "unsat_branches": 1,
+    "total_branches": 5,
+    "branches": [
+      {
+        "m": 18,
+        "pin_col": 0,
+        "t_sh": 0,
+        "col3_val": 4,
+        "status": "unsat",
+        "sec": 218.66
+      },
+      {
+        "m": 18,
+        "pin_col": 0,
+        "t_sh": 0,
+        "col3_val": 5,
+        "status": "unknown",
+        "sec": 300.41
+      },
+      {
+        "m": 18,
+        "pin_col": 0,
+        "t_sh": 0,
+        "col3_val": 6,
+        "status": "unknown",
+        "sec": 303.34
+      },
+      {
+        "m": 18,
+        "pin_col": 0,
+        "t_sh": 0,
+        "col3_val": 7,
+        "status": "unknown",
+        "sec": 304.37
+      },
+      {
+        "m": 18,
+        "pin_col": 0,
+        "t_sh": 0,
+        "col3_val": 14,
+        "status": "unknown",
+        "sec": 303.15
+      }
+    ]
+  }
+]

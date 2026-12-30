@@ -1,0 +1,222 @@
+{
+  "GSSSGGSSGSS_hl30": {
+    "base": "GSSSGGSSGSS",
+    "max_hl": 30,
+    "complete_for_max_hl": true,
+    "max_depth_attained": 12,
+    "deepest_witness": {
+      "seed": "14388229523935953931592177240",
+      "start_width": 29,
+      "end_width": 33,
+      "depth": 12,
+      "schedule": "GSSSGGSSGSSS",
+      "earlier_F_steps": []
+    },
+    "counts_by_depth": {
+      "11": 1,
+      "12": 1
+    },
+    "deepest_schedules": [
+      "GSSSGGSSGSSS"
+    ],
+    "capped_count": 0,
+    "elapsed_s": 1.01
+  },
+  "GSSSGGSSGSS_hl50": {
+    "base": "GSSSGGSSGSS",
+    "max_hl": 50,
+    "complete_for_max_hl": true,
+    "max_depth_attained": 12,
+    "deepest_witness": {
+      "seed": "14388229512441114421592177240",
+      "start_width": 29,
+      "end_width": 33,
+      "depth": 12,
+      "schedule": "GSSSGGSSGSSS",
+      "earlier_F_steps": []
+    },
+    "counts_by_depth": {
+      "11": 1,
+      "12": 1
+    },
+    "deepest_schedules": [
+      "GSSSGGSSGSSS"
+    ],
+    "capped_count": 0,
+    "elapsed_s": 6.04
+  },
+  "GSSSGGGSSGSS_hl45": {
+    "base": "GSSSGGGSSGSS",
+    "max_hl": 45,
+    "complete_for_max_hl": true,
+    "max_depth_attained": 13,
+    "deepest_witness": {
+      "seed": "174447103548817861983322011362163110113379068607735201633360",
+      "start_width": 60,
+      "end_width": 65,
+      "depth": 13,
+      "schedule": "GSSSGGGSSGSSS",
+      "earlier_F_steps": []
+    },
+    "counts_by_depth": {
+      "12": 1,
+      "13": 1
+    },
+    "deepest_schedules": [
+      "GSSSGGGSSGSSS"
+    ],
+    "capped_count": 0,
+    "elapsed_s": 1.22
+  },
+  "GSSSGGGSSGSS_hl70": {
+    "base": "GSSSGGGSSGSS",
+    "max_hl": 70,
+    "complete_for_max_hl": true,
+    "max_depth_attained": 13,
+    "deepest_witness": {
+      "seed": "174447103548817861983322126275561620113379068607735201633360",
+      "start_width": 60,
+      "end_width": 65,
+      "depth": 13,
+      "schedule": "GSSSGGGSSGSSS",
+      "earlier_F_steps": []
+    },
+    "counts_by_depth": {
+      "12": 1,
+      "13": 1
+    },
+    "deepest_schedules": [
+      "GSSSGGGSSGSSS"
+    ],
+    "capped_count": 0,
+    "elapsed_s": 9.42
+  },
+  "GGGSSSSG_hl25": {
+    "base": "GGGSSSSG",
+    "max_hl": 25,
+    "complete_for_max_hl": true,
+    "max_depth_attained": 19,
+    "deepest_witness": {
+      "seed": "1371022590715603094629378628253903054170942101620",
+      "start_width": 49,
+      "end_width": 55,
+      "depth": 19,
+      "schedule": "GGGSSSSGSSSGSSSGSSS",
+      "earlier_F_steps": []
+    },
+    "counts_by_depth": {
+      "8": 1,
+      "9": 1,
+      "10": 1,
+      "11": 2,
+      "12": 2,
+      "13": 2,
+      "14": 2,
+      "15": 1,
+      "16": 1,
+      "17": 1,
+      "18": 1,
+      "19": 1
+    },
+    "deepest_schedules": [
+      "GGGSSSSGSSSGSSSGSSS"
+    ],
+    "capped_count": 0,
+    "elapsed_s": 1.79
+  },
+  "GGGSSSSG_hl30": {
+    "base": "GGGSSSSG",
+    "max_hl": 30,
+    "complete_for_max_hl": true,
+    "max_depth_attained": 19,
+    "deepest_witness": {
+      "seed": "1371022590715603094629378628253903054170942101620",
+      "start_width": 49,
+      "end_width": 55,
+      "depth": 19,
+      "schedule": "GGGSSSSGSSSGSSSGSSS",
+      "earlier_F_steps": []
+    },
+    "counts_by_depth": {
+      "8": 1,
+      "9": 1,
+      "10": 1,
+      "11": 2,
+      "12": 2,
+      "13": 3,
+      "14": 3,
+      "15": 2,
+      "16": 2,
+      "17": 1,
+      "18": 1,
+      "19": 1
+    },
+    "deepest_schedules": [
+      "GGGSSSSGSSSGSSSGSSS"
+    ],
+    "capped_count": 0,
+    "elapsed_s": 7.53
+  },
+  "GGGSSSSG_hl40": {
+    "base": "GGGSSSSG",
+    "max_hl": 40,
+    "complete_for_max_hl": false,
+    "max_depth_attained": 10,
+    "deepest_witness": {
+      "seed": "15515590904096218867283327275870269030808440551",
+      "start_width": 47,
+      "end_width": 51,
+      "depth": 10,
+      "schedule": "GGGSSSSGSS",
+      "earlier_F_steps": []
+    },
+    "counts_by_depth": {
+      "8": 1,
+      "9": 1,
+      "10": 1
+    },
+    "deepest_schedules": [
+      "GGGSSSSGSS"
+    ],
+    "capped_count": 2,
+    "elapsed_s": 34.1
+  },
+  "GGGSSSSG_hl55": {
+    "base": "GGGSSSSG",
+    "max_hl": 55,
+    "complete_for_max_hl": false,
+    "max_depth_attained": 9,
+    "deepest_witness": {
+      "seed": "31125571717190576456985458964456408070717442002",
+      "start_width": 47,
+      "end_width": 51,
+      "depth": 9,
+      "schedule": "GGGSSSSGS",
+      "earlier_F_steps": []
+    },
+    "counts_by_depth": {
+      "8": 1,
+      "9": 1
+    },
+    "deepest_schedules": [
+      "GGGSSSSGS"
+    ],
+    "capped_count": 1,
+    "elapsed_s": 89.25
+  },
+  "GGGSSSSG_hl80": {
+    "base": "GGGSSSSG",
+    "max_hl": 80,
+    "complete_for_max_hl": false,
+    "max_depth_attained": 8,
+    "deepest_witness": null,
+    "counts_by_depth": {
+      "8": 1
+    },
+    "deepest_schedules": [
+      "GGGSSSSG"
+    ],
+    "capped_count": 1,
+    "elapsed_s": 38.27
+  }
+}

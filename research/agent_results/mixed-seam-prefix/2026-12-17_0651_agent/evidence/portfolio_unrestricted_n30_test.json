@@ -1,0 +1,114 @@
+[
+  {
+    "file": "T24_unrestricted_canon_n30_tsh1_alast3.smt2",
+    "seed": 1,
+    "phase": "caching",
+    "restart": "ema",
+    "status": "unknown",
+    "sec": 155.03
+  },
+  {
+    "file": "T24_unrestricted_canon_n30_tsh1_alast3.smt2",
+    "seed": 2,
+    "phase": "caching",
+    "restart": "luby",
+    "status": "unknown",
+    "sec": 160.56
+  },
+  {
+    "file": "T24_unrestricted_canon_n30_tsh1_alast3.smt2",
+    "seed": 3,
+    "phase": "random",
+    "restart": "ema",
+    "status": "unknown",
+    "sec": 129.19
+  },
+  {
+    "file": "T24_unrestricted_canon_n30_tsh1_alast3.smt2",
+    "seed": 4,
+    "phase": "always_false",
+    "restart": "luby",
+    "status": "unknown",
+    "sec": 115.4
+  },
+  {
+    "file": "T24_unrestricted_canon_n30_tsh1_alast3.smt2",
+    "seed": 5,
+    "phase": "basic_caching",
+    "restart": "geometric",
+    "status": "unknown",
+    "sec": 120.69
+  },
+  {
+    "file": "T24_unrestricted_canon_n30_tsh1_alast3.smt2",
+    "seed": 6,
+    "phase": "always_true",
+    "restart": "ema",
+    "status": "unknown",
+    "sec": 121.02
+  },
+  {
+    "file": "T24_unrestricted_canon_n30_tsh1_alast3.smt2",
+    "seed": 7,
+    "phase": "caching",
+    "restart": "geometric",
+    "status": "unknown",
+    "sec": 127.44
+  },
+  {
+    "file": "T24_unrestricted_canon_n30_tsh1_alast3.smt2",
+    "seed": 11,
+    "phase": "random",
+    "restart": "luby",
+    "status": "unknown",
+    "sec": 112.53
+  },
+  {
+    "file": "T24_unrestricted_canon_n30_tsh1_alast3.smt2",
+    "seed": 17,
+    "phase": "caching",
+    "restart": "ema",
+    "status": "unknown",
+    "sec": 105.42
+  },
+  {
+    "file": "T24_unrestricted_canon_n30_tsh1_alast3.smt2",
+    "seed": 23,
+    "phase": "basic_caching",
+    "restart": "luby",
+    "status": "unknown",
+    "sec": 106.69
+  },
+  {
+    "file": "T24_unrestricted_canon_n30_tsh0_alast7.smt2",
+    "seed": 1,
+    "phase": "caching",
+    "restart": "ema",
+    "status": "unknown",
+    "sec": 133.33
+  },
+  {
+    "file": "T24_unrestricted_canon_n30_tsh0_alast7.smt2",
+    "seed": 2,
+    "phase": "caching",
+    "restart": "luby",
+    "status": "unknown",
+    "sec": 138.08
+  },
+  {
+    "file": "T24_unrestricted_canon_n30_tsh0_alast7.smt2",
+    "seed": 3,
+    "phase": "random",
+    "restart": "ema",
+    "status": "unknown",
+    "sec": 126.1
+  },
+  {
+    "file": "T24_unrestricted_canon_n30_tsh0_alast7.smt2",
+    "seed": 4,
+    "phase": "always_false",
+    "restart": "luby",
+    "status": "unknown",
+    "sec": 127.94
+  }
+]

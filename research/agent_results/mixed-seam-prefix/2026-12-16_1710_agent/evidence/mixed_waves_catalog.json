@@ -1,0 +1,227 @@
+[
+  {
+    "w": 1,
+    "period_frames": 4,
+    "self_complementary": true,
+    "tile_len": 4,
+    "min_return_frames": 4,
+    "C0": [
+      0
+    ],
+    "orbit": [
+      [
+        0
+      ],
+      [
+        6
+      ],
+      [
+        18
+      ],
+      [
+        12
+      ]
+    ]
+  },
+  {
+    "w": 2,
+    "period_frames": 2,
+    "self_complementary": true,
+    "tile_len": 6,
+    "min_return_frames": 6,
+    "C0": [
+      1,
+      1
+    ],
+    "orbit": [
+      [
+        1,
+        1
+      ],
+      [
+        17,
+        17
+      ]
+    ]
+  },
+  {
+    "w": 2,
+    "period_frames": 1,
+    "self_complementary": false,
+    "tile_len": 6,
+    "min_return_frames": 6,
+    "C0": [
+      3,
+      3
+    ],
+    "orbit": [
+      [
+        3,
+        3
+      ]
+    ]
+  },
+  {
+    "w": 2,
+    "period_frames": 1,
+    "self_complementary": false,
+    "tile_len": 6,
+    "min_return_frames": 6,
+    "C0": [
+      15,
+      15
+    ],
+    "orbit": [
+      [
+        15,
+        15
+      ]
+    ]
+  },
+  {
+    "w": 3,
+    "period_frames": 12,
+    "self_complementary": true,
+    "tile_len": 8,
+    "min_return_frames": 24,
+    "C0": [
+      0,
+      14,
+      0
+    ],
+    "orbit": [
+      [
+        0,
+        14,
+        0
+      ],
+      [
+        5,
+        8,
+        5
+      ],
+      [
+        1,
+        14,
+        1
+      ],
+      [
+        13,
+        16,
+        13
+      ],
+      [
+        2,
+        14,
+        2
+      ],
+      [
+        1,
+        6,
+        1
+      ],
+      [
+        18,
+        4,
+        18
+      ],
+      [
+        13,
+        10,
+        13
+      ],
+      [
+        17,
+        4,
+        17
+      ],
+      [
+        5,
+        2,
+        5
+      ],
+      [
+        16,
+        4,
+        16
+      ],
+      [
+        17,
+        12,
+        17
+      ]
+    ]
+  },
+  {
+    "w": 5,
+    "period_frames": 8,
+    "self_complementary": true,
+    "tile_len": 12,
+    "min_return_frames": 24,
+    "C0": [
+      0,
+      13,
+      8,
+      13,
+      0
+    ],
+    "orbit": [
+      [
+        0,
+        13,
+        8,
+        13,
+        0
+      ],
+      [
+        3,
+        13,
+        0,
+        13,
+        3
+      ],
+      [
+        5,
+        10,
+        14,
+        10,
+        5
+      ],
+      [
+        11,
+        14,
+        12,
+        14,
+        11
+      ],
+      [
+        18,
+        5,
+        10,
+        5,
+        18
+      ],
+      [
+        15,
+        5,
+        18,
+        5,
+        15
+      ],
+      [
+        13,
+        8,
+        4,
+        8,
+        13
+      ],
+      [
+        7,
+        4,
+        6,
+        4,
+        7
+      ]
+    ]
+  }
+]

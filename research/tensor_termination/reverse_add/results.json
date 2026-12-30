@@ -1,0 +1,1573 @@
+{
+  "binary": {
+    "base": 2,
+    "blocks_checked": 128,
+    "prefix": [
+      "10110",
+      "100011",
+      "1010100",
+      "1101001"
+    ],
+    "seed": 22
+  },
+  "census": [
+    {
+      "base": 2,
+      "inputs": 31,
+      "overflow": 22,
+      "overflow_pal": 3,
+      "same": 9,
+      "same_pal": 8
+    },
+    {
+      "base": 3,
+      "inputs": 242,
+      "overflow": 153,
+      "overflow_pal": 10,
+      "same": 89,
+      "same_pal": 64
+    },
+    {
+      "base": 4,
+      "inputs": 1023,
+      "overflow": 632,
+      "overflow_pal": 16,
+      "same": 391,
+      "same_pal": 199
+    },
+    {
+      "base": 5,
+      "inputs": 3124,
+      "overflow": 1850,
+      "overflow_pal": 46,
+      "same": 1274,
+      "same_pal": 642
+    },
+    {
+      "base": 6,
+      "inputs": 7775,
+      "overflow": 4518,
+      "overflow_pal": 48,
+      "same": 3257,
+      "same_pal": 1322
+    },
+    {
+      "base": 7,
+      "inputs": 16806,
+      "overflow": 9555,
+      "overflow_pal": 106,
+      "same": 7251,
+      "same_pal": 3048
+    },
+    {
+      "base": 8,
+      "inputs": 20000,
+      "overflow": 8119,
+      "overflow_pal": 75,
+      "same": 11881,
+      "same_pal": 4307
+    },
+    {
+      "base": 9,
+      "inputs": 20000,
+      "overflow": 6612,
+      "overflow_pal": 95,
+      "same": 13388,
+      "same_pal": 5428
+    },
+    {
+      "base": 10,
+      "inputs": 20000,
+      "overflow": 6950,
+      "overflow_pal": 88,
+      "same": 13050,
+      "same_pal": 5225
+    },
+    {
+      "base": 11,
+      "inputs": 20000,
+      "overflow": 8493,
+      "overflow_pal": 118,
+      "same": 11507,
+      "same_pal": 6333
+    },
+    {
+      "base": 12,
+      "inputs": 20000,
+      "overflow": 10440,
+      "overflow_pal": 125,
+      "same": 9560,
+      "same_pal": 5600
+    }
+  ],
+  "decimal_196": {
+    "cap": 2115,
+    "end_outer_sums": [
+      12,
+      11,
+      9,
+      2
+    ],
+    "end_width": 882,
+    "prefix": [
+      {
+        "mismatched_output_pairs": 1,
+        "n": 196,
+        "next": 887,
+        "outgoing": [
+          0,
+          1,
+          0
+        ],
+        "step": 0,
+        "sums": [
+          7,
+          18,
+          7
+        ]
+      },
+      {
+        "mismatched_output_pairs": 2,
+        "n": 887,
+        "next": 1675,
+        "outgoing": [
+          1,
+          1,
+          1
+        ],
+        "step": 1,
+        "sums": [
+          15,
+          16,
+          15
+        ]
+      },
+      {
+        "mismatched_output_pairs": 2,
+        "n": 1675,
+        "next": 7436,
+        "outgoing": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "step": 2,
+        "sums": [
+          6,
+          13,
+          13,
+          6
+        ]
+      },
+      {
+        "mismatched_output_pairs": 2,
+        "n": 7436,
+        "next": 13783,
+        "outgoing": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "step": 3,
+        "sums": [
+          13,
+          7,
+          7,
+          13
+        ]
+      },
+      {
+        "mismatched_output_pairs": 2,
+        "n": 13783,
+        "next": 52514,
+        "outgoing": [
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "step": 4,
+        "sums": [
+          4,
+          11,
+          14,
+          11,
+          4
+        ]
+      },
+      {
+        "mismatched_output_pairs": 1,
+        "n": 52514,
+        "next": 94039,
+        "outgoing": [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "step": 5,
+        "sums": [
+          9,
+          3,
+          10,
+          3,
+          9
+        ]
+      },
+      {
+        "mismatched_output_pairs": 2,
+        "n": 94039,
+        "next": 187088,
+        "outgoing": [
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "step": 6,
+        "sums": [
+          18,
+          7,
+          0,
+          7,
+          18
+        ]
+      },
+      {
+        "mismatched_output_pairs": 3,
+        "n": 187088,
+        "next": 1067869,
+        "outgoing": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        "step": 7,
+        "sums": [
+          9,
+          16,
+          7,
+          7,
+          16,
+          9
+        ]
+      },
+      {
+        "mismatched_output_pairs": 3,
+        "n": 1067869,
+        "next": 10755470,
+        "outgoing": [
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "step": 8,
+        "sums": [
+          10,
+          6,
+          14,
+          14,
+          14,
+          6,
+          10
+        ]
+      },
+      {
+        "mismatched_output_pairs": 2,
+        "n": 10755470,
+        "next": 18211171,
+        "outgoing": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "step": 9,
+        "sums": [
+          1,
+          7,
+          11,
+          10,
+          10,
+          11,
+          7,
+          1
+        ]
+      },
+      {
+        "mismatched_output_pairs": 2,
+        "n": 18211171,
+        "next": 35322452,
+        "outgoing": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "step": 10,
+        "sums": [
+          2,
+          15,
+          3,
+          2,
+          2,
+          3,
+          15,
+          2
+        ]
+      },
+      {
+        "mismatched_output_pairs": 2,
+        "n": 35322452,
+        "next": 60744805,
+        "outgoing": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "step": 11,
+        "sums": [
+          5,
+          10,
+          7,
+          4,
+          4,
+          7,
+          10,
+          5
+        ]
+      }
+    ],
+    "ranges": {
+      "overflow": {
+        "carry_count": [
+          2,
+          504
+        ],
+        "mismatched_pairs": [
+          2,
+          400
+        ]
+      },
+      "same": {
+        "carry_count": [
+          1,
+          492
+        ],
+        "mismatched_pairs": [
+          1,
+          244
+        ]
+      }
+    },
+    "seed": 196,
+    "status": "unresolved",
+    "steps_by_width": {
+      "overflow": 879,
+      "same": 1236
+    }
+  },
+  "decimal_controls": [
+    {
+      "first_hit": 0,
+      "palindrome": 1,
+      "seed": 1
+    },
+    {
+      "first_hit": 2,
+      "palindrome": 121,
+      "seed": 19
+    },
+    {
+      "first_hit": 1,
+      "palindrome": 121,
+      "seed": 29
+    },
+    {
+      "first_hit": 24,
+      "palindrome": 8813200023188,
+      "seed": 89
+    },
+    {
+      "first_hit": 3,
+      "palindrome": 2992,
+      "seed": 194
+    },
+    {
+      "first_hit": 293,
+      "palindrome": 880226615529888473330265269768646444333433887733883465996765424854458424567699564388337788334333444646867962562033374888925516622088,
+      "seed": 1000206827388999999095750
+    }
+  ],
+  "extra_censuses": [
+    {
+      "base": 2,
+      "inputs": 65535,
+      "overflow": 49024,
+      "overflow_pal": 170,
+      "same": 16511,
+      "same_pal": 4373
+    },
+    {
+      "base": 3,
+      "inputs": 19682,
+      "overflow": 13041,
+      "overflow_pal": 46,
+      "same": 6641,
+      "same_pal": 2332
+    },
+    {
+      "base": 13,
+      "inputs": 2196,
+      "overflow": 1170,
+      "overflow_pal": 34,
+      "same": 1026,
+      "same_pal": 630
+    },
+    {
+      "base": 14,
+      "inputs": 2743,
+      "overflow": 1463,
+      "overflow_pal": 24,
+      "same": 1280,
+      "same_pal": 734
+    },
+    {
+      "base": 15,
+      "inputs": 3374,
+      "overflow": 1785,
+      "overflow_pal": 40,
+      "same": 1589,
+      "same_pal": 952
+    },
+    {
+      "base": 16,
+      "inputs": 4095,
+      "overflow": 2168,
+      "overflow_pal": 28,
+      "same": 1927,
+      "same_pal": 1087
+    }
+  ],
+  "ranks": [
+    {
+      "base": 2,
+      "basis": [
+        "I",
+        "S",
+        "CD",
+        "E",
+        "AF",
+        "B"
+      ],
+      "determinant": 2,
+      "prefixes": {
+        "AF": [
+          1,
+          2,
+          1,
+          0
+        ],
+        "B": [
+          1,
+          2,
+          1,
+          0,
+          1
+        ],
+        "CD": [
+          1,
+          2
+        ],
+        "E": [
+          1,
+          2,
+          1
+        ],
+        "I": [],
+        "S": [
+          1,
+          0
+        ],
+        "SB": [
+          1
+        ],
+        "X": [
+          0
+        ]
+      },
+      "product_states": 8,
+      "rows": {
+        "AF": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "B": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "CD": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "E": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "I": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "S": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "SB": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "X": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "suffixes": [
+        [
+          -1
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "base": 3,
+      "basis": [
+        "I",
+        "S",
+        "G"
+      ],
+      "determinant": -2,
+      "prefixes": {
+        "G": [
+          4
+        ],
+        "I": [],
+        "S": [
+          1
+        ],
+        "X": [
+          0
+        ]
+      },
+      "product_states": 5,
+      "rows": {
+        "G": [
+          1,
+          0,
+          1
+        ],
+        "I": [
+          0,
+          1,
+          1
+        ],
+        "S": [
+          1,
+          1,
+          0
+        ],
+        "X": [
+          0,
+          0,
+          0
+        ]
+      },
+      "suffixes": [
+        [
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          4,
+          -1
+        ]
+      ]
+    },
+    {
+      "base": 4,
+      "basis": [
+        "I",
+        "S",
+        "G"
+      ],
+      "determinant": -2,
+      "prefixes": {
+        "G": [
+          5
+        ],
+        "I": [],
+        "S": [
+          1
+        ],
+        "X": [
+          0
+        ]
+      },
+      "product_states": 5,
+      "rows": {
+        "G": [
+          1,
+          0,
+          1
+        ],
+        "I": [
+          0,
+          1,
+          1
+        ],
+        "S": [
+          1,
+          1,
+          0
+        ],
+        "X": [
+          0,
+          0,
+          0
+        ]
+      },
+      "suffixes": [
+        [
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          5,
+          -1
+        ]
+      ]
+    },
+    {
+      "base": 5,
+      "basis": [
+        "I",
+        "S",
+        "G"
+      ],
+      "determinant": -2,
+      "prefixes": {
+        "G": [
+          6
+        ],
+        "I": [],
+        "S": [
+          1
+        ],
+        "X": [
+          0
+        ]
+      },
+      "product_states": 5,
+      "rows": {
+        "G": [
+          1,
+          0,
+          1
+        ],
+        "I": [
+          0,
+          1,
+          1
+        ],
+        "S": [
+          1,
+          1,
+          0
+        ],
+        "X": [
+          0,
+          0,
+          0
+        ]
+      },
+      "suffixes": [
+        [
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          6,
+          -1
+        ]
+      ]
+    },
+    {
+      "base": 6,
+      "basis": [
+        "I",
+        "S",
+        "G"
+      ],
+      "determinant": -2,
+      "prefixes": {
+        "G": [
+          7
+        ],
+        "I": [],
+        "S": [
+          1
+        ],
+        "X": [
+          0
+        ]
+      },
+      "product_states": 5,
+      "rows": {
+        "G": [
+          1,
+          0,
+          1
+        ],
+        "I": [
+          0,
+          1,
+          1
+        ],
+        "S": [
+          1,
+          1,
+          0
+        ],
+        "X": [
+          0,
+          0,
+          0
+        ]
+      },
+      "suffixes": [
+        [
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          7,
+          -1
+        ]
+      ]
+    },
+    {
+      "base": 7,
+      "basis": [
+        "I",
+        "S",
+        "G"
+      ],
+      "determinant": -2,
+      "prefixes": {
+        "G": [
+          8
+        ],
+        "I": [],
+        "S": [
+          1
+        ],
+        "X": [
+          0
+        ]
+      },
+      "product_states": 5,
+      "rows": {
+        "G": [
+          1,
+          0,
+          1
+        ],
+        "I": [
+          0,
+          1,
+          1
+        ],
+        "S": [
+          1,
+          1,
+          0
+        ],
+        "X": [
+          0,
+          0,
+          0
+        ]
+      },
+      "suffixes": [
+        [
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          8,
+          -1
+        ]
+      ]
+    },
+    {
+      "base": 8,
+      "basis": [
+        "I",
+        "S",
+        "G"
+      ],
+      "determinant": -2,
+      "prefixes": {
+        "G": [
+          9
+        ],
+        "I": [],
+        "S": [
+          1
+        ],
+        "X": [
+          0
+        ]
+      },
+      "product_states": 5,
+      "rows": {
+        "G": [
+          1,
+          0,
+          1
+        ],
+        "I": [
+          0,
+          1,
+          1
+        ],
+        "S": [
+          1,
+          1,
+          0
+        ],
+        "X": [
+          0,
+          0,
+          0
+        ]
+      },
+      "suffixes": [
+        [
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          9,
+          -1
+        ]
+      ]
+    },
+    {
+      "base": 9,
+      "basis": [
+        "I",
+        "S",
+        "G"
+      ],
+      "determinant": -2,
+      "prefixes": {
+        "G": [
+          10
+        ],
+        "I": [],
+        "S": [
+          1
+        ],
+        "X": [
+          0
+        ]
+      },
+      "product_states": 5,
+      "rows": {
+        "G": [
+          1,
+          0,
+          1
+        ],
+        "I": [
+          0,
+          1,
+          1
+        ],
+        "S": [
+          1,
+          1,
+          0
+        ],
+        "X": [
+          0,
+          0,
+          0
+        ]
+      },
+      "suffixes": [
+        [
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          10,
+          -1
+        ]
+      ]
+    },
+    {
+      "base": 10,
+      "basis": [
+        "I",
+        "S",
+        "G"
+      ],
+      "determinant": -2,
+      "prefixes": {
+        "G": [
+          11
+        ],
+        "I": [],
+        "S": [
+          1
+        ],
+        "X": [
+          0
+        ]
+      },
+      "product_states": 5,
+      "rows": {
+        "G": [
+          1,
+          0,
+          1
+        ],
+        "I": [
+          0,
+          1,
+          1
+        ],
+        "S": [
+          1,
+          1,
+          0
+        ],
+        "X": [
+          0,
+          0,
+          0
+        ]
+      },
+      "suffixes": [
+        [
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          11,
+          -1
+        ]
+      ]
+    },
+    {
+      "base": 11,
+      "basis": [
+        "I",
+        "S",
+        "G"
+      ],
+      "determinant": -2,
+      "prefixes": {
+        "G": [
+          12
+        ],
+        "I": [],
+        "S": [
+          1
+        ],
+        "X": [
+          0
+        ]
+      },
+      "product_states": 5,
+      "rows": {
+        "G": [
+          1,
+          0,
+          1
+        ],
+        "I": [
+          0,
+          1,
+          1
+        ],
+        "S": [
+          1,
+          1,
+          0
+        ],
+        "X": [
+          0,
+          0,
+          0
+        ]
+      },
+      "suffixes": [
+        [
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          12,
+          -1
+        ]
+      ]
+    },
+    {
+      "base": 12,
+      "basis": [
+        "I",
+        "S",
+        "G"
+      ],
+      "determinant": -2,
+      "prefixes": {
+        "G": [
+          13
+        ],
+        "I": [],
+        "S": [
+          1
+        ],
+        "X": [
+          0
+        ]
+      },
+      "product_states": 5,
+      "rows": {
+        "G": [
+          1,
+          0,
+          1
+        ],
+        "I": [
+          0,
+          1,
+          1
+        ],
+        "S": [
+          1,
+          1,
+          0
+        ],
+        "X": [
+          0,
+          0,
+          0
+        ]
+      },
+      "suffixes": [
+        [
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          13,
+          -1
+        ]
+      ]
+    },
+    {
+      "base": 13,
+      "basis": [
+        "I",
+        "S",
+        "G"
+      ],
+      "determinant": -2,
+      "prefixes": {
+        "G": [
+          14
+        ],
+        "I": [],
+        "S": [
+          1
+        ],
+        "X": [
+          0
+        ]
+      },
+      "product_states": 5,
+      "rows": {
+        "G": [
+          1,
+          0,
+          1
+        ],
+        "I": [
+          0,
+          1,
+          1
+        ],
+        "S": [
+          1,
+          1,
+          0
+        ],
+        "X": [
+          0,
+          0,
+          0
+        ]
+      },
+      "suffixes": [
+        [
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          14,
+          -1
+        ]
+      ]
+    },
+    {
+      "base": 14,
+      "basis": [
+        "I",
+        "S",
+        "G"
+      ],
+      "determinant": -2,
+      "prefixes": {
+        "G": [
+          15
+        ],
+        "I": [],
+        "S": [
+          1
+        ],
+        "X": [
+          0
+        ]
+      },
+      "product_states": 5,
+      "rows": {
+        "G": [
+          1,
+          0,
+          1
+        ],
+        "I": [
+          0,
+          1,
+          1
+        ],
+        "S": [
+          1,
+          1,
+          0
+        ],
+        "X": [
+          0,
+          0,
+          0
+        ]
+      },
+      "suffixes": [
+        [
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          15,
+          -1
+        ]
+      ]
+    },
+    {
+      "base": 15,
+      "basis": [
+        "I",
+        "S",
+        "G"
+      ],
+      "determinant": -2,
+      "prefixes": {
+        "G": [
+          16
+        ],
+        "I": [],
+        "S": [
+          1
+        ],
+        "X": [
+          0
+        ]
+      },
+      "product_states": 5,
+      "rows": {
+        "G": [
+          1,
+          0,
+          1
+        ],
+        "I": [
+          0,
+          1,
+          1
+        ],
+        "S": [
+          1,
+          1,
+          0
+        ],
+        "X": [
+          0,
+          0,
+          0
+        ]
+      },
+      "suffixes": [
+        [
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          16,
+          -1
+        ]
+      ]
+    },
+    {
+      "base": 16,
+      "basis": [
+        "I",
+        "S",
+        "G"
+      ],
+      "determinant": -2,
+      "prefixes": {
+        "G": [
+          17
+        ],
+        "I": [],
+        "S": [
+          1
+        ],
+        "X": [
+          0
+        ]
+      },
+      "product_states": 5,
+      "rows": {
+        "G": [
+          1,
+          0,
+          1
+        ],
+        "I": [
+          0,
+          1,
+          1
+        ],
+        "S": [
+          1,
+          1,
+          0
+        ],
+        "X": [
+          0,
+          0,
+          0
+        ]
+      },
+      "suffixes": [
+        [
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          17,
+          -1
+        ]
+      ]
+    }
+  ],
+  "scans": [
+    {
+      "base": 2,
+      "cap": 300,
+      "first_no_hit_by_cap": 22,
+      "hit": 1953,
+      "initial": 109,
+      "limit": 3000,
+      "max_observed_delay": 46,
+      "no_hit_by_cap": 1047
+    },
+    {
+      "base": 3,
+      "cap": 300,
+      "first_no_hit_by_cap": 103,
+      "hit": 2747,
+      "initial": 116,
+      "limit": 3000,
+      "max_observed_delay": 20,
+      "no_hit_by_cap": 253
+    },
+    {
+      "base": 4,
+      "cap": 300,
+      "first_no_hit_by_cap": 290,
+      "hit": 2637,
+      "initial": 109,
+      "limit": 3000,
+      "max_observed_delay": 29,
+      "no_hit_by_cap": 363
+    },
+    {
+      "base": 5,
+      "cap": 300,
+      "first_no_hit_by_cap": 708,
+      "hit": 2877,
+      "initial": 143,
+      "limit": 3000,
+      "max_observed_delay": 28,
+      "no_hit_by_cap": 123
+    },
+    {
+      "base": 6,
+      "cap": 300,
+      "first_no_hit_by_cap": 1079,
+      "hit": 2943,
+      "initial": 118,
+      "limit": 3000,
+      "max_observed_delay": 46,
+      "no_hit_by_cap": 57
+    },
+    {
+      "base": 7,
+      "cap": 300,
+      "first_no_hit_by_cap": 2656,
+      "hit": 2995,
+      "initial": 109,
+      "limit": 3000,
+      "max_observed_delay": 43,
+      "no_hit_by_cap": 5
+    },
+    {
+      "base": 8,
+      "cap": 300,
+      "first_no_hit_by_cap": 1021,
+      "hit": 2997,
+      "initial": 109,
+      "limit": 3000,
+      "max_observed_delay": 19,
+      "no_hit_by_cap": 3
+    },
+    {
+      "base": 9,
+      "cap": 300,
+      "first_no_hit_by_cap": 593,
+      "hit": 2939,
+      "initial": 116,
+      "limit": 3000,
+      "max_observed_delay": 14,
+      "no_hit_by_cap": 61
+    },
+    {
+      "base": 10,
+      "cap": 300,
+      "first_no_hit_by_cap": 196,
+      "hit": 2961,
+      "initial": 128,
+      "limit": 3000,
+      "max_observed_delay": 24,
+      "no_hit_by_cap": 39
+    },
+    {
+      "base": 11,
+      "cap": 300,
+      "first_no_hit_by_cap": 1011,
+      "hit": 2987,
+      "initial": 144,
+      "limit": 3000,
+      "max_observed_delay": 16,
+      "no_hit_by_cap": 13
+    },
+    {
+      "base": 12,
+      "cap": 300,
+      "first_no_hit_by_cap": 237,
+      "hit": 2964,
+      "initial": 163,
+      "limit": 3000,
+      "max_observed_delay": 19,
+      "no_hit_by_cap": 36
+    },
+    {
+      "base": 13,
+      "cap": 300,
+      "first_no_hit_by_cap": 2701,
+      "hit": 2998,
+      "initial": 185,
+      "limit": 3000,
+      "max_observed_delay": 30,
+      "no_hit_by_cap": 2
+    },
+    {
+      "base": 14,
+      "cap": 300,
+      "first_no_hit_by_cap": 361,
+      "hit": 2985,
+      "initial": 210,
+      "limit": 3000,
+      "max_observed_delay": 30,
+      "no_hit_by_cap": 15
+    },
+    {
+      "base": 15,
+      "cap": 300,
+      "first_no_hit_by_cap": 447,
+      "hit": 2988,
+      "initial": 213,
+      "limit": 3000,
+      "max_observed_delay": 19,
+      "no_hit_by_cap": 12
+    },
+    {
+      "base": 16,
+      "cap": 300,
+      "first_no_hit_by_cap": 413,
+      "hit": 2958,
+      "initial": 201,
+      "limit": 3000,
+      "max_observed_delay": 27,
+      "no_hit_by_cap": 42
+    }
+  ],
+  "totals": {
+    "inputs": 129001,
+    "overflow": 57344,
+    "overflow_pal": 730,
+    "same": 71657,
+    "same_pal": 32176
+  }
+}

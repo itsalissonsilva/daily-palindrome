@@ -1,0 +1,56 @@
+{
+  "P196_RESULTS.md": {
+    "url": "https://raw.githubusercontent.com/taco-jpg/p196-algorithm/main/RESULTS.md",
+    "bytes": 272004,
+    "sha256": "31ffe7eb4d58b7c1892b4b830e66c7f3ae0c38e71ab5d41cdf88f3ad50959259",
+    "status": "ok"
+  },
+  "P196_OPEN_PROBLEMS.md": {
+    "url": "https://raw.githubusercontent.com/taco-jpg/p196-algorithm/main/OPEN_PROBLEMS.md",
+    "bytes": 4271,
+    "sha256": "3404aa0af4a5d7819474beb35f99c4c6a67c739b7c0152258fd5fa0f16fcaa09",
+    "status": "ok"
+  },
+  "Cycle112_k8.lean": {
+    "url": "https://raw.githubusercontent.com/taco-jpg/p196-algorithm/main/lean/P196/Agent117RemainingCycles/Cycle112_k8.lean",
+    "bytes": 39913,
+    "sha256": "cb096a28462e250a125251e9e80b887c2f9573f12a6c6372c01c9b521477771f",
+    "status": "ok"
+  },
+  "prefix4_status.csv": {
+    "url": "https://raw.githubusercontent.com/taco-jpg/p196-algorithm/main/calculation/prefix4_status.csv",
+    "bytes": 379356,
+    "sha256": "baa28c3031d0a35a128872affaef8fdf0b0ddaca8ded54c0d5834b7c01928110",
+    "status": "ok"
+  },
+  "Ando_paper.tex": {
+    "url": "https://raw.githubusercontent.com/nkc-daiki/196-carry-asymmetry/main/paper.tex",
+    "bytes": 40856,
+    "sha256": "0cf84b57448e1b3e2ed1f7af54cca07690ddb95d848b94d5d4b456a6a108e2f5",
+    "status": "ok"
+  },
+  "p196_commit.json": {
+    "url": "https://api.github.com/repos/taco-jpg/p196-algorithm/commits/main",
+    "bytes": 268945,
+    "sha256": "4fd001c569c8c3a679a22be4bc090efccd286e09486b7400ab02867c6ce89bf3",
+    "status": "ok"
+  },
+  "ando_commit.json": {
+    "url": "https://api.github.com/repos/nkc-daiki/196-carry-asymmetry/commits/main",
+    "bytes": 101449,
+    "sha256": "d64cc12f19879ae3556fd2ee7ceabd3d0ef1b820b3c4a7aae71ab1b0704303ab",
+    "status": "ok"
+  },
+  "p196_cycles_dir.json": {
+    "url": "https://api.github.com/repos/taco-jpg/p196-algorithm/contents/lean/P196/Agent117RemainingCycles",
+    "bytes": 16387,
+    "sha256": "cfc3801e374d1a40d215655d719f519cdb0d5515618ee5b839d89db27b8f0627",
+    "status": "ok"
+  },
+  "p196_lean_dir.json": {
+    "url": "https://api.github.com/repos/taco-jpg/p196-algorithm/contents/lean/P196",
+    "bytes": 134350,
+    "sha256": "281e01230716075df23a1b18ded3ba7a6e294930f559b5777de15e1387c458fd",
+    "status": "ok"
+  }
+}

@@ -1,0 +1,1265 @@
+[
+  {
+    "ext": 0,
+    "period": 20,
+    "T": 80,
+    "size": 10,
+    "phase": 0,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 15.09
+  },
+  {
+    "ext": 0,
+    "period": 20,
+    "T": 80,
+    "size": 1,
+    "phase": 0,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 2.31
+  },
+  {
+    "ext": 0,
+    "period": 20,
+    "T": 80,
+    "size": 2,
+    "phase": 0,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 3.41
+  },
+  {
+    "ext": 0,
+    "period": 20,
+    "T": 80,
+    "size": 3,
+    "phase": 0,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 2.76
+  },
+  {
+    "ext": 0,
+    "period": 20,
+    "T": 80,
+    "size": 4,
+    "phase": 0,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 6.49
+  },
+  {
+    "ext": 0,
+    "period": 20,
+    "T": 80,
+    "size": 5,
+    "phase": 0,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 4.82
+  },
+  {
+    "ext": 0,
+    "period": 20,
+    "T": 80,
+    "size": 6,
+    "phase": 0,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 10.33
+  },
+  {
+    "ext": 0,
+    "period": 20,
+    "T": 80,
+    "size": 7,
+    "phase": 0,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 8.67
+  },
+  {
+    "ext": 0,
+    "period": 20,
+    "T": 80,
+    "size": 8,
+    "phase": 0,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 12.37
+  },
+  {
+    "ext": 0,
+    "period": 20,
+    "T": 80,
+    "size": 9,
+    "phase": 0,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 7.64
+  },
+  {
+    "ext": 0,
+    "period": 20,
+    "T": 80,
+    "size": 11,
+    "phase": 0,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 12.01
+  },
+  {
+    "ext": 0,
+    "period": 20,
+    "T": 80,
+    "size": 12,
+    "phase": 0,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 24.22
+  },
+  {
+    "ext": 0,
+    "period": 20,
+    "T": 80,
+    "size": 13,
+    "phase": 0,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 15.66
+  },
+  {
+    "ext": 0,
+    "period": 20,
+    "T": 80,
+    "size": 14,
+    "phase": 0,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 26.01
+  },
+  {
+    "ext": 0,
+    "period": 20,
+    "T": 80,
+    "size": 15,
+    "phase": 0,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 45.77
+  },
+  {
+    "ext": 0,
+    "period": 20,
+    "T": 80,
+    "size": 16,
+    "phase": 0,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 100.55
+  },
+  {
+    "ext": 0,
+    "period": 20,
+    "T": 80,
+    "size": 17,
+    "phase": 0,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 94.04
+  },
+  {
+    "ext": 0,
+    "period": 20,
+    "T": 80,
+    "size": 18,
+    "phase": 0,
+    "repeat": 1,
+    "status": "unknown",
+    "sec": 123.49,
+    "reason": "timeout"
+  },
+  {
+    "ext": 0,
+    "period": 20,
+    "T": 80,
+    "size": 19,
+    "phase": 0,
+    "repeat": 1,
+    "status": "unknown",
+    "sec": 123.24,
+    "reason": "timeout"
+  },
+  {
+    "ext": 0,
+    "period": 20,
+    "T": 80,
+    "size": 20,
+    "phase": 0,
+    "repeat": 1,
+    "status": "unknown",
+    "sec": 123.58,
+    "reason": "timeout"
+  },
+  {
+    "ext": 0,
+    "period": 20,
+    "T": 80,
+    "size": 10,
+    "phase": 1,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 10.27
+  },
+  {
+    "ext": 0,
+    "period": 20,
+    "T": 80,
+    "size": 1,
+    "phase": 1,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 2.0
+  },
+  {
+    "ext": 0,
+    "period": 20,
+    "T": 80,
+    "size": 2,
+    "phase": 1,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 1.8
+  },
+  {
+    "ext": 0,
+    "period": 20,
+    "T": 80,
+    "size": 3,
+    "phase": 1,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 2.79
+  },
+  {
+    "ext": 0,
+    "period": 20,
+    "T": 80,
+    "size": 4,
+    "phase": 1,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 3.15
+  },
+  {
+    "ext": 0,
+    "period": 20,
+    "T": 80,
+    "size": 5,
+    "phase": 1,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 5.57
+  },
+  {
+    "ext": 0,
+    "period": 20,
+    "T": 80,
+    "size": 6,
+    "phase": 1,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 4.94
+  },
+  {
+    "ext": 0,
+    "period": 20,
+    "T": 80,
+    "size": 7,
+    "phase": 1,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 6.52
+  },
+  {
+    "ext": 0,
+    "period": 20,
+    "T": 80,
+    "size": 8,
+    "phase": 1,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 5.81
+  },
+  {
+    "ext": 0,
+    "period": 20,
+    "T": 80,
+    "size": 9,
+    "phase": 1,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 6.99
+  },
+  {
+    "ext": 0,
+    "period": 20,
+    "T": 80,
+    "size": 11,
+    "phase": 1,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 11.93
+  },
+  {
+    "ext": 0,
+    "period": 20,
+    "T": 80,
+    "size": 12,
+    "phase": 1,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 10.48
+  },
+  {
+    "ext": 0,
+    "period": 20,
+    "T": 80,
+    "size": 13,
+    "phase": 1,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 18.71
+  },
+  {
+    "ext": 0,
+    "period": 20,
+    "T": 80,
+    "size": 14,
+    "phase": 1,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 28.48
+  },
+  {
+    "ext": 0,
+    "period": 20,
+    "T": 80,
+    "size": 15,
+    "phase": 1,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 39.19
+  },
+  {
+    "ext": 0,
+    "period": 20,
+    "T": 80,
+    "size": 16,
+    "phase": 1,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 41.18
+  },
+  {
+    "ext": 0,
+    "period": 20,
+    "T": 80,
+    "size": 17,
+    "phase": 1,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 55.67
+  },
+  {
+    "ext": 0,
+    "period": 20,
+    "T": 80,
+    "size": 18,
+    "phase": 1,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 86.29
+  },
+  {
+    "ext": 0,
+    "period": 20,
+    "T": 80,
+    "size": 19,
+    "phase": 1,
+    "repeat": 1,
+    "status": "unknown",
+    "sec": 123.43,
+    "reason": "timeout"
+  },
+  {
+    "ext": 0,
+    "period": 20,
+    "T": 80,
+    "size": 20,
+    "phase": 1,
+    "repeat": 1,
+    "status": "unknown",
+    "sec": 129.74,
+    "reason": "timeout"
+  },
+  {
+    "ext": 0,
+    "period": 20,
+    "T": 80,
+    "size": 21,
+    "phase": 1,
+    "repeat": 1,
+    "status": "unknown",
+    "sec": 124.72,
+    "reason": "timeout"
+  },
+  {
+    "ext": 1,
+    "period": 20,
+    "T": 80,
+    "size": 1,
+    "phase": 0,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 2.84
+  },
+  {
+    "ext": 1,
+    "period": 20,
+    "T": 80,
+    "size": 2,
+    "phase": 0,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 3.4
+  },
+  {
+    "ext": 1,
+    "period": 20,
+    "T": 80,
+    "size": 3,
+    "phase": 0,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 4.72
+  },
+  {
+    "ext": 1,
+    "period": 20,
+    "T": 80,
+    "size": 4,
+    "phase": 0,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 5.1
+  },
+  {
+    "ext": 1,
+    "period": 20,
+    "T": 80,
+    "size": 5,
+    "phase": 0,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 5.42
+  },
+  {
+    "ext": 1,
+    "period": 20,
+    "T": 80,
+    "size": 6,
+    "phase": 0,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 7.35
+  },
+  {
+    "ext": 1,
+    "period": 20,
+    "T": 80,
+    "size": 7,
+    "phase": 0,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 7.73
+  },
+  {
+    "ext": 1,
+    "period": 20,
+    "T": 80,
+    "size": 8,
+    "phase": 0,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 8.83
+  },
+  {
+    "ext": 1,
+    "period": 20,
+    "T": 80,
+    "size": 9,
+    "phase": 0,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 8.69
+  },
+  {
+    "ext": 1,
+    "period": 20,
+    "T": 80,
+    "size": 10,
+    "phase": 0,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 9.79
+  },
+  {
+    "ext": 1,
+    "period": 20,
+    "T": 80,
+    "size": 11,
+    "phase": 0,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 14.83
+  },
+  {
+    "ext": 1,
+    "period": 20,
+    "T": 80,
+    "size": 12,
+    "phase": 0,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 13.82
+  },
+  {
+    "ext": 1,
+    "period": 20,
+    "T": 80,
+    "size": 13,
+    "phase": 0,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 19.11
+  },
+  {
+    "ext": 1,
+    "period": 20,
+    "T": 80,
+    "size": 14,
+    "phase": 0,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 25.05
+  },
+  {
+    "ext": 1,
+    "period": 20,
+    "T": 80,
+    "size": 15,
+    "phase": 0,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 42.59
+  },
+  {
+    "ext": 1,
+    "period": 20,
+    "T": 80,
+    "size": 16,
+    "phase": 0,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 64.87
+  },
+  {
+    "ext": 1,
+    "period": 20,
+    "T": 80,
+    "size": 17,
+    "phase": 0,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 97.68
+  },
+  {
+    "ext": 1,
+    "period": 20,
+    "T": 80,
+    "size": 18,
+    "phase": 0,
+    "repeat": 1,
+    "status": "unknown",
+    "sec": 123.64,
+    "reason": "timeout"
+  },
+  {
+    "ext": 1,
+    "period": 20,
+    "T": 80,
+    "size": 19,
+    "phase": 0,
+    "repeat": 1,
+    "status": "unknown",
+    "sec": 126.08,
+    "reason": "timeout"
+  },
+  {
+    "ext": 1,
+    "period": 20,
+    "T": 80,
+    "size": 20,
+    "phase": 0,
+    "repeat": 1,
+    "status": "unknown",
+    "sec": 128.03,
+    "reason": "timeout"
+  },
+  {
+    "ext": 1,
+    "period": 20,
+    "T": 80,
+    "size": 1,
+    "phase": 1,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 2.56
+  },
+  {
+    "ext": 1,
+    "period": 20,
+    "T": 80,
+    "size": 2,
+    "phase": 1,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 2.59
+  },
+  {
+    "ext": 1,
+    "period": 20,
+    "T": 80,
+    "size": 3,
+    "phase": 1,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 4.39
+  },
+  {
+    "ext": 1,
+    "period": 20,
+    "T": 80,
+    "size": 4,
+    "phase": 1,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 3.56
+  },
+  {
+    "ext": 1,
+    "period": 20,
+    "T": 80,
+    "size": 5,
+    "phase": 1,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 4.66
+  },
+  {
+    "ext": 1,
+    "period": 20,
+    "T": 80,
+    "size": 6,
+    "phase": 1,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 6.07
+  },
+  {
+    "ext": 1,
+    "period": 20,
+    "T": 80,
+    "size": 7,
+    "phase": 1,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 8.77
+  },
+  {
+    "ext": 1,
+    "period": 20,
+    "T": 80,
+    "size": 8,
+    "phase": 1,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 6.51
+  },
+  {
+    "ext": 1,
+    "period": 20,
+    "T": 80,
+    "size": 9,
+    "phase": 1,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 9.84
+  },
+  {
+    "ext": 1,
+    "period": 20,
+    "T": 80,
+    "size": 10,
+    "phase": 1,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 8.2
+  },
+  {
+    "ext": 1,
+    "period": 20,
+    "T": 80,
+    "size": 11,
+    "phase": 1,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 12.1
+  },
+  {
+    "ext": 1,
+    "period": 20,
+    "T": 80,
+    "size": 12,
+    "phase": 1,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 13.44
+  },
+  {
+    "ext": 1,
+    "period": 20,
+    "T": 80,
+    "size": 13,
+    "phase": 1,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 18.77
+  },
+  {
+    "ext": 1,
+    "period": 20,
+    "T": 80,
+    "size": 14,
+    "phase": 1,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 28.23
+  },
+  {
+    "ext": 1,
+    "period": 20,
+    "T": 80,
+    "size": 15,
+    "phase": 1,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 33.58
+  },
+  {
+    "ext": 1,
+    "period": 20,
+    "T": 80,
+    "size": 16,
+    "phase": 1,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 42.71
+  },
+  {
+    "ext": 1,
+    "period": 20,
+    "T": 80,
+    "size": 17,
+    "phase": 1,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 74.08
+  },
+  {
+    "ext": 1,
+    "period": 20,
+    "T": 80,
+    "size": 18,
+    "phase": 1,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 78.56
+  },
+  {
+    "ext": 1,
+    "period": 20,
+    "T": 80,
+    "size": 19,
+    "phase": 1,
+    "repeat": 1,
+    "status": "unknown",
+    "sec": 124.29,
+    "reason": "timeout"
+  },
+  {
+    "ext": 1,
+    "period": 20,
+    "T": 80,
+    "size": 20,
+    "phase": 1,
+    "repeat": 1,
+    "status": "unknown",
+    "sec": 126.59,
+    "reason": "timeout"
+  },
+  {
+    "ext": 2,
+    "period": 48,
+    "T": 192,
+    "size": 10,
+    "phase": 0,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 47.95
+  },
+  {
+    "ext": 2,
+    "period": 48,
+    "T": 192,
+    "size": 1,
+    "phase": 0,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 6.59
+  },
+  {
+    "ext": 2,
+    "period": 48,
+    "T": 192,
+    "size": 2,
+    "phase": 0,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 9.66
+  },
+  {
+    "ext": 2,
+    "period": 48,
+    "T": 192,
+    "size": 3,
+    "phase": 0,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 8.59
+  },
+  {
+    "ext": 2,
+    "period": 48,
+    "T": 192,
+    "size": 4,
+    "phase": 0,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 14.04
+  },
+  {
+    "ext": 2,
+    "period": 48,
+    "T": 192,
+    "size": 5,
+    "phase": 0,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 17.2
+  },
+  {
+    "ext": 2,
+    "period": 48,
+    "T": 192,
+    "size": 6,
+    "phase": 0,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 14.61
+  },
+  {
+    "ext": 2,
+    "period": 48,
+    "T": 192,
+    "size": 7,
+    "phase": 0,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 17.01
+  },
+  {
+    "ext": 2,
+    "period": 48,
+    "T": 192,
+    "size": 8,
+    "phase": 0,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 17.74
+  },
+  {
+    "ext": 2,
+    "period": 48,
+    "T": 192,
+    "size": 9,
+    "phase": 0,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 15.61
+  },
+  {
+    "ext": 2,
+    "period": 48,
+    "T": 192,
+    "size": 11,
+    "phase": 0,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 28.55
+  },
+  {
+    "ext": 2,
+    "period": 48,
+    "T": 192,
+    "size": 12,
+    "phase": 0,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 28.81
+  },
+  {
+    "ext": 2,
+    "period": 48,
+    "T": 192,
+    "size": 13,
+    "phase": 0,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 36.29
+  },
+  {
+    "ext": 2,
+    "period": 48,
+    "T": 192,
+    "size": 14,
+    "phase": 0,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 35.51
+  },
+  {
+    "ext": 2,
+    "period": 48,
+    "T": 192,
+    "size": 15,
+    "phase": 0,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 48.56
+  },
+  {
+    "ext": 2,
+    "period": 48,
+    "T": 192,
+    "size": 16,
+    "phase": 0,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 55.06
+  },
+  {
+    "ext": 2,
+    "period": 48,
+    "T": 192,
+    "size": 10,
+    "phase": 1,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 22.31
+  },
+  {
+    "ext": 2,
+    "period": 48,
+    "T": 192,
+    "size": 1,
+    "phase": 1,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 5.91
+  },
+  {
+    "ext": 2,
+    "period": 48,
+    "T": 192,
+    "size": 2,
+    "phase": 1,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 6.48
+  },
+  {
+    "ext": 2,
+    "period": 48,
+    "T": 192,
+    "size": 3,
+    "phase": 1,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 10.0
+  },
+  {
+    "ext": 2,
+    "period": 48,
+    "T": 192,
+    "size": 4,
+    "phase": 1,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 11.06
+  },
+  {
+    "ext": 2,
+    "period": 48,
+    "T": 192,
+    "size": 5,
+    "phase": 1,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 12.32
+  },
+  {
+    "ext": 2,
+    "period": 48,
+    "T": 192,
+    "size": 6,
+    "phase": 1,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 10.3
+  },
+  {
+    "ext": 2,
+    "period": 48,
+    "T": 192,
+    "size": 7,
+    "phase": 1,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 10.85
+  },
+  {
+    "ext": 2,
+    "period": 48,
+    "T": 192,
+    "size": 8,
+    "phase": 1,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 14.68
+  },
+  {
+    "ext": 2,
+    "period": 48,
+    "T": 192,
+    "size": 9,
+    "phase": 1,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 16.59
+  },
+  {
+    "ext": 2,
+    "period": 48,
+    "T": 192,
+    "size": 11,
+    "phase": 1,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 19.57
+  },
+  {
+    "ext": 2,
+    "period": 48,
+    "T": 192,
+    "size": 12,
+    "phase": 1,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 20.98
+  },
+  {
+    "ext": 2,
+    "period": 48,
+    "T": 192,
+    "size": 13,
+    "phase": 1,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 26.75
+  },
+  {
+    "ext": 2,
+    "period": 48,
+    "T": 192,
+    "size": 14,
+    "phase": 1,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 33.03
+  },
+  {
+    "ext": 2,
+    "period": 48,
+    "T": 192,
+    "size": 15,
+    "phase": 1,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 39.52
+  },
+  {
+    "ext": 2,
+    "period": 48,
+    "T": 192,
+    "size": 16,
+    "phase": 1,
+    "repeat": 1,
+    "status": "unsat",
+    "sec": 45.25
+  },
+  {
+    "ext": 0,
+    "period": 20,
+    "T": 160,
+    "size": 4,
+    "phase": 0,
+    "repeat": 2,
+    "status": "unsat",
+    "sec": 7.1
+  },
+  {
+    "ext": 0,
+    "period": 20,
+    "T": 160,
+    "size": 6,
+    "phase": 0,
+    "repeat": 2,
+    "status": "unsat",
+    "sec": 9.24
+  },
+  {
+    "ext": 0,
+    "period": 20,
+    "T": 160,
+    "size": 8,
+    "phase": 0,
+    "repeat": 2,
+    "status": "unsat",
+    "sec": 13.03
+  },
+  {
+    "ext": 0,
+    "period": 20,
+    "T": 160,
+    "size": 10,
+    "phase": 0,
+    "repeat": 2,
+    "status": "unsat",
+    "sec": 14.43
+  },
+  {
+    "ext": 0,
+    "period": 20,
+    "T": 160,
+    "size": 12,
+    "phase": 0,
+    "repeat": 2,
+    "status": "unsat",
+    "sec": 21.97
+  },
+  {
+    "ext": 0,
+    "period": 20,
+    "T": 160,
+    "size": 14,
+    "phase": 0,
+    "repeat": 2,
+    "status": "unsat",
+    "sec": 47.54
+  },
+  {
+    "ext": 0,
+    "period": 20,
+    "T": 160,
+    "size": 4,
+    "phase": 1,
+    "repeat": 2,
+    "status": "unsat",
+    "sec": 15.2
+  },
+  {
+    "ext": 0,
+    "period": 20,
+    "T": 160,
+    "size": 6,
+    "phase": 1,
+    "repeat": 2,
+    "status": "unsat",
+    "sec": 20.96
+  },
+  {
+    "ext": 0,
+    "period": 20,
+    "T": 160,
+    "size": 8,
+    "phase": 1,
+    "repeat": 2,
+    "status": "unsat",
+    "sec": 39.23
+  },
+  {
+    "ext": 0,
+    "period": 20,
+    "T": 160,
+    "size": 10,
+    "phase": 1,
+    "repeat": 2,
+    "status": "unsat",
+    "sec": 149.3
+  },
+  {
+    "ext": 0,
+    "period": 20,
+    "T": 160,
+    "size": 12,
+    "phase": 1,
+    "repeat": 2,
+    "status": "unknown",
+    "sec": 224.89,
+    "reason": "timeout"
+  },
+  {
+    "ext": 0,
+    "period": 20,
+    "T": 160,
+    "size": 14,
+    "phase": 1,
+    "repeat": 2,
+    "status": "unknown",
+    "sec": 261.27,
+    "reason": "timeout"
+  }
+]

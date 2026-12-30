@@ -1,0 +1,63 @@
+{
+  "transducer_stats": {
+    "states": 46,
+    "active_states": 45,
+    "interior_edges": 872,
+    "center_edges": 251,
+    "total_edges": 1123
+  },
+  "exhaustive_int_range": [
+    1,
+    50000
+  ],
+  "edge_cases_count": 46,
+  "orbit_196_verified_steps": 2612,
+  "x1999_width": 834,
+  "x1999_mod9": 5,
+  "x1999_mod11": 0,
+  "builtin_dfa_sizes": {
+    "W": 4,
+    "F": 4,
+    "Special": 4,
+    "T_Special": 5,
+    "T_inv_F": 28,
+    "odd_div11": 14
+  },
+  "all_width_checks": {
+    "T_Special_subset_F": {
+      "closed": true,
+      "reachable_product_states": 92,
+      "counterexample_in": null,
+      "counterexample_out": null
+    },
+    "T_W_subset_W": {
+      "closed": true,
+      "reachable_product_states": 45,
+      "counterexample_in": null,
+      "counterexample_out": null
+    },
+    "T_odd_div11_subset_odd_div11": {
+      "closed": true,
+      "reachable_product_states": 485,
+      "counterexample_in": null,
+      "counterexample_out": null
+    },
+    "mod9_doubling_all_9_residues": true
+  },
+  "baseline_W_minus_F": {
+    "all_passed": false,
+    "dfa_states": 5,
+    "anchor_label": "x_1999",
+    "anchor_width": 834,
+    "check1_anchor_in_L": true,
+    "check1_trace_end_state": 4,
+    "check2_disjoint_F": true,
+    "check2_witness": null,
+    "check3_closed_under_T": false,
+    "check3_reachable_product_states": 1,
+    "check3_cex_in": "O10",
+    "check3_cex_out": "1 E"
+  },
+  "baseline_cex_int": 5,
+  "elapsed_seconds": 8.86
+}

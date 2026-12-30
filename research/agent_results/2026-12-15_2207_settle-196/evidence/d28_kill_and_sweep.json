@@ -1,0 +1,130 @@
+{
+  "diags": {
+    "H39_d24": {
+      "label": "H=39 d=23->G",
+      "H_old": 38,
+      "H_new": 37,
+      "died_at_col": null,
+      "layer_counts": [
+        1,
+        4,
+        16,
+        30,
+        38,
+        46,
+        69,
+        44,
+        53,
+        51,
+        33,
+        18,
+        37,
+        58,
+        61,
+        42,
+        55,
+        52,
+        57,
+        47,
+        60,
+        60,
+        62,
+        64,
+        58,
+        40,
+        33,
+        28,
+        25,
+        40,
+        11,
+        12,
+        14,
+        5,
+        6,
+        6,
+        3,
+        4
+      ],
+      "center_info": {
+        "target_input_parity": "odd",
+        "end_nodes_count": 4,
+        "distinct_ab_at_center": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "valid_center_matches": 0,
+        "q_lasts_avail": [
+          1
+        ],
+        "q_lasts_needed": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      }
+    },
+    "H48_d28": {
+      "label": "H=48 d=27->G",
+      "H_old": 46,
+      "H_new": 46,
+      "died_at_col": 12,
+      "layer_counts": [
+        1,
+        8,
+        24,
+        29,
+        31,
+        42,
+        56,
+        19,
+        8,
+        7,
+        12,
+        2,
+        0
+      ],
+      "center_info": {}
+    }
+  },
+  "sweep": {
+    "52": {
+      "H": 52,
+      "endW": 109,
+      "init": 18125,
+      "max_k": 2,
+      "trace": [
+        [
+          "GGGSSSSGSSSG",
+          6823
+        ],
+        [
+          "GGGSSSSGSSSGSSSG",
+          1812
+        ]
+      ],
+      "witness": null
+    }
+  },
+  "best_d": 27
+}

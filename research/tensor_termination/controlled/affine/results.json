@@ -1,0 +1,382 @@
+{
+  "classical": {
+    "descents": 767,
+    "max_k": 256,
+    "seeds": 1525
+  },
+  "examples": {
+    "odd_2z+1_depth_0": {
+      "C": 0,
+      "all_hit_target": false,
+      "box": 1,
+      "max_strict": "1/2",
+      "modulus": 4,
+      "nodes": 2,
+      "stop_at_most": 1,
+      "strict_cycles": [],
+      "tight": [
+        [
+          1,
+          0
+        ]
+      ],
+      "weights": [
+        2
+      ]
+    },
+    "odd_2z+2_depth_0": {
+      "C": 2,
+      "all_hit_target": true,
+      "box": 13,
+      "max_strict": "1/2",
+      "modulus": 4,
+      "nodes": 2,
+      "stop_at_most": 1,
+      "strict_cycles": [
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      ],
+      "tight": [],
+      "weights": [
+        2
+      ]
+    },
+    "odd_2z+3_depth_0": {
+      "C": 4,
+      "all_hit_target": false,
+      "box": 25,
+      "max_strict": "1/2",
+      "modulus": 4,
+      "nodes": 2,
+      "stop_at_most": 1,
+      "strict_cycles": [],
+      "tight": [
+        [
+          1,
+          4
+        ]
+      ],
+      "weights": [
+        2
+      ]
+    },
+    "odd_4z+2_depth_1": {
+      "C": 0,
+      "all_hit_target": false,
+      "box": 1,
+      "max_strict": "1/2",
+      "modulus": 16,
+      "nodes": 6,
+      "stop_at_most": 1,
+      "strict_cycles": [],
+      "tight": [
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "weights": [
+        2,
+        4
+      ]
+    },
+    "odd_4z+4_depth_2": {
+      "C": 4,
+      "all_hit_target": true,
+      "box": 145,
+      "max_strict": "1/2",
+      "modulus": 32,
+      "nodes": 12,
+      "stop_at_most": 1,
+      "strict_cycles": [
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      ],
+      "tight": [],
+      "weights": [
+        2,
+        4,
+        2,
+        4
+      ]
+    },
+    "shifted_3_1_1": {
+      "C": 3,
+      "all_hit_target": true,
+      "box": 151,
+      "max_strict": "3/4",
+      "modulus": 24,
+      "nodes": 10,
+      "stop_at_most": 2,
+      "strict_cycles": [
+        [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            3
+          ]
+        ]
+      ],
+      "tight": [],
+      "weights": [
+        6,
+        4
+      ]
+    },
+    "shifted_3_2_2": {
+      "C": 18,
+      "all_hit_target": true,
+      "box": 3194,
+      "max_strict": "9/16",
+      "modulus": 288,
+      "nodes": 54,
+      "stop_at_most": 2,
+      "strict_cycles": [
+        [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ]
+        ]
+      ],
+      "tight": [],
+      "weights": [
+        36,
+        24,
+        16,
+        18
+      ]
+    },
+    "shifted_3_3_2": {
+      "C": 54,
+      "all_hit_target": true,
+      "box": 64736,
+      "max_strict": "27/32",
+      "modulus": 1728,
+      "nodes": 162,
+      "stop_at_most": 2,
+      "strict_cycles": [
+        [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            1
+          ]
+        ]
+      ],
+      "tight": [],
+      "weights": [
+        108,
+        72,
+        48,
+        32,
+        54
+      ]
+    }
+  },
+  "log_certificate": {
+    "K": 1000000000000,
+    "N": 99269183511505125,
+    "checked_small_k": 63,
+    "log_series_terms": 120,
+    "m": 157337933342942527
+  },
+  "resets": {
+    "exceptional": [
+      [
+        5,
+        2,
+        3,
+        [
+          4
+        ]
+      ],
+      [
+        5,
+        3,
+        4,
+        [
+          8,
+          16,
+          24,
+          32,
+          40
+        ]
+      ],
+      [
+        7,
+        1,
+        2,
+        [
+          4,
+          6
+        ]
+      ],
+      [
+        7,
+        2,
+        4,
+        [
+          4
+        ]
+      ],
+      [
+        11,
+        2,
+        5,
+        [
+          4,
+          8,
+          12,
+          16
+        ]
+      ],
+      [
+        13,
+        1,
+        3,
+        [
+          4
+        ]
+      ],
+      [
+        15,
+        1,
+        3,
+        [
+          4,
+          6,
+          8,
+          10,
+          12,
+          14
+        ]
+      ],
+      [
+        15,
+        2,
+        6,
+        [
+          4,
+          8
+        ]
+      ],
+      [
+        19,
+        4,
+        13,
+        [
+          16,
+          32,
+          48,
+          64,
+          80,
+          96,
+          112,
+          128,
+          144,
+          160
+        ]
+      ],
+      [
+        21,
+        2,
+        7,
+        [
+          4
+        ]
+      ],
+      [
+        21,
+        5,
+        17,
+        [
+          32
+        ]
+      ],
+      [
+        25,
+        1,
+        4,
+        [
+          4
+        ]
+      ],
+      [
+        25,
+        3,
+        11,
+        [
+          8,
+          16
+        ]
+      ]
+    ],
+    "programs": 240,
+    "seed_tests": 245784
+  }
+}

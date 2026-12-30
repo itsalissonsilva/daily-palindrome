@@ -1,0 +1,194 @@
+[
+  {
+    "batch_id": "bridge1144_subsharded_close_M8_wo0_tsh2_unrestricted",
+    "family": "w5_I0",
+    "M": 8,
+    "wo": 0,
+    "t_sh": 2,
+    "mode": "unrestricted",
+    "closed_parent_shards": [
+      4
+    ],
+    "status": "unsat",
+    "sub_unsat": 4,
+    "sub_total": 4,
+    "sub_results": [
+      {
+        "M": 8,
+        "wo": 0,
+        "t_sh": 2,
+        "mode": "unrestricted",
+        "parent_shard": 4,
+        "sub_shard": 0,
+        "n_sub": 4,
+        "n_states": 35,
+        "status": "unsat",
+        "sec": 30.06
+      },
+      {
+        "M": 8,
+        "wo": 0,
+        "t_sh": 2,
+        "mode": "unrestricted",
+        "parent_shard": 4,
+        "sub_shard": 1,
+        "n_sub": 4,
+        "n_states": 36,
+        "status": "unsat",
+        "sec": 32.22
+      },
+      {
+        "M": 8,
+        "wo": 0,
+        "t_sh": 2,
+        "mode": "unrestricted",
+        "parent_shard": 4,
+        "sub_shard": 2,
+        "n_sub": 4,
+        "n_states": 36,
+        "status": "unsat",
+        "sec": 28.51
+      },
+      {
+        "M": 8,
+        "wo": 0,
+        "t_sh": 2,
+        "mode": "unrestricted",
+        "parent_shard": 4,
+        "sub_shard": 3,
+        "n_sub": 4,
+        "n_states": 36,
+        "status": "unsat",
+        "sec": 31.25
+      }
+    ]
+  },
+  {
+    "batch_id": "bridge1144_subsharded_close_M9_wo1_tsh0_iso_t13",
+    "family": "w5_I0",
+    "M": 9,
+    "wo": 1,
+    "t_sh": 0,
+    "mode": "iso_t13",
+    "closed_parent_shards": [
+      3
+    ],
+    "status": "unsat",
+    "sub_unsat": 4,
+    "sub_total": 4,
+    "sub_results": [
+      {
+        "M": 9,
+        "wo": 1,
+        "t_sh": 0,
+        "mode": "iso_t13",
+        "parent_shard": 3,
+        "sub_shard": 0,
+        "n_sub": 4,
+        "n_states": 35,
+        "status": "unsat",
+        "sec": 75.13
+      },
+      {
+        "M": 9,
+        "wo": 1,
+        "t_sh": 0,
+        "mode": "iso_t13",
+        "parent_shard": 3,
+        "sub_shard": 1,
+        "n_sub": 4,
+        "n_states": 36,
+        "status": "unsat",
+        "sec": 47.92
+      },
+      {
+        "M": 9,
+        "wo": 1,
+        "t_sh": 0,
+        "mode": "iso_t13",
+        "parent_shard": 3,
+        "sub_shard": 2,
+        "n_sub": 4,
+        "n_states": 36,
+        "status": "unsat",
+        "sec": 68.86
+      },
+      {
+        "M": 9,
+        "wo": 1,
+        "t_sh": 0,
+        "mode": "iso_t13",
+        "parent_shard": 3,
+        "sub_shard": 3,
+        "n_sub": 4,
+        "n_states": 36,
+        "status": "unsat",
+        "sec": 72.21
+      }
+    ]
+  },
+  {
+    "batch_id": "bridge1144_subsharded_close_M9_wo1_tsh1_iso_t13",
+    "family": "w5_I0",
+    "M": 9,
+    "wo": 1,
+    "t_sh": 1,
+    "mode": "iso_t13",
+    "closed_parent_shards": [
+      0
+    ],
+    "status": "unsat",
+    "sub_unsat": 4,
+    "sub_total": 4,
+    "sub_results": [
+      {
+        "M": 9,
+        "wo": 1,
+        "t_sh": 1,
+        "mode": "iso_t13",
+        "parent_shard": 0,
+        "sub_shard": 0,
+        "n_sub": 4,
+        "n_states": 35,
+        "status": "unsat",
+        "sec": 56.78
+      },
+      {
+        "M": 9,
+        "wo": 1,
+        "t_sh": 1,
+        "mode": "iso_t13",
+        "parent_shard": 0,
+        "sub_shard": 1,
+        "n_sub": 4,
+        "n_states": 36,
+        "status": "unsat",
+        "sec": 59.0
+      },
+      {
+        "M": 9,
+        "wo": 1,
+        "t_sh": 1,
+        "mode": "iso_t13",
+        "parent_shard": 0,
+        "sub_shard": 2,
+        "n_sub": 4,
+        "n_states": 36,
+        "status": "unsat",
+        "sec": 57.09
+      },
+      {
+        "M": 9,
+        "wo": 1,
+        "t_sh": 1,
+        "mode": "iso_t13",
+        "parent_shard": 0,
+        "sub_shard": 3,
+        "n_sub": 4,
+        "n_states": 36,
+        "status": "unsat",
+        "sec": 63.67
+      }
+    ]
+  }
+]

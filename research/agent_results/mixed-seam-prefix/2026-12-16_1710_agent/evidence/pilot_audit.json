@@ -1,0 +1,152 @@
+[
+  {
+    "n": 1,
+    "checked": 1,
+    "max_frame_entered": -1,
+    "survived_prefix": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "audit_level": "full_recount_exact"
+  },
+  {
+    "n": 2,
+    "checked": 19,
+    "max_frame_entered": 0,
+    "survived_prefix": [
+      9,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "audit_level": "full_recount_exact"
+  },
+  {
+    "n": 3,
+    "checked": 4,
+    "max_frame_entered": 0,
+    "survived_prefix": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "audit_level": "full_recount_exact"
+  },
+  {
+    "n": 4,
+    "checked": 76,
+    "max_frame_entered": 1,
+    "survived_prefix": [
+      36,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "audit_level": "full_recount_exact"
+  },
+  {
+    "n": 5,
+    "checked": 24,
+    "max_frame_entered": 1,
+    "survived_prefix": [
+      24,
+      20,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "audit_level": "full_recount_exact"
+  },
+  {
+    "n": 6,
+    "checked": 456,
+    "max_frame_entered": 3,
+    "survived_prefix": [
+      456,
+      372,
+      12,
+      8,
+      0,
+      0,
+      0
+    ],
+    "audit_level": "full_recount_exact"
+  },
+  {
+    "n": 7,
+    "checked": 8664,
+    "max_frame_entered": 3,
+    "survived_prefix": [
+      8664,
+      7084,
+      216,
+      68,
+      0,
+      0,
+      0
+    ],
+    "audit_level": "full_recount_exact"
+  },
+  {
+    "n": 8,
+    "checked": 164616,
+    "max_frame_entered": 5,
+    "survived_prefix": [
+      164616,
+      134564,
+      3845,
+      1041,
+      80,
+      32,
+      0
+    ],
+    "audit_level": "representatives_verified"
+  },
+  {
+    "n": 9,
+    "checked": 3127704,
+    "max_frame_entered": 5,
+    "survived_prefix": [
+      3127704,
+      2556780,
+      72262,
+      21511,
+      1612,
+      96,
+      0
+    ],
+    "audit_level": "representatives_verified"
+  },
+  {
+    "n": 10,
+    "checked": 59426376,
+    "max_frame_entered": 5,
+    "survived_prefix": [
+      59426376,
+      48578692,
+      1372626,
+      409185,
+      30184,
+      1028,
+      0
+    ],
+    "audit_level": "representatives_verified"
+  }
+]

@@ -43,7 +43,12 @@ class Formalizer:
         try:
             # Run lean via lake env to ensure all module dependencies and LEAN_PATH are resolved
             cmd = ["lake", "env", "lean", full_path]
-            result = self._run_lean_command(cmd, timeout=60)
+            # Individual replay modules took 145–347s on the research machine.
+            long_replays = {"EnergyHistory.lean", "EnergySplice.lean", "FoldExamples.lean",
+                            "At406.lean"}
+            long_replays.update(f"Prefix{i}.lean" for i in range(8))
+            timeout = 600 if os.path.basename(full_path) in long_replays else 180
+            result = self._run_lean_command(cmd, timeout=timeout)
 
             stdout = result.stdout
             stderr = result.stderr
@@ -75,7 +80,7 @@ class Formalizer:
             return {
                 "file": rel_path,
                 "status": "TIMEOUT",
-                "error": "Lean compilation timed out after 60 seconds."
+                "error": f"Lean compilation timed out after {timeout} seconds."
             }
         except Exception as e:
             return {
@@ -88,7 +93,9 @@ class Formalizer:
         """Runs `lake build` to compile and verify the entire Lean 4 library."""
         try:
             cmd = ["lake", "build"]
-            result = self._run_lean_command(cmd, timeout=120)
+            # A cold build also checks EnergyHistory and its dependencies.
+            history = os.path.join(self.formal_dir, "Continuum", "EnergyHistory.lean")
+            result = self._run_lean_command(cmd, timeout=900 if os.path.isfile(history) else 120)
 
             output = (result.stdout + "\n" + result.stderr).strip()
             success = result.returncode == 0 and "error:" not in output
@@ -125,22 +132,37 @@ class Formalizer:
 
         rel_path = os.path.join("Continuum", *module_name.split(".")) + ".lean"
         source_path = os.path.join(self.formal_dir, rel_path)
-        module_result = self.check_file(rel_path)
-        if not module_result.get("verified"):
-            module_result.update({
+        if not os.path.isfile(source_path):
+            return {
+                "file": rel_path,
+                "status": "ERROR",
+                "verified": False,
+                "error": f"File not found: {source_path}",
                 "target_module": module_name,
                 "target_declaration": lemma_name,
-            })
-            return module_result
+            }
 
         with open(source_path, "rb") as source_file:
-            source_sha256 = hashlib.sha256(source_file.read()).hexdigest()
+            source_bytes = source_file.read()
+        source_sha256 = hashlib.sha256(source_bytes).hexdigest()
+        raw_sorry_count = len(re.findall(r"\bsorry\b", source_bytes.decode("utf-8")))
+        if raw_sorry_count:
+            return {
+                "file": rel_path,
+                "status": "PARTIAL_SORRY",
+                "verified": False,
+                "raw_sorry_count": raw_sorry_count,
+                "target_module": module_name,
+                "target_declaration": lemma_name,
+            }
 
         toolchain_path = os.path.join(self.formal_dir, "lean-toolchain")
         with open(toolchain_path, "r", encoding="utf-8") as toolchain_file:
             toolchain = toolchain_file.read().strip()
 
         qualified_name = f"Continuum.{lemma_name}"
+        # The cycle's lake build has compiled this source already. Probe the
+        # exact imported declaration instead of recompiling the whole module.
         probe_source = (
             f"import Continuum.{module_name}\n"
             f"#check {qualified_name}\n"
@@ -155,8 +177,11 @@ class Formalizer:
                 probe_path = probe_file.name
                 probe_file.write(probe_source)
 
+            # Importing modules with large kernel-checked decimal witnesses can
+            # exceed a minute even after the full Lake build has succeeded.
+            probe_timeout = 300
             result = self._run_lean_command(
-                ["lake", "env", "lean", probe_path], timeout=60
+                ["lake", "env", "lean", probe_path], timeout=probe_timeout
             )
             output = (result.stdout + "\n" + result.stderr).strip()
             uses_sorry = "sorryAx" in output or "declaration uses 'sorry'" in output
@@ -200,7 +225,7 @@ class Formalizer:
                 "verified": False,
                 "target_module": module_name,
                 "target_declaration": lemma_name,
-                "error": "Lean declaration verification timed out after 60 seconds.",
+                "error": f"Lean declaration verification timed out after {probe_timeout} seconds.",
             }
         finally:
             if probe_path and os.path.exists(probe_path):

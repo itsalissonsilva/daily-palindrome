@@ -1,0 +1,302 @@
+[
+  {
+    "batch_id": "autoclose_M12_wo0_tsh2_ev_29_30_sh1",
+    "M": 12,
+    "wo": 0,
+    "t_sh": 2,
+    "mode": "ev_29_30",
+    "parent_shard": 1,
+    "status": "unsat",
+    "wall_sec": 141.08,
+    "halves": [
+      {
+        "n_states": 36,
+        "depth": 1,
+        "status": "unsat",
+        "sec": 30.19
+      },
+      {
+        "n_states": 36,
+        "depth": 1,
+        "status": "unsat",
+        "sec": 106.32
+      }
+    ]
+  },
+  {
+    "batch_id": "autoclose_M12_wo0_tsh1_ev_30_31_sh3",
+    "M": 12,
+    "wo": 0,
+    "t_sh": 1,
+    "mode": "ev_30_31",
+    "parent_shard": 3,
+    "status": "unsat",
+    "wall_sec": 89.39,
+    "halves": [
+      {
+        "n_states": 36,
+        "depth": 1,
+        "status": "unsat",
+        "sec": 46.88
+      },
+      {
+        "n_states": 36,
+        "depth": 1,
+        "status": "unsat",
+        "sec": 37.58
+      }
+    ]
+  },
+  {
+    "batch_id": "autoclose_M12_wo0_tsh1_ev_30_31_sh8",
+    "M": 12,
+    "wo": 0,
+    "t_sh": 1,
+    "mode": "ev_30_31",
+    "parent_shard": 8,
+    "status": "unsat",
+    "wall_sec": 131.63,
+    "halves": [
+      {
+        "n_states": 35,
+        "depth": 1,
+        "status": "unsat",
+        "sec": 49.13
+      },
+      {
+        "n_states": 36,
+        "depth": 1,
+        "status": "unsat",
+        "sec": 78.39
+      }
+    ]
+  },
+  {
+    "batch_id": "autoclose_M12_wo0_tsh2_ev_30_31_sh9",
+    "M": 12,
+    "wo": 0,
+    "t_sh": 2,
+    "mode": "ev_30_31",
+    "parent_shard": 9,
+    "status": "unsat",
+    "wall_sec": 87.02,
+    "halves": [
+      {
+        "n_states": 36,
+        "depth": 1,
+        "status": "unsat",
+        "sec": 39.61
+      },
+      {
+        "n_states": 36,
+        "depth": 1,
+        "status": "unsat",
+        "sec": 43.18
+      }
+    ]
+  },
+  {
+    "batch_id": "autoclose_M11_wo0_tsh0_FULL_UNRESTRICTED_sh4",
+    "M": 11,
+    "wo": 0,
+    "t_sh": 0,
+    "mode": "FULL_UNRESTRICTED",
+    "parent_shard": 4,
+    "status": "unsat",
+    "wall_sec": 263.74,
+    "halves": [
+      {
+        "n_states": 35,
+        "depth": 1,
+        "status": "unsat",
+        "sec": 146.09
+      },
+      {
+        "n_states": 36,
+        "depth": 1,
+        "status": "unsat",
+        "sec": 114.73
+      }
+    ]
+  },
+  {
+    "batch_id": "autoclose_M11_wo0_tsh0_FULL_UNRESTRICTED_sh5",
+    "M": 11,
+    "wo": 0,
+    "t_sh": 0,
+    "mode": "FULL_UNRESTRICTED",
+    "parent_shard": 5,
+    "status": "unknown",
+    "wall_sec": 849.07,
+    "halves": [
+      {
+        "n_states": 36,
+        "depth": 1,
+        "status": "unsat",
+        "sec": 139.85
+      },
+      {
+        "n_states": 36,
+        "depth": 1,
+        "status": "unknown",
+        "sec": 696.91,
+        "children": [
+          {
+            "n_states": 18,
+            "depth": 2,
+            "status": "unsat",
+            "sec": 209.74
+          },
+          {
+            "n_states": 18,
+            "depth": 2,
+            "status": "unknown",
+            "sec": 246.17
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "batch_id": "autoclose_M11_wo0_tsh0_FULL_UNRESTRICTED_sh6",
+    "M": 11,
+    "wo": 0,
+    "t_sh": 0,
+    "mode": "FULL_UNRESTRICTED",
+    "parent_shard": 6,
+    "status": "unknown",
+    "wall_sec": 2024.72,
+    "halves": [
+      {
+        "n_states": 35,
+        "depth": 1,
+        "status": "unknown",
+        "sec": 1118.41,
+        "children": [
+          {
+            "n_states": 17,
+            "depth": 2,
+            "status": "unknown",
+            "sec": 240.23
+          },
+          {
+            "n_states": 18,
+            "depth": 2,
+            "status": "unknown",
+            "sec": 243.96
+          }
+        ]
+      },
+      {
+        "n_states": 36,
+        "depth": 1,
+        "status": "unknown",
+        "sec": 764.14,
+        "children": [
+          {
+            "n_states": 18,
+            "depth": 2,
+            "status": "unknown",
+            "sec": 245.56
+          },
+          {
+            "n_states": 18,
+            "depth": 2,
+            "status": "unknown",
+            "sec": 241.1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "batch_id": "autoclose_M11_wo0_tsh0_FULL_UNRESTRICTED_sh8",
+    "M": 11,
+    "wo": 0,
+    "t_sh": 0,
+    "mode": "FULL_UNRESTRICTED",
+    "parent_shard": 8,
+    "status": "unknown",
+    "wall_sec": 1476.42,
+    "halves": [
+      {
+        "n_states": 35,
+        "depth": 1,
+        "status": "unknown",
+        "sec": 723.93,
+        "children": [
+          {
+            "n_states": 17,
+            "depth": 2,
+            "status": "unknown",
+            "sec": 240.29
+          },
+          {
+            "n_states": 18,
+            "depth": 2,
+            "status": "unknown",
+            "sec": 241.41
+          }
+        ]
+      },
+      {
+        "n_states": 36,
+        "depth": 1,
+        "status": "unknown",
+        "sec": 721.08,
+        "children": [
+          {
+            "n_states": 18,
+            "depth": 2,
+            "status": "unknown",
+            "sec": 240.25
+          },
+          {
+            "n_states": 18,
+            "depth": 2,
+            "status": "unknown",
+            "sec": 240.46
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "batch_id": "autoclose_M11_wo0_tsh0_FULL_UNRESTRICTED_sh9",
+    "M": 11,
+    "wo": 0,
+    "t_sh": 0,
+    "mode": "FULL_UNRESTRICTED",
+    "parent_shard": 9,
+    "status": "unsat",
+    "wall_sec": 871.84,
+    "halves": [
+      {
+        "n_states": 36,
+        "depth": 1,
+        "status": "unsat",
+        "sec": 651.05,
+        "children": [
+          {
+            "n_states": 18,
+            "depth": 2,
+            "status": "unsat",
+            "sec": 200.58
+          },
+          {
+            "n_states": 18,
+            "depth": 2,
+            "status": "unsat",
+            "sec": 209.24
+          }
+        ]
+      },
+      {
+        "n_states": 36,
+        "depth": 1,
+        "status": "unsat",
+        "sec": 209.34
+      }
+    ]
+  }
+]

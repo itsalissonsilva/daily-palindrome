@@ -1,0 +1,88 @@
+{
+  "L=1": {
+    "max": {
+      "mode": "max",
+      "alive_nodes": 18,
+      "approx_rate": 0.5,
+      "exact_cycle_rate": "1/2 = 0.500000",
+      "cycle_len": 2,
+      "cycle_sched_oldest_first": "SG",
+      "cycle_words": [
+        [
+          9
+        ],
+        [
+          18
+        ]
+      ]
+    },
+    "min": {
+      "mode": "min",
+      "alive_nodes": 18,
+      "approx_rate": 0.25,
+      "exact_cycle_rate": "1/4 = 0.250000",
+      "cycle_len": 4,
+      "cycle_sched_oldest_first": "SGSS",
+      "cycle_words": [
+        [
+          5
+        ],
+        [
+          10
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ]
+    }
+  },
+  "L=2": {
+    "max": {
+      "mode": "max",
+      "alive_nodes": 342,
+      "approx_rate": 0.5,
+      "exact_cycle_rate": "1/2 = 0.500000",
+      "cycle_len": 2,
+      "cycle_sched_oldest_first": "SG",
+      "cycle_words": [
+        [
+          8,
+          11
+        ],
+        [
+          17,
+          3
+        ]
+      ]
+    },
+    "min": {
+      "mode": "min",
+      "alive_nodes": 342,
+      "approx_rate": 0.25,
+      "exact_cycle_rate": "1/4 = 0.250000",
+      "cycle_len": 4,
+      "cycle_sched_oldest_first": "GSSS",
+      "cycle_words": [
+        [
+          10,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          5,
+          2
+        ]
+      ]
+    }
+  }
+}

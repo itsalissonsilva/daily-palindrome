@@ -1,0 +1,116 @@
+{
+  "primary_w5": [
+    {
+      "wave": "PRIMARY_w5_I0",
+      "ext": 0,
+      "M": 2,
+      "wo": 1,
+      "sat": 0,
+      "unsat": 79,
+      "unk": 1,
+      "total": 80,
+      "sec": 136.4
+    },
+    {
+      "wave": "PRIMARY_w5_I0",
+      "ext": 0,
+      "M": 2,
+      "wo": 0,
+      "sat": 0,
+      "unsat": 80,
+      "unk": 0,
+      "total": 80,
+      "sec": 89.2
+    },
+    {
+      "wave": "PRIMARY_w5_I0",
+      "ext": 0,
+      "M": 3,
+      "wo": 1,
+      "sat": 0,
+      "unsat": 66,
+      "unk": 14,
+      "total": 80,
+      "sec": 171.7
+    },
+    {
+      "wave": "PRIMARY_w5_I0",
+      "ext": 0,
+      "M": 3,
+      "wo": 0,
+      "sat": 0,
+      "unsat": 49,
+      "unk": 31,
+      "total": 80,
+      "sec": 239.9
+    },
+    {
+      "wave": "PRIMARY_w5_I0",
+      "ext": 0,
+      "M": 4,
+      "wo": 1,
+      "sat": 0,
+      "unsat": 0,
+      "unk": 80,
+      "total": 80,
+      "sec": 316.0
+    },
+    {
+      "wave": "PRIMARY_w5_I0",
+      "ext": 0,
+      "M": 4,
+      "wo": 0,
+      "sat": 0,
+      "unsat": 0,
+      "unk": 80,
+      "total": 80,
+      "sec": 297.3
+    }
+  ],
+  "w7_A": [
+    {
+      "wave": "w7_A",
+      "ext": 0,
+      "M": 2,
+      "wo": 0,
+      "sat": 0,
+      "unsat": 80,
+      "unk": 0,
+      "total": 80,
+      "sec": 106.5
+    },
+    {
+      "wave": "w7_A",
+      "ext": 0,
+      "M": 2,
+      "wo": 1,
+      "sat": 0,
+      "unsat": 77,
+      "unk": 3,
+      "total": 80,
+      "sec": 108.4
+    },
+    {
+      "wave": "w7_A",
+      "ext": 0,
+      "M": 3,
+      "wo": 0,
+      "sat": 0,
+      "unsat": 41,
+      "unk": 39,
+      "total": 80,
+      "sec": 153.9
+    },
+    {
+      "wave": "w7_A",
+      "ext": 0,
+      "M": 3,
+      "wo": 1,
+      "sat": 0,
+      "unsat": 44,
+      "unk": 36,
+      "total": 80,
+      "sec": 145.8
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "Legal_W": {
+    "states": 4,
+    "lambda_half": 19.0,
+    "lambda_digit": 4.358899
+  },
+  "Growth_G": {
+    "states": 4,
+    "lambda_half": 19.0,
+    "lambda_digit": 4.358899
+  },
+  "PalCarryGrowth": {
+    "states": 7,
+    "lambda_half": 18.513878,
+    "lambda_digit": 4.302776
+  },
+  "Free_B0": {
+    "states": 4,
+    "lambda_half": 10.0,
+    "lambda_digit": 3.162278
+  },
+  "B1": {
+    "states": 28,
+    "lambda_half": 12.405939,
+    "lambda_digit": 3.522207
+  },
+  "B2": {
+    "states": 397,
+    "lambda_half": 12.329163,
+    "lambda_digit": 3.511291
+  },
+  "Bad0 (G & B1)": {
+    "states": 23,
+    "lambda_half": 12.405946,
+    "lambda_digit": 3.522208
+  },
+  "Bad1 (G & !B1 & stay & B2)": {
+    "states": 88,
+    "lambda_half": 10.406592,
+    "lambda_digit": 3.225925
+  },
+  "Pre1(Bad0)": {
+    "states": 294,
+    "lambda_half": 12.32919,
+    "lambda_digit": 3.511295
+  },
+  "Pre1(PalCarryGrowth)": {
+    "states": 105,
+    "lambda_half": 18.069092,
+    "lambda_digit": 4.250775
+  },
+  "Bad0_u_space_lambda_half": 6.690745
+}

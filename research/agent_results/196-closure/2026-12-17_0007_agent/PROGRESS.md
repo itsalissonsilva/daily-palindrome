@@ -1,0 +1,21 @@
+# Progress Log — 196 Closure (`2026-12-17_0007_agent`)
+
+**Run path:** `.\research\agent_results\196-closure\2026-12-17_0007_agent`\
+**Brief:** `.\research\196_CLOSURE_AGENT_BRIEF.md`\
+**Verdict:** **OPEN** (no resolution of 196 avoidance or hit; 7 new all-width Lean 4 theorems verified with 0 warnings and standard axioms only; complete control anatomy, backward `Bad` growth-code structure, and regular/local invariant obstructions delivered).
+
+## Chronological Log
+- **00:07:** Initialized run directory (`proofs/`, `lean/`, `experiments/`, `evidence/`, `PROGRESS.md`, `RESUME.md`). Verified all §3 baseline controls: `spectral_twins`, `checkpoint_controls`, 14/14 unit tests (`test_width_return`, `test_ordered_ancestry`, `test_structural_separator`), and `lake env lean ..\research\Anchor196.lean` (standard axioms only).
+- **00:15:** Completed `lean/GrowthCodeReduction.lean` proving the §2 **First Lemma** (`growth_code_determines_block`: equal length and full ordered growth codes imply identical post-growth rows, stay count, block safety/endpoint test, next checkpoint row, and next checkpoint growth code — covering consecutive growths `k = 0` when `z₁ ≠ z₂`) and `avoidance_from_2115_via_code`. Verified in Lean 4 with 0 warnings, 0 `sorry`, standard axioms only.
+- **00:18:** Completed `experiments/analyze_anchor_and_controls.py` (`evidence/anchor_and_controls_anatomy.json`) and `experiments/test_algebraic_and_code_invariants.py` (`evidence/algebraic_and_ancestry_analysis.json`):
+  - **First Concrete Test:** Both `sub1` (`comparison`) and the entire `sub2` (`matching_prefix`) family have **depth 0 (Garden of Eden — zero predecessors)**; `sub2` contains the Lean-forbidden factor `(0, 0, 5, 0, 0)`. However, `sub2_at_2118` (`T^3(sub2)`) has depth $\ge 6$ along alternate parent branches, and removing the odd pad restores depth $\ge 1$ while keeping offset-4 failure.
+  - **Real 196 vs. delayed seed:** Real 196 ITSELF hits `exc_u = 0` (`PalCarryGrowth`) at `t = 295, w = 130, k = 1`, killing any naive `exc_u > 0` invariant. Delayed seed `1000206827388999999095750` collapses from 86 carries at `t = 290` (`w = 131`) to `0` carries at `t = 292` (`w = 132`, `mod 99 = 11`, depth 292, no triple zeros) via a palindromic growth carry vector (`5` nines all flanked by `≥ 10`) with `u_{j-1} + u_j ≤ 9` everywhere.
+- **00:25:** Completed `experiments/test_checkpoint_backward_growth_code.py` (`evidence/bad_growth_code_pullback.json`): exact DFA verification `Bad_0 ⊆ PalCarryGrowth` (all widths, empty difference), exact minimal DFA states & Perron radii (`Bad_0`: 23 st, $\lambda = 12.4059$, collapsing in $u$-space to 10 st, $\lambda_u = 6.690745$; `Bad_1`: 88 st, $\lambda = 10.4066$; `Pre1(Bad_0)`: 294 st, $\lambda = 12.3292$).
+- **00:31:** Completed `experiments/test_regular_cegar.py` (`evidence/regular_cegar_results.json`) and `experiments/test_repaired_sub2_kgrams_and_cegar2.py` (`evidence/repaired_sub2_kgrams_cegar2.json`):
+  - All 10 tested regular CEGAR partitions (`P0..P4`, `C1..C5`) fail in 2–3 steps; `C3..C5` yields the single 8-digit counterexample `69220010` matching `anchor_prefix_family ∩ no_(0,0,odd,0,0) ∩ mod 11` that reaches `Free` in 2 steps (`130544513`) without representative switching.
+  - **100% 3-gram saturation** (`6,859/6,859`) and **97.48% 4-gram saturation** (`127,042/130,321`) of real 196 (`t = 2115..4025`), covering `63/63` 3-grams and `61/62` 4-grams of `delayed_t291`.
+  - Checked `(7 + 18z + 7z^2) ∣ P_t(z)` mod `10^9 + 7` for `t = 0..2125`: hits only `t = 0`.
+- **00:35:** Completed `experiments/test_stay_free_and_mn_bounds.py` (`evidence/stay_free_and_mn_bounds.json`) and `lean/CarryPalindromicityAndGrowthCost.lean`:
+  - Proved & verified in Lean 4 (0 warnings, 0 `sorry`, standard axioms only): `free_growth_palindromic_carries`, `odd_free_growth_alt_sums_zero`, `growth_step_cost_and_div11`, `unified_block_equation`, `stay_free_no9_palindromic_carries`.
+  - Numerically verified `C1/C2` and zero-overlap combined growth+stay bitpacking across all 1,678 checkpoints of 196 (`w = 3..1680`), and established a verified elementary Myhill–Nerode fooling clique of `M = 30` states from real-196 cross-splices (`t = 1..34`).
+- **00:38:** Finalized `proofs/GROWTH_CODE_AND_BARRIER_PROOFS.md`, `PROGRESS.md`, `RESUME.md`, and `HANDOFF.md`.

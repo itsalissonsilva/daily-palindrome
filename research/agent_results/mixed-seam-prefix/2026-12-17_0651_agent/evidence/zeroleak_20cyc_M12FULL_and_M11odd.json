@@ -1,0 +1,99 @@
+[
+  {
+    "batch_id": "zl20cyc_4w_w5_M12_wo0_tsh0_FULL_UNRESTRICTED",
+    "family": "w5_I0",
+    "M": 12,
+    "wo": 0,
+    "t_sh": 0,
+    "mode": "FULL_UNRESTRICTED",
+    "n_exterior_states": 40,
+    "n_shards": 4,
+    "status": "unknown",
+    "shards_unsat": 0,
+    "shards_unknown": 4,
+    "shards_sat": 0,
+    "wall_sec": 1611.17,
+    "shards": [
+      {
+        "shard": 0,
+        "n_states": 10,
+        "status": "unknown",
+        "sec": 492.92,
+        "split2": [
+          {
+            "shard": "0a",
+            "n_states": 5,
+            "status": "unknown",
+            "sec": 252.54
+          },
+          {
+            "shard": "0b",
+            "n_states": 5,
+            "status": "unknown",
+            "sec": 240.38
+          }
+        ]
+      },
+      {
+        "shard": 1,
+        "n_states": 10,
+        "status": "unknown",
+        "sec": 487.57,
+        "split2": [
+          {
+            "shard": "1a",
+            "n_states": 5,
+            "status": "unknown",
+            "sec": 243.59
+          },
+          {
+            "shard": "1b",
+            "n_states": 5,
+            "status": "unknown",
+            "sec": 243.98
+          }
+        ]
+      },
+      {
+        "shard": 2,
+        "n_states": 10,
+        "status": "unknown",
+        "sec": 483.86,
+        "split2": [
+          {
+            "shard": "2a",
+            "n_states": 5,
+            "status": "unknown",
+            "sec": 241.35
+          },
+          {
+            "shard": "2b",
+            "n_states": 5,
+            "status": "unknown",
+            "sec": 242.51
+          }
+        ]
+      },
+      {
+        "shard": 3,
+        "n_states": 10,
+        "status": "unknown",
+        "sec": 483.66,
+        "split2": [
+          {
+            "shard": "3a",
+            "n_states": 5,
+            "status": "unknown",
+            "sec": 243.33
+          },
+          {
+            "shard": "3b",
+            "n_states": 5,
+            "status": "unknown",
+            "sec": 240.33
+          }
+        ]
+      }
+    ]
+  }
+]

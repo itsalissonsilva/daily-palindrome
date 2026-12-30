@@ -1,0 +1,884 @@
+{
+  "const_q_closures": {
+    "Q_c1_even": {
+      "tag": "Q_c1_even",
+      "c": 1,
+      "is_odd": false,
+      "closed": true,
+      "kraft_tree_verified": true,
+      "all_width_depth_bound": 4,
+      "expanded": 5,
+      "closed_leaves_count": 6,
+      "closed_leaves": [
+        {
+          "schedule": "S",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 0
+        },
+        {
+          "schedule": "GG",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 1
+        },
+        {
+          "schedule": "GSG",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 2
+        },
+        {
+          "schedule": "GSSG",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 3
+        },
+        {
+          "schedule": "GSSSG",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 4
+        },
+        {
+          "schedule": "GSSSS",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 4
+        }
+      ],
+      "open_leaves": [],
+      "elapsed_s": 0.08
+    },
+    "Q_c2_even": {
+      "tag": "Q_c2_even",
+      "c": 2,
+      "is_odd": false,
+      "closed": true,
+      "kraft_tree_verified": true,
+      "all_width_depth_bound": 5,
+      "expanded": 10,
+      "closed_leaves_count": 11,
+      "closed_leaves": [
+        {
+          "schedule": "GG",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 1
+        },
+        {
+          "schedule": "SS",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 1
+        },
+        {
+          "schedule": "GSG",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 2
+        },
+        {
+          "schedule": "SGG",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 2
+        },
+        {
+          "schedule": "GSSG",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 3
+        },
+        {
+          "schedule": "SGSG",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 3
+        },
+        {
+          "schedule": "GSSSG",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 4
+        },
+        {
+          "schedule": "GSSSS",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 4
+        },
+        {
+          "schedule": "SGSSG",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 4
+        },
+        {
+          "schedule": "SGSSSG",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 5
+        },
+        {
+          "schedule": "SGSSSS",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 5
+        }
+      ],
+      "open_leaves": [],
+      "elapsed_s": 0.1
+    },
+    "Q_c3_even": {
+      "tag": "Q_c3_even",
+      "c": 3,
+      "is_odd": false,
+      "closed": true,
+      "kraft_tree_verified": true,
+      "all_width_depth_bound": 13,
+      "expanded": 6,
+      "closed_leaves_count": 7,
+      "closed_leaves": [
+        {
+          "schedule": "S",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 0
+        },
+        {
+          "schedule": "GG",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 1
+        },
+        {
+          "schedule": "GSG",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 2
+        },
+        {
+          "schedule": "GSSG",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 3
+        },
+        {
+          "schedule": "GSSSS",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 4
+        },
+        {
+          "schedule": "GSSSGG",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 5
+        },
+        {
+          "schedule": "GSSSGS",
+          "status": "CLOSED_PREFIX",
+          "states": 242,
+          "min_hl": 14,
+          "L": 9,
+          "steps": 8,
+          "sizes": [
+            36,
+            165,
+            220,
+            301,
+            283,
+            207,
+            125,
+            100,
+            0
+          ],
+          "width_threshold": 17,
+          "max_branch_depth": 13
+        }
+      ],
+      "open_leaves": [],
+      "elapsed_s": 0.37
+    },
+    "Q_c3_odd": {
+      "tag": "Q_c3_odd",
+      "c": 3,
+      "is_odd": true,
+      "closed": true,
+      "kraft_tree_verified": true,
+      "all_width_depth_bound": 13,
+      "expanded": 17,
+      "closed_leaves_count": 18,
+      "closed_leaves": [
+        {
+          "schedule": "GG",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 1
+        },
+        {
+          "schedule": "SG",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 1
+        },
+        {
+          "schedule": "SS",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 1
+        },
+        {
+          "schedule": "GSGG",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 3
+        },
+        {
+          "schedule": "GSGSG",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 4
+        },
+        {
+          "schedule": "GSSGG",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 4
+        },
+        {
+          "schedule": "GSSSS",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 4
+        },
+        {
+          "schedule": "GSGSSG",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 5
+        },
+        {
+          "schedule": "GSSGSG",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 5
+        },
+        {
+          "schedule": "GSSSGG",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 5
+        },
+        {
+          "schedule": "GSGSSS",
+          "status": "CLOSED_PREFIX",
+          "states": 193,
+          "min_hl": 4,
+          "L": 2,
+          "steps": 1,
+          "sizes": [
+            3,
+            0
+          ],
+          "width_threshold": 3,
+          "max_branch_depth": 6
+        },
+        {
+          "schedule": "GSSGSSG",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 6
+        },
+        {
+          "schedule": "GSSGSSSG",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 7
+        },
+        {
+          "schedule": "GSSGSSSS",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 7
+        },
+        {
+          "schedule": "GSSSGSG",
+          "status": "CLOSED_PREFIX",
+          "states": 550,
+          "min_hl": 14,
+          "L": 8,
+          "steps": 7,
+          "sizes": [
+            16,
+            24,
+            42,
+            51,
+            35,
+            38,
+            35,
+            0
+          ],
+          "width_threshold": 15,
+          "max_branch_depth": 13
+        },
+        {
+          "schedule": "GSSSGSSG",
+          "status": "CLOSED_PREFIX",
+          "states": 570,
+          "min_hl": 34,
+          "L": 4,
+          "steps": 6,
+          "sizes": [
+            2,
+            3,
+            9,
+            9,
+            8,
+            7,
+            0
+          ],
+          "width_threshold": 10,
+          "max_branch_depth": 13
+        },
+        {
+          "schedule": "GSSSGSSSG",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 8
+        },
+        {
+          "schedule": "GSSSGSSSS",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 8
+        }
+      ],
+      "open_leaves": [],
+      "elapsed_s": 0.51
+    },
+    "Q_c4_even": {
+      "tag": "Q_c4_even",
+      "c": 4,
+      "is_odd": false,
+      "closed": false,
+      "kraft_tree_verified": false,
+      "all_width_depth_bound": null,
+      "expanded": 32,
+      "closed_leaves_count": 29,
+      "closed_leaves": [
+        {
+          "schedule": "GG",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 1
+        },
+        {
+          "schedule": "SGG",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 2
+        },
+        {
+          "schedule": "SSS",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 2
+        },
+        {
+          "schedule": "GSGG",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 3
+        },
+        {
+          "schedule": "SGSG",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 3
+        },
+        {
+          "schedule": "SSGG",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 3
+        },
+        {
+          "schedule": "GSGS",
+          "status": "CLOSED_PREFIX",
+          "states": 33,
+          "min_hl": 4,
+          "L": 2,
+          "steps": 2,
+          "sizes": [
+            1,
+            1,
+            0
+          ],
+          "width_threshold": 4,
+          "max_branch_depth": 5
+        },
+        {
+          "schedule": "GSSGG",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 4
+        },
+        {
+          "schedule": "GSSS",
+          "status": "CLOSED_PREFIX",
+          "states": 124,
+          "min_hl": 5,
+          "L": 2,
+          "steps": 1,
+          "sizes": [
+            2,
+            0
+          ],
+          "width_threshold": 3,
+          "max_branch_depth": 4
+        },
+        {
+          "schedule": "SGSSG",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 4
+        },
+        {
+          "schedule": "SSGSG",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 4
+        },
+        {
+          "schedule": "SGSSSG",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 5
+        },
+        {
+          "schedule": "SGSSSS",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 5
+        },
+        {
+          "schedule": "SSGSSG",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 5
+        },
+        {
+          "schedule": "GSSGSGG",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 6
+        },
+        {
+          "schedule": "SSGSSSG",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 6
+        },
+        {
+          "schedule": "SSGSSSS",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 6
+        },
+        {
+          "schedule": "GSSGSSGG",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 7
+        },
+        {
+          "schedule": "GSSGSSSS",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 7
+        },
+        {
+          "schedule": "GSSGSGSGG",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 8
+        },
+        {
+          "schedule": "GSSGSSGSG",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 8
+        },
+        {
+          "schedule": "GSSGSSSGG",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 8
+        },
+        {
+          "schedule": "GSSGSGSGSG",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 9
+        },
+        {
+          "schedule": "GSSGSGSSGG",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 9
+        },
+        {
+          "schedule": "GSSGSGSSS",
+          "status": "CLOSED_PREFIX",
+          "states": 9659,
+          "min_hl": 6,
+          "L": 6,
+          "steps": 5,
+          "sizes": [
+            110,
+            42,
+            87,
+            43,
+            32,
+            0
+          ],
+          "width_threshold": 11,
+          "max_branch_depth": 13
+        },
+        {
+          "schedule": "GSSGSSGSS",
+          "status": "CLOSED_PREFIX",
+          "states": 10444,
+          "min_hl": 3,
+          "L": 3,
+          "steps": 2,
+          "sizes": [
+            4,
+            3,
+            0
+          ],
+          "width_threshold": 5,
+          "max_branch_depth": 10
+        },
+        {
+          "schedule": "GSSGSGSGSS",
+          "status": "CLOSED_PREFIX",
+          "states": 25786,
+          "min_hl": 16,
+          "L": 6,
+          "steps": 8,
+          "sizes": [
+            19,
+            23,
+            20,
+            6,
+            18,
+            19,
+            19,
+            17,
+            0
+          ],
+          "width_threshold": 14,
+          "max_branch_depth": 17
+        },
+        {
+          "schedule": "GSSGSGSSGSG",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 10
+        },
+        {
+          "schedule": "GSSGSSSGSGG",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 10
+        }
+      ],
+      "open_leaves": [
+        {
+          "schedule": "GSSGSGSSGSS",
+          "states": 60794,
+          "min_hl": 16,
+          "status": "OPEN_TIME"
+        },
+        {
+          "schedule": "GSSGSSSGSGS",
+          "states": 86210,
+          "min_hl": 9,
+          "status": "OPEN_TIME"
+        },
+        {
+          "schedule": "GSSGSSSGSSG",
+          "states": 56739,
+          "min_hl": 17,
+          "status": "OPEN_TIME"
+        },
+        {
+          "schedule": "GSSGSSSGSSS",
+          "states": 107210,
+          "min_hl": 4,
+          "status": "OPEN_TIME"
+        }
+      ],
+      "elapsed_s": 63.92
+    },
+    "Q_c4_odd": {
+      "tag": "Q_c4_odd",
+      "c": 4,
+      "is_odd": true,
+      "closed": false,
+      "kraft_tree_verified": false,
+      "all_width_depth_bound": null,
+      "expanded": 43,
+      "closed_leaves_count": 34,
+      "closed_leaves": [
+        {
+          "schedule": "GG",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 1
+        },
+        {
+          "schedule": "SGG",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 2
+        },
+        {
+          "schedule": "SSS",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 2
+        },
+        {
+          "schedule": "GSGG",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 3
+        },
+        {
+          "schedule": "SGSG",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 3
+        },
+        {
+          "schedule": "GSGS",
+          "status": "CLOSED_PREFIX",
+          "states": 29,
+          "min_hl": 3,
+          "L": 2,
+          "steps": 2,
+          "sizes": [
+            1,
+            1,
+            0
+          ],
+          "width_threshold": 4,
+          "max_branch_depth": 5
+        },
+        {
+          "schedule": "GSSGG",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 4
+        },
+        {
+          "schedule": "GSSS",
+          "status": "CLOSED_PREFIX",
+          "states": 140,
+          "min_hl": 3,
+          "L": 2,
+          "steps": 1,
+          "sizes": [
+            2,
+            0
+          ],
+          "width_threshold": 3,
+          "max_branch_depth": 4
+        },
+        {
+          "schedule": "SGSSG",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 4
+        },
+        {
+          "schedule": "SGSSSG",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 5
+        },
+        {
+          "schedule": "SGSSSS",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 5
+        },
+        {
+          "schedule": "SSGGGG",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 5
+        },
+        {
+          "schedule": "SSGGS",
+          "status": "CLOSED_PREFIX",
+          "states": 45,
+          "min_hl": 3,
+          "L": 3,
+          "steps": 3,
+          "sizes": [
+            2,
+            1,
+            1,
+            0
+          ],
+          "width_threshold": 6,
+          "max_branch_depth": 7
+        },
+        {
+          "schedule": "SSGSGG",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 5
+        },
+        {
+          "schedule": "SSGSSG",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 5
+        },
+        {
+          "schedule": "GSSGSGG",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 6
+        },
+        {
+          "schedule": "SSGGGSG",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 6
+        },
+        {
+          "schedule": "SSGSGSG",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 6
+        },
+        {
+          "schedule": "SSGSSSS",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 6
+        },
+        {
+          "schedule": "GSSGSSGG",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 7
+        },
+        {
+          "schedule": "GSSGSSSS",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 7
+        },
+        {
+          "schedule": "SSGSGSSG",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 7
+        },
+        {
+          "schedule": "GSSGSGSGG",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 8
+        },
+        {
+          "schedule": "GSSGSSGSG",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 8
+        },
+        {
+          "schedule": "GSSGSSSGG",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 8
+        },
+        {
+          "schedule": "SSGGGSSG",
+          "status": "CLOSED_PREFIX",
+          "states": 2036,
+          "min_hl": 10,
+          "L": 5,
+          "steps": 6,
+          "sizes": [
+            25,
+            29,
+            72,
+            68,
+            5,
+            4,
+            0
+          ],
+          "width_threshold": 11,
+          "max_branch_depth": 13
+        },
+        {
+          "schedule": "SSGSGSSS",
+          "status": "CLOSED_PREFIX",
+          "states": 179,
+          "min_hl": 3,
+          "L": 2,
+          "steps": 1,
+          "sizes": [
+            2,
+            0
+          ],
+          "width_threshold": 3,
+          "max_branch_depth": 8
+        },
+        {
+          "schedule": "SSGSSSGSG",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 8
+        },
+        {
+          "schedule": "GSSGSGSGSG",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 9
+        },
+        {
+          "schedule": "GSSGSGSSGG",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 9
+        },
+        {
+          "schedule": "GSSGSGSSSS",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 9
+        },
+        {
+          "schedule": "GSSGSSGSSG",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 9
+        },
+        {
+          "schedule": "SSGGGSSSG",
+          "status": "CLOSED_PREFIX",
+          "states": 6879,
+          "min_hl": 10,
+          "L": 6,
+          "steps": 6,
+          "sizes": [
+            24,
+            23,
+            26,
+            29,
+            2,
+            2,
+            0
+          ],
+          "width_threshold": 12,
+          "max_branch_depth": 14
+        },
+        {
+          "schedule": "SSGGGSSSSS",
+          "status": "CLOSED_EMPTY",
+          "max_branch_depth": 9
+        }
+      ],
+      "open_leaves": [
+        {
+          "schedule": "SSGSSSGGG",
+          "states": 129,
+          "min_hl": 14,
+          "status": "OPEN_TIME"
+        },
+        {
+          "schedule": "SSGSSSGGS",
+          "states": 432,
+          "min_hl": 15,
+          "status": "OPEN_TIME"
+        },
+        {
+          "schedule": "SSGSSSGSS",
+          "states": 263,
+          "min_hl": 3,
+          "status": "OPEN_TIME"
+        },
+        {
+          "schedule": "GSSGSGSGSS",
+          "states": 25772,
+          "min_hl": 1,
+          "status": "OPEN_TIME"
+        },
+        {
+          "schedule": "GSSGSGSSGS",
+          "states": 16545,
+          "min_hl": 4,
+          "status": "OPEN_TIME"
+        },
+        {
+          "schedule": "GSSGSGSSSG",
+          "states": 13506,
+          "min_hl": 7,
+          "status": "OPEN_TIME"
+        },
+        {
+          "schedule": "GSSGSSGSSS",
+          "states": 39613,
+          "min_hl": 8,
+          "status": "OPEN_TIME"
+        },
+        {
+          "schedule": "GSSGSSSGSG",
+          "states": 23208,
+          "min_hl": 6,
+          "status": "OPEN_TIME"
+        },
+        {
+          "schedule": "GSSGSSSGSS",
+          "states": 28404,
+          "min_hl": 7,
+          "status": "OPEN_TIME"
+        },
+        {
+          "schedule": "SSGGGSSSSG",
+          "states": 49156,
+          "min_hl": 23,
+          "status": "OPEN_TIME"
+        }
+      ],
+      "elapsed_s": 58.72
+    }
+  },
+  "196_hits_t1_to_30": {
+    "Q_c1": false,
+    "Q_c2": false,
+    "Q_c3": false,
+    "Q_c4": false
+  }
+}

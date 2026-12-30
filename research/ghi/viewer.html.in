@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Decimal reverse-and-add | Proof map</title>
+<style>
+:root{color-scheme:light;--paper:#faf9f5;--ink:#172f35;--line:#d8ddda;--muted:#4e666b;--accent:#006658;--soft:#e2f1ea}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.53 system-ui,sans-serif}
+header{background:#123a3e;color:#fff;padding:22px 4vw 19px}
+header div,nav,main{max-width:1420px;margin:auto}
+header div,nav,.between{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+header a{color:#d9ede9}a{color:var(--accent);text-underline-offset:3px}
+header span,.label,h3{font:600 12px/1.4 ui-monospace,Consolas,monospace;letter-spacing:1.3px;text-transform:uppercase}
+header span{color:#a5d8c5}
+h1,h2{font:normal clamp(26px,2.8vw,38px)/1.14 Georgia,serif;margin:5px 0}
+h2{font-size:clamp(27px,2.5vw,36px);margin:8px 0 14px}
+button,input,select{font:inherit;color:inherit;border:1px solid var(--line);border-radius:5px;background:white;padding:8px 11px;max-width:100%}
+button,select{cursor:pointer}
+button:hover,a.card:hover{background:var(--soft)}
+:focus-visible{outline:3px solid #ca811a;outline-offset:2px}
+nav{justify-content:start;gap:6px;padding:15px 4vw;font-size:14px}
+nav button[aria-pressed=true]{color:white;background:var(--accent);border-color:var(--accent)}
+main{display:grid;grid-template-columns:minmax(335px,36%) 1fr;gap:4vw;padding:0 4vw 30px}
+aside{align-self:start;position:sticky;top:10px;border:1px solid var(--line);background:white;border-radius:9px;overflow:hidden}
+.filters{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:7px;padding:13px;background:#f2f5f2;font-size:14px}
+.filters>input{grid-column:span 2}
+#count{padding:7px 15px;font-size:13px;color:var(--muted);border-top:1px solid var(--line)}
+#items{height:calc(100vh - 352px);min-height:290px;overflow:auto;scrollbar-gutter:stable}
+.card{display:grid;grid-template-columns:52px 1fr auto;align-items:baseline;gap:5px;text-decoration:none;font-size:14px;color:var(--ink);padding:11px 12px;border-top:1px solid #ecedea}
+.card.current{background:var(--soft);box-shadow:inset 4px 0 var(--accent)}
+b,code{font-family:Consolas,monospace;color:var(--accent)}
+.card small{font:600 12px monospace;color:var(--muted)}
+article{padding:10px 0;max-width:850px;min-width:0;overflow-wrap:anywhere}
+article p{margin:10px 0 17px}
+#statement{font-size:18px}
+#tag{font-size:14px;padding:4px 10px;background:#e7eeec;border-radius:5px}
+#tag.open{background:#f6e7c8;color:#71440b}
+h3,.label{color:var(--muted)}
+h3{margin:22px 0 10px;border-top:1px solid var(--line);padding-top:16px}
+.links{display:flex;gap:7px;flex-wrap:wrap}
+.jump{border:1px solid #b8d3ca;border-radius:5px;background:#fff;display:inline-block;padding:6px 10px;text-decoration:none;font-size:14px}
+.jump:hover{background:var(--soft)}
+.or{font:italic 18px Georgia;color:var(--muted);margin:8px 3px}
+#section{font-size:14px;color:var(--muted);margin-top:18px}
+#refs{font-size:14px;display:flex;flex-wrap:wrap;gap:8px 14px}
+details{font-size:14px;color:var(--muted);margin-top:16px}
+summary{cursor:pointer}
+#routes{margin:12px 0 0;display:flex;flex-wrap:wrap;gap:8px;font-size:14px}
+@media(max-width:800px){main{display:block}aside{position:static}#items{height:23vh;min-height:120px}article{padding-top:25px}nav button{font-size:13px;padding:6px}#statement{font-size:16px}}
+</style>
+</head>
+<body>
+<header><div><section><span>The Daily Palindrome</span><h1>Decimal reverse-and-add</h1></section><a href="README.md">Research order and status key</a></div></header>
+<nav id="branches" aria-label="Research blocks"></nav>
+<main>
+<aside>
+<div class="filters">
+<input id="query" type="search" placeholder="Find an ID, lemma or source" aria-label="Search entries">
+<select id="state" aria-label="Filter by state"><option value="">All states</option></select>
+<button id="reset">Reset</button>
+</div>
+<div id="count" aria-live="polite"></div>
+<div id="items"></div>
+</aside>
+<article id="detail" tabindex="-1">
+<div class="between"><b id="code"></b><span id="tag"></span></div>
+<div id="section"></div><h2 id="title"></h2>
+<p id="statement"></p>
+<div id="notes"></div>
+<h3>Inputs</h3><div id="needs"></div>
+<h3>Used by</h3><div id="uses" class="links"></div>
+<h3>Sources</h3><div id="refs"></div>
+<h3>Open conclusions</h3><div id="routes"></div>
+<details><summary>How to follow a route</summary>
+<p>Inputs on the same line belong together. Each alternative requires its own proof. For a search, only an outcome with the required conclusion counts. The links show the proposed reasoning. They do not certify the implications.</p>
+<p>Search and filters change the list on the left. The selected entry stays open until you choose another. Use your browser history to retrace a path.</p>
+</details>
+</article>
+</main>
+<script id="map" type="application/json">@@MAP@@</script>
+<script>
+"use strict";
+const el=id=>document.getElementById(id);
+const {entries,states,notes}=JSON.parse(el("map").textContent);
+const rows=Object.values(entries);
+const make=(name,text,cls="")=>{
+  const n=document.createElement(name);
+  n.textContent=text;
+  n.className=cls;
+  return n;
+};
+const link=(text,href,cls="")=>{const a=make("a",text,cls);a.href=href;return a;};
+let current,branch="";
+function jump(id){
+  const a=link("", "#"+id, "jump");
+  a.append(make("b",id), "  "+entries[id].title);
+  a.title=states[entries[id].state];
+  return a;
+}
+function filters(){
+  const q=el("query").value.trim().toLowerCase();
+  const matches=rows.filter(n=>n.id.startsWith(branch) &&
+    (!el("state").value||n.state===el("state").value) &&
+    (!q||[n.id,n.section,n.title,n.body,...n.sources.flat()].join(" ").toLowerCase().includes(q)));
+  el("count").textContent=matches.length+" of "+rows.length+" entries";
+  el("items").replaceChildren();
+  for(const n of matches){
+    const a=link("","#"+n.id,"card"+(current===n.id?" current":""));
+    a.append(make("b",n.id),make("span",n.title),make("small",n.state));
+    a.title=states[n.state];
+    if(current===n.id)a.setAttribute("aria-current","true");
+    el("items").append(a);
+  }
+  for(const n of el("branches").children)n.setAttribute("aria-pressed",String(branch===n.dataset.branch));
+}
+function show(){
+  const id=location.hash.slice(1);
+  current=Object.hasOwn(entries,id)?id:"F1g";
+  const n=entries[current];
+  el("code").textContent=n.id;
+  el("title").textContent=n.title;
+  el("statement").textContent=n.body;
+  el("section").textContent=n.section;
+  el("tag").textContent=n.state+" · "+states[n.state];
+  el("tag").className=/^(P|Goal)/.test(n.state)?"open":"";
+  el("needs").replaceChildren();
+  if(!n.paths.length)el("needs").textContent="No earlier entry required.";
+  n.paths.forEach((p,i)=>{
+    if(i)el("needs").append(make("div","or","or"));
+    const g=make("div","","links");g.append(...p.map(jump));el("needs").append(g);
+  });
+  el("uses").replaceChildren(...n.usedBy.map(jump));
+  if(!n.usedBy.length)el("uses").textContent="No outgoing dependency recorded.";
+  el("refs").replaceChildren(...n.sources.map(([label,url])=>link(label,url)),link("Read block "+current[0],current[0]+".md#"+current.toLowerCase()));
+  el("notes").replaceChildren();
+  if(notes[n.section].length){
+    const d=make("details","");
+    d.append(make("summary","Definitions and context"),...notes[n.section].map(s=>make("p",s)));
+    el("notes").append(d);
+  }
+  filters();
+  const picked=el("items").querySelector(".current");
+  if(picked)el("items").scrollTop=picked.offsetTop-el("items").offsetTop-50;
+  if(id)el("detail").scrollIntoView({block:"start"});
+}
+for(const [state,label] of Object.entries(states))el("state").add(new Option(state+" · "+label,state));
+for(const [id,title] of [["","All blocks"],["F","F · Shared results"],["G","G · Decimal existence"],["H","H · Decide 196"],["I","I · Termination"]]){
+  const button=make("button",title);button.dataset.branch=id;
+  button.onclick=()=>{branch=id;filters();el("items").scrollTop=0;};el("branches").append(button);
+}
+el("routes").append(...["G0","H0","Hhit","Hmin","I0"].map(jump));
+el("query").oninput=filters;el("state").onchange=filters;
+el("reset").onclick=()=>{el("query").value="";el("state").value=branch="";filters();};
+window.addEventListener("hashchange",show);
+show();
+</script>
+</body>
+</html>

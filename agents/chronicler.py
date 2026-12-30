@@ -154,10 +154,41 @@ class Chronicler:
         index_file = os.path.join(self.site_dir, "dispatches.json")
         self._atomic_write_text(index_file, json.dumps(entries, indent=2) + "\n")
 
-        # Mirror pm_state.json for graph visualization
+        # Publish only the fields consumed by the graph and blackboard.
         state_src = os.path.join(os.path.dirname(self.dispatches_dir), "pm_state.json")
         if os.path.exists(state_src):
-            self._atomic_copy(state_src, os.path.join(self.site_dir, "pm_state.json"))
+            with open(state_src, "r", encoding="utf-8") as state_file:
+                state = json.load(state_file)
+            public_frontier = []
+            for item in state.get("frontier", []):
+                public_item = {
+                    key: item[key] for key in (
+                        "id", "title", "status", "module", "lemma_name",
+                        "declaration_name", "dependencies"
+                    ) if key in item
+                }
+                task_type = item.get("empirical_task", {}).get("type")
+                if task_type:
+                    public_item["empirical_task"] = {"type": task_type}
+                certificate_id = item.get("last_telemetry", {}).get("certificate_id")
+                if certificate_id:
+                    public_item["last_telemetry"] = {"certificate_id": certificate_id}
+                public_frontier.append(public_item)
+            public_cycles = [{
+                key: cycle[key] for key in (
+                    "cycle", "certified_items", "empirical_tests", "article"
+                ) if key in cycle
+            } for cycle in state.get("daily_cycles", [])]
+            public_state = {
+                "current_cycle": state.get("current_cycle", 1),
+                "frontier": public_frontier,
+                "proven_knowledge_base": state.get("proven_knowledge_base", []),
+                "daily_cycles": public_cycles,
+            }
+            self._atomic_write_text(
+                os.path.join(self.site_dir, "pm_state.json"),
+                json.dumps(public_state, indent=2) + "\n"
+            )
 
     def _build_abstract(
         self,
@@ -213,13 +244,14 @@ class Chronicler:
         certified_lemmas: List[Dict[str, Any]],
         empirical_results: List[Dict[str, Any]],
         open_conjectures: List[Dict[str, Any]],
-        lead_theorem_code: str
+        lead_theorem_code: str,
+        publication_date: str = None,
     ) -> str:
         """
         Renders a publication-ready research volume in GitHub Flavored Markdown
         ready for publishing to the website / documentation portal.
         """
-        date_str = datetime.now().strftime("%Y-%m-%d")
+        date_str = publication_date or datetime.now().strftime("%Y-%m-%d")
         filename = f"volume_{cycle_number:02d}_{date_str}.md"
         filepath = os.path.join(self.dispatches_dir, filename)
 
@@ -228,7 +260,7 @@ class Chronicler:
         # Build dynamic abstract from cycle data
         abstract = self._build_abstract(theme, certified_lemmas, empirical_results, open_conjectures)
 
-        content = f"""# The Daily Palindrome — Vol. {cycle_number:02d}
+        content = f"""# The Daily Palindrome: Vol. {cycle_number:02d}
 
 ## 1. Main Findings
 
@@ -370,11 +402,11 @@ The curriculum contains **{outlook.get('frontier_count', 0)}** tracked items acr
 
 {chr(10).join(status_lines)}
 
-## Advancements
+## Certified Findings Reviewed
 
 {chr(10).join(advancement_lines)}
 
-## Plan for the Week Ahead
+## New Research Plan
 
 {chr(10).join(priority_lines)}
 

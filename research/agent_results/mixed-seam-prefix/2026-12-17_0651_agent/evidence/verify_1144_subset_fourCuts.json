@@ -1,0 +1,27 @@
+{
+  "verified_subset_inclusion": true,
+  "attached_states_total": 1144,
+  "scc_breakdown": [
+    {
+      "sccIdx": 0,
+      "size": 20
+    },
+    {
+      "sccIdx": 1,
+      "size": 20
+    },
+    {
+      "sccIdx": 2,
+      "size": 1104
+    }
+  ],
+  "fourCuts_cut_ids": 22599,
+  "fourCuts_expanded_8step_states": 244768,
+  "matched_in_fourCuts": 1144,
+  "missing_from_fourCuts": 0,
+  "elapsed_sec": 17.71,
+  "implied_unconditional_theorem": {
+    "w5_I0_odd_pin_wo1_all_2_48_pulses": "M = 0..24 CLOSED (0 hits) across ALL 1,144 attached states (and all 22,599 period-4 cuts!)",
+    "w5_I0_even_pin_wo0_all_2_48_pulses": "M = 0..23 CLOSED (0 hits) across ALL 1,144 attached states (and all 22,599 period-4 cuts!)"
+  }
+}

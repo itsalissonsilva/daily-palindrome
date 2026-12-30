@@ -1,0 +1,66 @@
+{
+  "b2_bulk1_e1_a0": {
+    "base": 2,
+    "bulk": 1,
+    "e_bulk": 1,
+    "a_bulk": 0,
+    "cycles": [],
+    "slow_count": 0
+  },
+  "b2_bulk1_e0_a1": {
+    "base": 2,
+    "bulk": 1,
+    "e_bulk": 0,
+    "a_bulk": 1,
+    "cycles": [],
+    "slow_count": 0
+  },
+  "b2_bulk2_e1_a1": {
+    "base": 2,
+    "bulk": 2,
+    "e_bulk": 1,
+    "a_bulk": 1,
+    "cycles": [],
+    "slow_count": 0
+  },
+  "b11_bulk10_e1_a0": {
+    "base": 11,
+    "bulk": 10,
+    "e_bulk": 1,
+    "a_bulk": 0,
+    "cycles": [],
+    "slow_count": 0
+  },
+  "b10_bulk9_e1_a0_L3": {
+    "base": 10,
+    "bulk": 9,
+    "e_bulk": 1,
+    "a_bulk": 0,
+    "cycles": [],
+    "slow_count": 0
+  },
+  "b10_bulk9_e0_a1_L3": {
+    "base": 10,
+    "bulk": 9,
+    "e_bulk": 0,
+    "a_bulk": 1,
+    "cycles": [],
+    "slow_count": 0
+  },
+  "b10_bulk18_e1_a1_L3": {
+    "base": 10,
+    "bulk": 18,
+    "e_bulk": 1,
+    "a_bulk": 1,
+    "cycles": [],
+    "slow_count": 0
+  },
+  "b4_bulk3_e1_a0": {
+    "base": 4,
+    "bulk": 3,
+    "e_bulk": 1,
+    "a_bulk": 0,
+    "cycles": [],
+    "slow_count": 0
+  }
+}

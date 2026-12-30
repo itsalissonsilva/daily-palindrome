@@ -8,3 +8,36 @@ formal/.lake/
 dist/
 .openai/
 *.tar.gz
+
+# Local site checkouts and deployment packages
+/.site-*/
+/.sites-*/
+/.blog-*/
+/.collection-source-*/
+/.paper-*-release-*/
+/.papers-source-*/
+/.release-titles-*/
+/.releases-*/
+/.revision-source-*/
+/.site-package-*.tar
+
+# Test scratch space and temporary Lean probes
+/.tmp*/
+/.test-*/
+/formal/.tmp/
+/formal/.continuum_verify_*.lean
+
+# Generated search tables, solver inputs and native build outputs
+/research/agent_results/**/*.bin
+/research/agent_results/**/*.smt2
+/research/agent_results/**/*.exe
+/research/agent_results/**/*.o
+/research/agent_results/**/*.pdb
+/research/agent_results/**/evidence/external/*
+!/research/agent_results/**/evidence/external/manifest.json
+
+# Local submission packages
+/manuscripts/submission/
+/manuscripts/*.log
+/manuscripts/*.zip
+/research/tensor_termination/*.zip

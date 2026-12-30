@@ -1,0 +1,460 @@
+[
+  {
+    "batch_id": "interior_bridge_3per_w6_blk9",
+    "family": "self_similar_3periodic_4_10_10",
+    "width": 6,
+    "blocks": 9,
+    "status": "unsat",
+    "unsat_sectors": 6,
+    "sat_sectors": 0,
+    "unknown_sectors": 0,
+    "wall_sec": 69.29,
+    "sectors": [
+      {
+        "width": 6,
+        "blocks": 9,
+        "complement": 0,
+        "motif": [
+          4,
+          1,
+          1
+        ],
+        "relax_control": false,
+        "status": "unsat",
+        "sec": 10.86
+      },
+      {
+        "width": 6,
+        "blocks": 9,
+        "complement": 0,
+        "motif": [
+          1,
+          4,
+          1
+        ],
+        "relax_control": false,
+        "status": "unsat",
+        "sec": 10.96
+      },
+      {
+        "width": 6,
+        "blocks": 9,
+        "complement": 0,
+        "motif": [
+          1,
+          1,
+          4
+        ],
+        "relax_control": false,
+        "status": "unsat",
+        "sec": 11.01
+      },
+      {
+        "width": 6,
+        "blocks": 9,
+        "complement": 1,
+        "motif": [
+          4,
+          1,
+          1
+        ],
+        "relax_control": false,
+        "status": "unsat",
+        "sec": 10.97
+      },
+      {
+        "width": 6,
+        "blocks": 9,
+        "complement": 1,
+        "motif": [
+          1,
+          4,
+          1
+        ],
+        "relax_control": false,
+        "status": "unsat",
+        "sec": 11.07
+      },
+      {
+        "width": 6,
+        "blocks": 9,
+        "complement": 1,
+        "motif": [
+          1,
+          1,
+          4
+        ],
+        "relax_control": false,
+        "status": "unsat",
+        "sec": 11.12
+      }
+    ]
+  },
+  {
+    "batch_id": "interior_bridge_3per_w7_blk9",
+    "family": "self_similar_3periodic_4_10_10",
+    "width": 7,
+    "blocks": 9,
+    "status": "unsat",
+    "unsat_sectors": 6,
+    "sat_sectors": 0,
+    "unknown_sectors": 0,
+    "wall_sec": 110.08,
+    "sectors": [
+      {
+        "width": 7,
+        "blocks": 9,
+        "complement": 0,
+        "motif": [
+          4,
+          1,
+          1
+        ],
+        "relax_control": false,
+        "status": "unsat",
+        "sec": 14.41
+      },
+      {
+        "width": 7,
+        "blocks": 9,
+        "complement": 0,
+        "motif": [
+          1,
+          4,
+          1
+        ],
+        "relax_control": false,
+        "status": "unsat",
+        "sec": 16.46
+      },
+      {
+        "width": 7,
+        "blocks": 9,
+        "complement": 0,
+        "motif": [
+          1,
+          1,
+          4
+        ],
+        "relax_control": false,
+        "status": "unsat",
+        "sec": 21.26
+      },
+      {
+        "width": 7,
+        "blocks": 9,
+        "complement": 1,
+        "motif": [
+          4,
+          1,
+          1
+        ],
+        "relax_control": false,
+        "status": "unsat",
+        "sec": 16.03
+      },
+      {
+        "width": 7,
+        "blocks": 9,
+        "complement": 1,
+        "motif": [
+          1,
+          4,
+          1
+        ],
+        "relax_control": false,
+        "status": "unsat",
+        "sec": 19.53
+      },
+      {
+        "width": 7,
+        "blocks": 9,
+        "complement": 1,
+        "motif": [
+          1,
+          1,
+          4
+        ],
+        "relax_control": false,
+        "status": "unsat",
+        "sec": 18.46
+      }
+    ]
+  },
+  {
+    "batch_id": "interior_bridge_3per_w8_blk9",
+    "family": "self_similar_3periodic_4_10_10",
+    "width": 8,
+    "blocks": 9,
+    "status": "unsat",
+    "unsat_sectors": 6,
+    "sat_sectors": 0,
+    "unknown_sectors": 0,
+    "wall_sec": 169.44,
+    "sectors": [
+      {
+        "width": 8,
+        "blocks": 9,
+        "complement": 0,
+        "motif": [
+          4,
+          1,
+          1
+        ],
+        "relax_control": false,
+        "status": "unsat",
+        "sec": 33.72
+      },
+      {
+        "width": 8,
+        "blocks": 9,
+        "complement": 0,
+        "motif": [
+          1,
+          4,
+          1
+        ],
+        "relax_control": false,
+        "status": "unsat",
+        "sec": 30.72
+      },
+      {
+        "width": 8,
+        "blocks": 9,
+        "complement": 0,
+        "motif": [
+          1,
+          1,
+          4
+        ],
+        "relax_control": false,
+        "status": "unsat",
+        "sec": 21.57
+      },
+      {
+        "width": 8,
+        "blocks": 9,
+        "complement": 1,
+        "motif": [
+          4,
+          1,
+          1
+        ],
+        "relax_control": false,
+        "status": "unsat",
+        "sec": 25.33
+      },
+      {
+        "width": 8,
+        "blocks": 9,
+        "complement": 1,
+        "motif": [
+          1,
+          4,
+          1
+        ],
+        "relax_control": false,
+        "status": "unsat",
+        "sec": 29.06
+      },
+      {
+        "width": 8,
+        "blocks": 9,
+        "complement": 1,
+        "motif": [
+          1,
+          1,
+          4
+        ],
+        "relax_control": false,
+        "status": "unsat",
+        "sec": 25.14
+      }
+    ]
+  },
+  {
+    "batch_id": "interior_bridge_3per_w9_blk9",
+    "family": "self_similar_3periodic_4_10_10",
+    "width": 9,
+    "blocks": 9,
+    "status": "unsat",
+    "unsat_sectors": 6,
+    "sat_sectors": 0,
+    "unknown_sectors": 0,
+    "wall_sec": 513.22,
+    "sectors": [
+      {
+        "width": 9,
+        "blocks": 9,
+        "complement": 0,
+        "motif": [
+          4,
+          1,
+          1
+        ],
+        "relax_control": false,
+        "status": "unsat",
+        "sec": 108.63
+      },
+      {
+        "width": 9,
+        "blocks": 9,
+        "complement": 0,
+        "motif": [
+          1,
+          4,
+          1
+        ],
+        "relax_control": false,
+        "status": "unsat",
+        "sec": 46.98
+      },
+      {
+        "width": 9,
+        "blocks": 9,
+        "complement": 0,
+        "motif": [
+          1,
+          1,
+          4
+        ],
+        "relax_control": false,
+        "status": "unsat",
+        "sec": 82.96
+      },
+      {
+        "width": 9,
+        "blocks": 9,
+        "complement": 1,
+        "motif": [
+          4,
+          1,
+          1
+        ],
+        "relax_control": false,
+        "status": "unsat",
+        "sec": 131.53
+      },
+      {
+        "width": 9,
+        "blocks": 9,
+        "complement": 1,
+        "motif": [
+          1,
+          4,
+          1
+        ],
+        "relax_control": false,
+        "status": "unsat",
+        "sec": 52.57
+      },
+      {
+        "width": 9,
+        "blocks": 9,
+        "complement": 1,
+        "motif": [
+          1,
+          1,
+          4
+        ],
+        "relax_control": false,
+        "status": "unsat",
+        "sec": 87.53
+      }
+    ]
+  },
+  {
+    "batch_id": "interior_bridge_3per_w10_blk9",
+    "family": "self_similar_3periodic_4_10_10",
+    "width": 10,
+    "blocks": 9,
+    "status": "unknown",
+    "unsat_sectors": 3,
+    "sat_sectors": 0,
+    "unknown_sectors": 3,
+    "wall_sec": 1952.14,
+    "sectors": [
+      {
+        "width": 10,
+        "blocks": 9,
+        "complement": 0,
+        "motif": [
+          4,
+          1,
+          1
+        ],
+        "relax_control": false,
+        "status": "unsat",
+        "sec": 259.95
+      },
+      {
+        "width": 10,
+        "blocks": 9,
+        "complement": 0,
+        "motif": [
+          1,
+          4,
+          1
+        ],
+        "relax_control": false,
+        "status": "unknown",
+        "sec": 361.7,
+        "reason": "timeout"
+      },
+      {
+        "width": 10,
+        "blocks": 9,
+        "complement": 0,
+        "motif": [
+          1,
+          1,
+          4
+        ],
+        "relax_control": false,
+        "status": "unknown",
+        "sec": 365.04,
+        "reason": "timeout"
+      },
+      {
+        "width": 10,
+        "blocks": 9,
+        "complement": 1,
+        "motif": [
+          4,
+          1,
+          1
+        ],
+        "relax_control": false,
+        "status": "unsat",
+        "sec": 292.3
+      },
+      {
+        "width": 10,
+        "blocks": 9,
+        "complement": 1,
+        "motif": [
+          1,
+          4,
+          1
+        ],
+        "relax_control": false,
+        "status": "unknown",
+        "sec": 363.3,
+        "reason": "timeout"
+      },
+      {
+        "width": 10,
+        "blocks": 9,
+        "complement": 1,
+        "motif": [
+          1,
+          1,
+          4
+        ],
+        "relax_control": false,
+        "status": "unsat",
+        "sec": 302.32
+      }
+    ]
+  }
+]

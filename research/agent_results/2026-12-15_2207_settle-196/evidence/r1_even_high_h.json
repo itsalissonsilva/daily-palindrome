@@ -1,0 +1,43 @@
+{
+  "best_d": 23,
+  "by_H": {
+    "70": {
+      "H": 70,
+      "init": 3313,
+      "max_k": 2,
+      "d_tot": 19,
+      "trace": [
+        [
+          "GGGSSSSGSSSG",
+          26457
+        ],
+        [
+          "GGGSSSSGSSSGSSSG",
+          8551
+        ]
+      ],
+      "witness": null
+    },
+    "74": {
+      "H": 74,
+      "init": 4312,
+      "max_k": 3,
+      "d_tot": 23,
+      "trace": [
+        [
+          "GGGSSSSGSSSG",
+          35876
+        ],
+        [
+          "GGGSSSSGSSSGSSSG",
+          14400
+        ],
+        [
+          "GGGSSSSGSSSGSSSGSSSG",
+          942
+        ]
+      ],
+      "witness": null
+    }
+  }
+}

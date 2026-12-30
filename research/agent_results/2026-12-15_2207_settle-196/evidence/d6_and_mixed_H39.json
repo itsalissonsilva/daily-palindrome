@@ -1,0 +1,96 @@
+{
+  "depth6_all_f": {
+    "w_dead_L2": [
+      "GGGSGG",
+      "GGSSGG",
+      "GSGSGG",
+      "GSSSSS",
+      "SGGSGG",
+      "SGSSGG",
+      "SSGGGG",
+      "SSGSGG"
+    ],
+    "f_dead_L1": [
+      "GGGSGG",
+      "GGSSGG",
+      "GGSSSS",
+      "GSGSGG",
+      "GSSSSS",
+      "SGGSGG",
+      "SGSSGG",
+      "SGSSSS",
+      "SSGGGG",
+      "SSGSGG"
+    ],
+    "f_dead_L2": [
+      "GGGSGG",
+      "GGSSGG",
+      "GGSSSS",
+      "GSGSGG",
+      "GSSSSS",
+      "SGGSGG",
+      "SGSSGG",
+      "SGSSSS",
+      "SSGGGG",
+      "SSGSGG"
+    ],
+    "f_only_L2": [
+      "GGSSSS",
+      "SGSSSS"
+    ],
+    "suspects_H_le_8": {
+      "F_even": [],
+      "F_odd": []
+    },
+    "confirmed_exact_dead": {
+      "F_even": [],
+      "F_odd": []
+    },
+    "elapsed_s": 1.5
+  },
+  "mixed_H39": {
+    "H": 39,
+    "endW": 83,
+    "expanded": 16,
+    "remaining_queue": 0,
+    "capped": 0,
+    "max_depth": 23,
+    "best_witness": {
+      "seed": "1355533145095764030633221904102454163982614542013091112260204674805412255520",
+      "start_width": 76,
+      "end_width": 83,
+      "depth": 23,
+      "schedule": "GGGSSSSGSSSGSSSGSSSGSSS",
+      "earlier_F_steps": []
+    },
+    "schedules_by_depth": {
+      "15": [
+        "GGGSSSSGSSSGSSS"
+      ],
+      "16": [
+        "GGGSSSSGSSSGSSSG"
+      ],
+      "17": [
+        "GGGSSSSGSSSGSSSGS"
+      ],
+      "18": [
+        "GGGSSSSGSSSGSSSGSS"
+      ],
+      "19": [
+        "GGGSSSSGSSSGSSSGSSS"
+      ],
+      "20": [
+        "GGGSSSSGSSSGSSSGSSSG"
+      ],
+      "21": [
+        "GGGSSSSGSSSGSSSGSSSGS"
+      ],
+      "22": [
+        "GGGSSSSGSSSGSSSGSSSGSS"
+      ],
+      "23": [
+        "GGGSSSSGSSSGSSSGSSSGSSS"
+      ]
+    }
+  }
+}

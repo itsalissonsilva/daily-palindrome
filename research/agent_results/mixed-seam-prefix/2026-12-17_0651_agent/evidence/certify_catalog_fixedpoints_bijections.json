@@ -1,0 +1,351 @@
+{
+  "nProved": 6,
+  "total": 11,
+  "results": [
+    {
+      "name": "w3_C0_14_0",
+      "L": 8,
+      "P": 48,
+      "distinctPins": 2,
+      "allCertified": false,
+      "pinCerts": [
+        {
+          "pin": 0,
+          "cert": null,
+          "hits": 0,
+          "lastEdges": "13:17490"
+        },
+        {
+          "pin": 1,
+          "cert": null,
+          "hits": 0,
+          "lastEdges": "14:17490"
+        }
+      ]
+    },
+    {
+      "name": "w6_L14_1_p56",
+      "L": 14,
+      "P": 56,
+      "distinctPins": 1,
+      "allCertified": true,
+      "pinCerts": [
+        {
+          "pin": 0,
+          "cert": {
+            "d1": 7,
+            "d2": 8,
+            "step": 1,
+            "dt": 12,
+            "totalVerts": 438,
+            "totalEdges": 986,
+            "maxBucket": 1,
+            "phys3HitsUpToD2": 0
+          },
+          "hits": 0,
+          "lastEdges": "8:986"
+        }
+      ]
+    },
+    {
+      "name": "L12_birth_0_p54",
+      "L": 12,
+      "P": 54,
+      "distinctPins": 6,
+      "allCertified": true,
+      "pinCerts": [
+        {
+          "pin": 0,
+          "cert": {
+            "d1": 9,
+            "d2": 15,
+            "step": 6,
+            "dt": 27,
+            "totalVerts": 1076,
+            "totalEdges": 2762,
+            "maxBucket": 1,
+            "phys3HitsUpToD2": 0
+          },
+          "hits": 0,
+          "lastEdges": "15:2762"
+        },
+        {
+          "pin": 1,
+          "cert": {
+            "d1": 10,
+            "d2": 16,
+            "step": 6,
+            "dt": 27,
+            "totalVerts": 1076,
+            "totalEdges": 2762,
+            "maxBucket": 1,
+            "phys3HitsUpToD2": 0
+          },
+          "hits": 0,
+          "lastEdges": "16:2762"
+        },
+        {
+          "pin": 2,
+          "cert": {
+            "d1": 11,
+            "d2": 17,
+            "step": 6,
+            "dt": 27,
+            "totalVerts": 1076,
+            "totalEdges": 2762,
+            "maxBucket": 1,
+            "phys3HitsUpToD2": 0
+          },
+          "hits": 0,
+          "lastEdges": "17:2762"
+        },
+        {
+          "pin": 3,
+          "cert": {
+            "d1": 12,
+            "d2": 18,
+            "step": 6,
+            "dt": 27,
+            "totalVerts": 1076,
+            "totalEdges": 2762,
+            "maxBucket": 1,
+            "phys3HitsUpToD2": 0
+          },
+          "hits": 0,
+          "lastEdges": "18:2762"
+        },
+        {
+          "pin": 4,
+          "cert": {
+            "d1": 13,
+            "d2": 19,
+            "step": 6,
+            "dt": 27,
+            "totalVerts": 1076,
+            "totalEdges": 2762,
+            "maxBucket": 1,
+            "phys3HitsUpToD2": 0
+          },
+          "hits": 0,
+          "lastEdges": "19:2762"
+        },
+        {
+          "pin": 5,
+          "cert": {
+            "d1": 8,
+            "d2": 14,
+            "step": 6,
+            "dt": 27,
+            "totalVerts": 1076,
+            "totalEdges": 2762,
+            "maxBucket": 1,
+            "phys3HitsUpToD2": 0
+          },
+          "hits": 0,
+          "lastEdges": "14:2762"
+        }
+      ]
+    },
+    {
+      "name": "L12_birth_2_p24",
+      "L": 12,
+      "P": 24,
+      "distinctPins": 4,
+      "allCertified": true,
+      "pinCerts": [
+        {
+          "pin": 0,
+          "cert": {
+            "d1": 13,
+            "d2": 17,
+            "step": 4,
+            "dt": 16,
+            "totalVerts": 473,
+            "totalEdges": 1200,
+            "maxBucket": 1,
+            "phys3HitsUpToD2": 0
+          },
+          "hits": 0,
+          "lastEdges": "17:1200"
+        },
+        {
+          "pin": 1,
+          "cert": {
+            "d1": 12,
+            "d2": 16,
+            "step": 4,
+            "dt": 16,
+            "totalVerts": 473,
+            "totalEdges": 1200,
+            "maxBucket": 1,
+            "phys3HitsUpToD2": 0
+          },
+          "hits": 0,
+          "lastEdges": "16:1200"
+        },
+        {
+          "pin": 2,
+          "cert": {
+            "d1": 13,
+            "d2": 17,
+            "step": 4,
+            "dt": 16,
+            "totalVerts": 473,
+            "totalEdges": 1200,
+            "maxBucket": 1,
+            "phys3HitsUpToD2": 0
+          },
+          "hits": 0,
+          "lastEdges": "17:1200"
+        },
+        {
+          "pin": 3,
+          "cert": {
+            "d1": 11,
+            "d2": 15,
+            "step": 4,
+            "dt": 16,
+            "totalVerts": 382,
+            "totalEdges": 957,
+            "maxBucket": 1,
+            "phys3HitsUpToD2": 0
+          },
+          "hits": 0,
+          "lastEdges": "15:957"
+        }
+      ]
+    },
+    {
+      "name": "L8_birth_3_p48",
+      "L": 8,
+      "P": 48,
+      "distinctPins": 1,
+      "allCertified": false,
+      "pinCerts": [
+        {
+          "pin": 0,
+          "cert": null,
+          "hits": 0,
+          "lastEdges": "15:15710"
+        }
+      ]
+    },
+    {
+      "name": "L8_birth_4_p48",
+      "L": 8,
+      "P": 48,
+      "distinctPins": 1,
+      "allCertified": false,
+      "pinCerts": [
+        {
+          "pin": 0,
+          "cert": null,
+          "hits": 0,
+          "lastEdges": "15:15710"
+        }
+      ]
+    },
+    {
+      "name": "L8_birth_5_p48",
+      "L": 8,
+      "P": 48,
+      "distinctPins": 1,
+      "allCertified": true,
+      "pinCerts": [
+        {
+          "pin": 0,
+          "cert": {
+            "d1": 17,
+            "d2": 18,
+            "step": 1,
+            "dt": 6,
+            "totalVerts": 2880,
+            "totalEdges": 7180,
+            "maxBucket": 1,
+            "phys3HitsUpToD2": 0
+          },
+          "hits": 0,
+          "lastEdges": "18:7180"
+        }
+      ]
+    },
+    {
+      "name": "L8_birth_16_p48",
+      "L": 8,
+      "P": 48,
+      "distinctPins": 1,
+      "allCertified": false,
+      "pinCerts": [
+        {
+          "pin": 0,
+          "cert": null,
+          "hits": 0,
+          "lastEdges": "12:18381"
+        }
+      ]
+    },
+    {
+      "name": "L8_birth_20_p48",
+      "L": 8,
+      "P": 48,
+      "distinctPins": 1,
+      "allCertified": false,
+      "pinCerts": [
+        {
+          "pin": 0,
+          "cert": null,
+          "hits": 0,
+          "lastEdges": "12:18385"
+        }
+      ]
+    },
+    {
+      "name": "L8_birth_21_p16",
+      "L": 8,
+      "P": 16,
+      "distinctPins": 1,
+      "allCertified": true,
+      "pinCerts": [
+        {
+          "pin": 0,
+          "cert": {
+            "d1": 11,
+            "d2": 12,
+            "step": 1,
+            "dt": 6,
+            "totalVerts": 564,
+            "totalEdges": 1413,
+            "maxBucket": 1,
+            "phys3HitsUpToD2": 0
+          },
+          "hits": 0,
+          "lastEdges": "12:1413"
+        }
+      ]
+    },
+    {
+      "name": "L8_birth_24_p16",
+      "L": 8,
+      "P": 16,
+      "distinctPins": 1,
+      "allCertified": true,
+      "pinCerts": [
+        {
+          "pin": 0,
+          "cert": {
+            "d1": 11,
+            "d2": 12,
+            "step": 1,
+            "dt": 6,
+            "totalVerts": 564,
+            "totalEdges": 1413,
+            "maxBucket": 1,
+            "phys3HitsUpToD2": 0
+          },
+          "hits": 0,
+          "lastEdges": "12:1413"
+        }
+      ]
+    }
+  ]
+}

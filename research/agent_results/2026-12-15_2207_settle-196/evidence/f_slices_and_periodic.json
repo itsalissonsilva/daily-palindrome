@@ -1,0 +1,1828 @@
+{
+  "constant_rows": {
+    "R_1_even": {
+      "name": "R_1_even",
+      "closed": false,
+      "kraft": false,
+      "bound": null,
+      "expanded": 23,
+      "closed_leaves_count": 18,
+      "open_leaves_count": 6,
+      "open_sample": [
+        {
+          "sched": "GGGSSSSG",
+          "states": 2928,
+          "min_hl": 26
+        },
+        {
+          "sched": "GGSSGSGS",
+          "states": 769,
+          "min_hl": 23
+        },
+        {
+          "sched": "GGSSSGSS",
+          "states": 14159,
+          "min_hl": 14
+        },
+        {
+          "sched": "GGGSSGSSS",
+          "states": 13867,
+          "min_hl": 34
+        },
+        {
+          "sched": "GGGSSSGSG",
+          "states": 8775,
+          "min_hl": 13
+        },
+        {
+          "sched": "GGGSSSGSS",
+          "states": 15835,
+          "min_hl": 14
+        }
+      ],
+      "surviving_by_d": {
+        "0": 1,
+        "1": 1,
+        "2": 2,
+        "3": 4,
+        "4": 3,
+        "5": 3,
+        "6": 4,
+        "7": 6,
+        "8": 2
+      },
+      "elapsed_s": 14.04
+    },
+    "R_2_even": {
+      "name": "R_2_even",
+      "closed": false,
+      "kraft": false,
+      "bound": null,
+      "expanded": 34,
+      "closed_leaves_count": 30,
+      "open_leaves_count": 5,
+      "open_sample": [
+        {
+          "sched": "SGGGSSSGS",
+          "states": 4227,
+          "min_hl": 14
+        },
+        {
+          "sched": "SGGGSSSSG",
+          "states": 2928,
+          "min_hl": 26
+        },
+        {
+          "sched": "SGGSSGSGS",
+          "states": 769,
+          "min_hl": 23
+        },
+        {
+          "sched": "SGGSSSGSS",
+          "states": 14159,
+          "min_hl": 14
+        },
+        {
+          "sched": "SGGGSSGSSS",
+          "states": 13867,
+          "min_hl": 34
+        }
+      ],
+      "surviving_by_d": {
+        "0": 1,
+        "1": 2,
+        "2": 2,
+        "3": 4,
+        "4": 6,
+        "5": 5,
+        "6": 4,
+        "7": 5,
+        "8": 7,
+        "9": 2
+      },
+      "elapsed_s": 12.28
+    },
+    "R_2_odd": {
+      "name": "R_2_odd",
+      "closed": true,
+      "kraft": true,
+      "bound": 0,
+      "expanded": 1,
+      "closed_leaves_count": 2,
+      "open_leaves_count": 0,
+      "open_sample": [],
+      "surviving_by_d": {
+        "0": 1
+      },
+      "elapsed_s": 0.0
+    },
+    "R_3_even": {
+      "name": "R_3_even",
+      "closed": true,
+      "kraft": true,
+      "bound": 4,
+      "expanded": 6,
+      "closed_leaves_count": 7,
+      "open_leaves_count": 0,
+      "open_sample": [],
+      "surviving_by_d": {
+        "0": 1,
+        "1": 2,
+        "2": 1,
+        "3": 1,
+        "4": 1
+      },
+      "elapsed_s": 0.02
+    },
+    "R_4_even": {
+      "name": "R_4_even",
+      "closed": false,
+      "kraft": false,
+      "bound": null,
+      "expanded": 36,
+      "closed_leaves_count": 31,
+      "open_leaves_count": 6,
+      "open_sample": [
+        {
+          "sched": "SGSGSGSSSS",
+          "states": 1121,
+          "min_hl": 2
+        },
+        {
+          "sched": "SSGGGSSGSS",
+          "states": 3704,
+          "min_hl": 34
+        },
+        {
+          "sched": "SSGGGSSSGS",
+          "states": 4227,
+          "min_hl": 14
+        },
+        {
+          "sched": "SSGGGSSSSG",
+          "states": 2928,
+          "min_hl": 26
+        },
+        {
+          "sched": "SSGGSSGSGS",
+          "states": 769,
+          "min_hl": 23
+        },
+        {
+          "sched": "SSGGSSSGSS",
+          "states": 14159,
+          "min_hl": 14
+        }
+      ],
+      "surviving_by_d": {
+        "0": 1,
+        "1": 2,
+        "2": 3,
+        "3": 3,
+        "4": 5,
+        "5": 6,
+        "6": 5,
+        "7": 4,
+        "8": 5,
+        "9": 7,
+        "10": 3
+      },
+      "elapsed_s": 10.07
+    },
+    "R_4_odd": {
+      "name": "R_4_odd",
+      "closed": true,
+      "kraft": true,
+      "bound": 1,
+      "expanded": 2,
+      "closed_leaves_count": 3,
+      "open_leaves_count": 0,
+      "open_sample": [],
+      "surviving_by_d": {
+        "0": 1,
+        "1": 1
+      },
+      "elapsed_s": 0.0
+    },
+    "R_5_even": {
+      "name": "R_5_even",
+      "closed": true,
+      "kraft": true,
+      "bound": 10,
+      "expanded": 13,
+      "closed_leaves_count": 14,
+      "open_leaves_count": 0,
+      "open_sample": [],
+      "surviving_by_d": {
+        "0": 1,
+        "1": 2,
+        "2": 2,
+        "3": 2,
+        "4": 3,
+        "5": 2,
+        "6": 2,
+        "7": 2
+      },
+      "elapsed_s": 3.38
+    },
+    "R_6_even": {
+      "name": "R_6_even",
+      "closed": true,
+      "kraft": true,
+      "bound": 5,
+      "expanded": 10,
+      "closed_leaves_count": 11,
+      "open_leaves_count": 0,
+      "open_sample": [],
+      "surviving_by_d": {
+        "0": 1,
+        "1": 2,
+        "2": 3,
+        "3": 2,
+        "4": 2,
+        "5": 1
+      },
+      "elapsed_s": 0.03
+    },
+    "R_6_odd": {
+      "name": "R_6_odd",
+      "closed": true,
+      "kraft": true,
+      "bound": 0,
+      "expanded": 1,
+      "closed_leaves_count": 2,
+      "open_leaves_count": 0,
+      "open_sample": [],
+      "surviving_by_d": {
+        "0": 1
+      },
+      "elapsed_s": 0.0
+    },
+    "R_7_even": {
+      "name": "R_7_even",
+      "closed": true,
+      "kraft": true,
+      "bound": 9,
+      "expanded": 8,
+      "closed_leaves_count": 9,
+      "open_leaves_count": 0,
+      "open_sample": [],
+      "surviving_by_d": {
+        "0": 1,
+        "1": 2,
+        "2": 2,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1
+      },
+      "elapsed_s": 0.14
+    },
+    "R_8_even": {
+      "name": "R_8_even",
+      "closed": false,
+      "kraft": false,
+      "bound": null,
+      "expanded": 37,
+      "closed_leaves_count": 32,
+      "open_leaves_count": 6,
+      "open_sample": [
+        {
+          "sched": "SSGSGSGSSS",
+          "states": 295,
+          "min_hl": 0
+        },
+        {
+          "sched": "SSSGGGSSGS",
+          "states": 999,
+          "min_hl": 34
+        },
+        {
+          "sched": "SSSGGGSSSG",
+          "states": 1134,
+          "min_hl": 14
+        },
+        {
+          "sched": "SSSGGGSSSS",
+          "states": 3400,
+          "min_hl": 10
+        },
+        {
+          "sched": "SSSGGSSGSG",
+          "states": 222,
+          "min_hl": 23
+        },
+        {
+          "sched": "SSSGGSSSGS",
+          "states": 3821,
+          "min_hl": 14
+        }
+      ],
+      "surviving_by_d": {
+        "0": 1,
+        "1": 2,
+        "2": 3,
+        "3": 4,
+        "4": 4,
+        "5": 6,
+        "6": 7,
+        "7": 7,
+        "8": 4,
+        "9": 5,
+        "10": 7
+      },
+      "elapsed_s": 5.82
+    },
+    "R_8_odd": {
+      "name": "R_8_odd",
+      "closed": true,
+      "kraft": true,
+      "bound": 2,
+      "expanded": 3,
+      "closed_leaves_count": 4,
+      "open_leaves_count": 0,
+      "open_sample": [],
+      "surviving_by_d": {
+        "0": 1,
+        "1": 1,
+        "2": 1
+      },
+      "elapsed_s": 0.0
+    },
+    "R_9_even": {
+      "name": "R_9_even",
+      "closed": false,
+      "kraft": false,
+      "bound": null,
+      "expanded": 20,
+      "closed_leaves_count": 13,
+      "open_leaves_count": 8,
+      "open_sample": [
+        {
+          "sched": "SSSGS",
+          "states": 357,
+          "min_hl": 3
+        },
+        {
+          "sched": "SGSGSG",
+          "states": 3513,
+          "min_hl": 5
+        },
+        {
+          "sched": "SGSGSS",
+          "states": 3345,
+          "min_hl": 7
+        },
+        {
+          "sched": "SGSSGS",
+          "states": 1835,
+          "min_hl": 13
+        },
+        {
+          "sched": "SSGSGS",
+          "states": 2747,
+          "min_hl": 8
+        },
+        {
+          "sched": "SSGSSS",
+          "states": 2329,
+          "min_hl": 4
+        }
+      ],
+      "surviving_by_d": {
+        "0": 1,
+        "1": 2,
+        "2": 3,
+        "3": 4,
+        "4": 5,
+        "5": 7
+      },
+      "elapsed_s": 10.47
+    }
+  },
+  "exp_slices": {
+    "F_le1_even": {
+      "name": "F_le1_even",
+      "closed": false,
+      "kraft": false,
+      "bound": null,
+      "expanded": 16,
+      "closed_leaves_count": 10,
+      "open_leaves_count": 7,
+      "open_sample": [
+        {
+          "sched": "GSSSG",
+          "states": 1255,
+          "min_hl": 8
+        },
+        {
+          "sched": "GGGSSG",
+          "states": 906,
+          "min_hl": 12
+        },
+        {
+          "sched": "GGGSSS",
+          "states": 1044,
+          "min_hl": 3
+        },
+        {
+          "sched": "GGSSGS",
+          "states": 5635,
+          "min_hl": 3
+        },
+        {
+          "sched": "GGSSSG",
+          "states": 5038,
+          "min_hl": 7
+        },
+        {
+          "sched": "GSGSSG",
+          "states": 5599,
+          "min_hl": 8
+        }
+      ],
+      "surviving_by_d": {
+        "0": 1,
+        "1": 1,
+        "2": 2,
+        "3": 4,
+        "4": 4,
+        "5": 4
+      },
+      "elapsed_s": 8.11
+    },
+    "F_le1_odd": {
+      "name": "F_le1_odd",
+      "closed": false,
+      "kraft": false,
+      "bound": null,
+      "expanded": 16,
+      "closed_leaves_count": 10,
+      "open_leaves_count": 7,
+      "open_sample": [
+        {
+          "sched": "GSSSG",
+          "states": 1233,
+          "min_hl": 4
+        },
+        {
+          "sched": "GGGSSG",
+          "states": 893,
+          "min_hl": 6
+        },
+        {
+          "sched": "GGGSSS",
+          "states": 1045,
+          "min_hl": 7
+        },
+        {
+          "sched": "GGSSGS",
+          "states": 5689,
+          "min_hl": 9
+        },
+        {
+          "sched": "GGSSSG",
+          "states": 5115,
+          "min_hl": 11
+        },
+        {
+          "sched": "GSGSSG",
+          "states": 5664,
+          "min_hl": 7
+        }
+      ],
+      "surviving_by_d": {
+        "0": 1,
+        "1": 1,
+        "2": 2,
+        "3": 4,
+        "4": 4,
+        "5": 4
+      },
+      "elapsed_s": 8.36
+    },
+    "F_le2_even": {
+      "name": "F_le2_even",
+      "closed": false,
+      "kraft": false,
+      "bound": null,
+      "expanded": 19,
+      "closed_leaves_count": 8,
+      "open_leaves_count": 12,
+      "open_sample": [
+        {
+          "sched": "SGSG",
+          "states": 673,
+          "min_hl": 5
+        },
+        {
+          "sched": "SGSS",
+          "states": 420,
+          "min_hl": 1
+        },
+        {
+          "sched": "GGGSS",
+          "states": 8946,
+          "min_hl": 2
+        },
+        {
+          "sched": "GGSSG",
+          "states": 3036,
+          "min_hl": 3
+        },
+        {
+          "sched": "GGSSS",
+          "states": 3951,
+          "min_hl": 4
+        },
+        {
+          "sched": "GSGSG",
+          "states": 4083,
+          "min_hl": 0
+        }
+      ],
+      "surviving_by_d": {
+        "0": 1,
+        "1": 2,
+        "2": 3,
+        "3": 6,
+        "4": 7
+      },
+      "elapsed_s": 9.82
+    },
+    "F_le2_odd": {
+      "name": "F_le2_odd",
+      "closed": false,
+      "kraft": false,
+      "bound": null,
+      "expanded": 18,
+      "closed_leaves_count": 8,
+      "open_leaves_count": 11,
+      "open_sample": [
+        {
+          "sched": "SGGS",
+          "states": 1091,
+          "min_hl": 2
+        },
+        {
+          "sched": "SGSG",
+          "states": 633,
+          "min_hl": 2
+        },
+        {
+          "sched": "SGSS",
+          "states": 428,
+          "min_hl": 4
+        },
+        {
+          "sched": "GGGSS",
+          "states": 9198,
+          "min_hl": 4
+        },
+        {
+          "sched": "GGSSG",
+          "states": 3141,
+          "min_hl": 4
+        },
+        {
+          "sched": "GGSSS",
+          "states": 3919,
+          "min_hl": 3
+        }
+      ],
+      "surviving_by_d": {
+        "0": 1,
+        "1": 2,
+        "2": 3,
+        "3": 6,
+        "4": 6
+      },
+      "elapsed_s": 8.1
+    },
+    "F_even_syms_even": {
+      "name": "F_even_syms_even",
+      "closed": false,
+      "kraft": false,
+      "bound": null,
+      "expanded": 20,
+      "closed_leaves_count": 7,
+      "open_leaves_count": 14,
+      "open_sample": [
+        {
+          "sched": "SSGS",
+          "states": 156,
+          "min_hl": 1
+        },
+        {
+          "sched": "SSSG",
+          "states": 164,
+          "min_hl": 0
+        },
+        {
+          "sched": "GSGSG",
+          "states": 8045,
+          "min_hl": 0
+        },
+        {
+          "sched": "GSGSS",
+          "states": 5596,
+          "min_hl": 3
+        },
+        {
+          "sched": "GSSGS",
+          "states": 4530,
+          "min_hl": 1
+        },
+        {
+          "sched": "GSSSG",
+          "states": 3517,
+          "min_hl": 3
+        }
+      ],
+      "surviving_by_d": {
+        "0": 1,
+        "1": 2,
+        "2": 3,
+        "3": 6,
+        "4": 8
+      },
+      "elapsed_s": 8.9
+    },
+    "F_even_syms_odd": {
+      "name": "F_even_syms_odd",
+      "closed": false,
+      "kraft": false,
+      "bound": null,
+      "expanded": 20,
+      "closed_leaves_count": 7,
+      "open_leaves_count": 14,
+      "open_sample": [
+        {
+          "sched": "SSGS",
+          "states": 160,
+          "min_hl": 1
+        },
+        {
+          "sched": "SSSG",
+          "states": 176,
+          "min_hl": 2
+        },
+        {
+          "sched": "GSGSG",
+          "states": 8310,
+          "min_hl": 1
+        },
+        {
+          "sched": "GSGSS",
+          "states": 5518,
+          "min_hl": 1
+        },
+        {
+          "sched": "GSSGS",
+          "states": 4460,
+          "min_hl": 1
+        },
+        {
+          "sched": "GSSSG",
+          "states": 3460,
+          "min_hl": 2
+        }
+      ],
+      "surviving_by_d": {
+        "0": 1,
+        "1": 2,
+        "2": 3,
+        "3": 6,
+        "4": 8
+      },
+      "elapsed_s": 8.38
+    },
+    "F_odd_syms_even": {
+      "name": "F_odd_syms_even",
+      "closed": false,
+      "kraft": false,
+      "bound": null,
+      "expanded": 12,
+      "closed_leaves_count": 4,
+      "open_leaves_count": 9,
+      "open_sample": [
+        {
+          "sched": "SGS",
+          "states": 368,
+          "min_hl": 1
+        },
+        {
+          "sched": "SSG",
+          "states": 259,
+          "min_hl": 1
+        },
+        {
+          "sched": "SSS",
+          "states": 65,
+          "min_hl": 2
+        },
+        {
+          "sched": "GGGS",
+          "states": 9468,
+          "min_hl": 2
+        },
+        {
+          "sched": "GGSS",
+          "states": 3942,
+          "min_hl": 3
+        },
+        {
+          "sched": "GSGS",
+          "states": 2097,
+          "min_hl": 4
+        }
+      ],
+      "surviving_by_d": {
+        "0": 1,
+        "1": 2,
+        "2": 4,
+        "3": 5
+      },
+      "elapsed_s": 8.21
+    },
+    "F_0_and_9_even": {
+      "name": "F_0_and_9_even",
+      "closed": false,
+      "kraft": false,
+      "bound": null,
+      "expanded": 15,
+      "closed_leaves_count": 7,
+      "open_leaves_count": 9,
+      "open_sample": [
+        {
+          "sched": "SSSG",
+          "states": 728,
+          "min_hl": 3
+        },
+        {
+          "sched": "GSSGS",
+          "states": 1514,
+          "min_hl": 7
+        },
+        {
+          "sched": "GSSSG",
+          "states": 1094,
+          "min_hl": 9
+        },
+        {
+          "sched": "GSSSS",
+          "states": 724,
+          "min_hl": 5
+        },
+        {
+          "sched": "SGSGS",
+          "states": 6566,
+          "min_hl": 4
+        },
+        {
+          "sched": "SGSSG",
+          "states": 4218,
+          "min_hl": 4
+        }
+      ],
+      "surviving_by_d": {
+        "0": 1,
+        "1": 2,
+        "2": 3,
+        "3": 4,
+        "4": 5
+      },
+      "elapsed_s": 9.72
+    },
+    "F_0_and_9_odd": {
+      "name": "F_0_and_9_odd",
+      "closed": false,
+      "kraft": false,
+      "bound": null,
+      "expanded": 15,
+      "closed_leaves_count": 7,
+      "open_leaves_count": 9,
+      "open_sample": [
+        {
+          "sched": "SSSG",
+          "states": 737,
+          "min_hl": 4
+        },
+        {
+          "sched": "GSSGS",
+          "states": 1496,
+          "min_hl": 4
+        },
+        {
+          "sched": "GSSSG",
+          "states": 1075,
+          "min_hl": 5
+        },
+        {
+          "sched": "GSSSS",
+          "states": 732,
+          "min_hl": 6
+        },
+        {
+          "sched": "SGSGS",
+          "states": 6480,
+          "min_hl": 3
+        },
+        {
+          "sched": "SGSSG",
+          "states": 4157,
+          "min_hl": 1
+        }
+      ],
+      "surviving_by_d": {
+        "0": 1,
+        "1": 2,
+        "2": 3,
+        "3": 4,
+        "4": 5
+      },
+      "elapsed_s": 9.35
+    },
+    "F_1_and_2_even": {
+      "name": "F_1_and_2_even",
+      "closed": false,
+      "kraft": false,
+      "bound": null,
+      "expanded": 20,
+      "closed_leaves_count": 11,
+      "open_leaves_count": 10,
+      "open_sample": [
+        {
+          "sched": "GGSSG",
+          "states": 2872,
+          "min_hl": 4
+        },
+        {
+          "sched": "GGSSS",
+          "states": 3972,
+          "min_hl": 5
+        },
+        {
+          "sched": "GSGSG",
+          "states": 1879,
+          "min_hl": 0
+        },
+        {
+          "sched": "GSGSS",
+          "states": 1955,
+          "min_hl": 3
+        },
+        {
+          "sched": "GSSSG",
+          "states": 1277,
+          "min_hl": 4
+        },
+        {
+          "sched": "SGGGS",
+          "states": 667,
+          "min_hl": 2
+        }
+      ],
+      "surviving_by_d": {
+        "0": 1,
+        "1": 2,
+        "2": 3,
+        "3": 6,
+        "4": 8,
+        "5": 1
+      },
+      "elapsed_s": 19.86
+    },
+    "F_1_and_2_odd": {
+      "name": "F_1_and_2_odd",
+      "closed": false,
+      "kraft": false,
+      "bound": null,
+      "expanded": 14,
+      "closed_leaves_count": 8,
+      "open_leaves_count": 7,
+      "open_sample": [
+        {
+          "sched": "GGSSG",
+          "states": 2932,
+          "min_hl": 4
+        },
+        {
+          "sched": "GGSSS",
+          "states": 3940,
+          "min_hl": 3
+        },
+        {
+          "sched": "GSGSG",
+          "states": 1912,
+          "min_hl": 5
+        },
+        {
+          "sched": "GSGSS",
+          "states": 1915,
+          "min_hl": 1
+        },
+        {
+          "sched": "GSSSG",
+          "states": 1245,
+          "min_hl": 1
+        },
+        {
+          "sched": "GGGSSG",
+          "states": 24858,
+          "min_hl": 4
+        }
+      ],
+      "surviving_by_d": {
+        "0": 1,
+        "1": 2,
+        "2": 2,
+        "3": 4,
+        "4": 4,
+        "5": 1
+      },
+      "elapsed_s": 19.51
+    },
+    "F_ge5_even": {
+      "name": "F_ge5_even",
+      "closed": false,
+      "kraft": false,
+      "bound": null,
+      "expanded": 12,
+      "closed_leaves_count": 4,
+      "open_leaves_count": 9,
+      "open_sample": [
+        {
+          "sched": "GSSG",
+          "states": 1834,
+          "min_hl": 2
+        },
+        {
+          "sched": "GSSS",
+          "states": 1391,
+          "min_hl": 0
+        },
+        {
+          "sched": "SGSG",
+          "states": 2322,
+          "min_hl": 2
+        },
+        {
+          "sched": "SGSS",
+          "states": 1286,
+          "min_hl": 1
+        },
+        {
+          "sched": "SSGG",
+          "states": 2540,
+          "min_hl": 3
+        },
+        {
+          "sched": "SSGS",
+          "states": 844,
+          "min_hl": 1
+        }
+      ],
+      "surviving_by_d": {
+        "0": 1,
+        "1": 2,
+        "2": 3,
+        "3": 5,
+        "4": 1
+      },
+      "elapsed_s": 12.83
+    }
+  },
+  "f_partition_p0": {
+    "F_p0=1_even": {
+      "name": "F_p0=1_even",
+      "closed": false,
+      "kraft": false,
+      "bound": null,
+      "expanded": 6,
+      "closed_leaves_count": 3,
+      "open_leaves_count": 4,
+      "open_sample": [
+        {
+          "sched": "GSG",
+          "states": 922,
+          "min_hl": 2
+        },
+        {
+          "sched": "GSS",
+          "states": 420,
+          "min_hl": 1
+        },
+        {
+          "sched": "GGGS",
+          "states": 11740,
+          "min_hl": 1
+        },
+        {
+          "sched": "GGSS",
+          "states": 4846,
+          "min_hl": 3
+        }
+      ],
+      "surviving_by_d": {
+        "0": 1,
+        "1": 1,
+        "2": 2,
+        "3": 2
+      },
+      "elapsed_s": 6.21
+    },
+    "F_p0=1_odd": {
+      "name": "F_p0=1_odd",
+      "closed": false,
+      "kraft": false,
+      "bound": null,
+      "expanded": 5,
+      "closed_leaves_count": 2,
+      "open_leaves_count": 4,
+      "open_sample": [
+        {
+          "sched": "GGS",
+          "states": 1250,
+          "min_hl": 1
+        },
+        {
+          "sched": "GSG",
+          "states": 840,
+          "min_hl": 0
+        },
+        {
+          "sched": "GSS",
+          "states": 436,
+          "min_hl": 2
+        },
+        {
+          "sched": "GGGS",
+          "states": 12148,
+          "min_hl": 2
+        }
+      ],
+      "surviving_by_d": {
+        "0": 1,
+        "1": 1,
+        "2": 2,
+        "3": 1
+      },
+      "elapsed_s": 6.58
+    },
+    "F_p0=2_even": {
+      "name": "F_p0=2_even",
+      "closed": false,
+      "kraft": false,
+      "bound": null,
+      "expanded": 8,
+      "closed_leaves_count": 3,
+      "open_leaves_count": 6,
+      "open_sample": [
+        {
+          "sched": "SGS",
+          "states": 422,
+          "min_hl": 1
+        },
+        {
+          "sched": "GSGS",
+          "states": 3261,
+          "min_hl": 1
+        },
+        {
+          "sched": "GSSG",
+          "states": 2579,
+          "min_hl": 4
+        },
+        {
+          "sched": "GSSS",
+          "states": 1598,
+          "min_hl": 1
+        },
+        {
+          "sched": "SGGG",
+          "states": 12602,
+          "min_hl": 1
+        },
+        {
+          "sched": "SGGS",
+          "states": 4858,
+          "min_hl": 2
+        }
+      ],
+      "surviving_by_d": {
+        "0": 1,
+        "1": 2,
+        "2": 2,
+        "3": 3
+      },
+      "elapsed_s": 18.07
+    },
+    "F_p0=2_odd": {
+      "name": "F_p0=2_odd",
+      "closed": false,
+      "kraft": false,
+      "bound": null,
+      "expanded": 8,
+      "closed_leaves_count": 3,
+      "open_leaves_count": 6,
+      "open_sample": [
+        {
+          "sched": "SGS",
+          "states": 439,
+          "min_hl": 1
+        },
+        {
+          "sched": "GSGS",
+          "states": 3101,
+          "min_hl": 2
+        },
+        {
+          "sched": "GSSG",
+          "states": 2393,
+          "min_hl": 3
+        },
+        {
+          "sched": "GSSS",
+          "states": 1630,
+          "min_hl": 3
+        },
+        {
+          "sched": "SGGG",
+          "states": 13077,
+          "min_hl": 3
+        },
+        {
+          "sched": "SGGS",
+          "states": 4694,
+          "min_hl": 1
+        }
+      ],
+      "surviving_by_d": {
+        "0": 1,
+        "1": 2,
+        "2": 2,
+        "3": 3
+      },
+      "elapsed_s": 18.75
+    },
+    "F_p0=3_even": {
+      "name": "F_p0=3_even",
+      "closed": false,
+      "kraft": false,
+      "bound": null,
+      "expanded": 8,
+      "closed_leaves_count": 4,
+      "open_leaves_count": 5,
+      "open_sample": [
+        {
+          "sched": "SGS",
+          "states": 422,
+          "min_hl": 2
+        },
+        {
+          "sched": "GSGS",
+          "states": 3261,
+          "min_hl": 2
+        },
+        {
+          "sched": "GSSG",
+          "states": 2579,
+          "min_hl": 2
+        },
+        {
+          "sched": "GSSS",
+          "states": 1598,
+          "min_hl": 1
+        },
+        {
+          "sched": "SGGG",
+          "states": 12602,
+          "min_hl": 2
+        }
+      ],
+      "surviving_by_d": {
+        "0": 1,
+        "1": 2,
+        "2": 2,
+        "3": 3
+      },
+      "elapsed_s": 17.33
+    },
+    "F_p0=3_odd": {
+      "name": "F_p0=3_odd",
+      "closed": false,
+      "kraft": false,
+      "bound": null,
+      "expanded": 8,
+      "closed_leaves_count": 4,
+      "open_leaves_count": 5,
+      "open_sample": [
+        {
+          "sched": "SGS",
+          "states": 439,
+          "min_hl": 3
+        },
+        {
+          "sched": "GSGS",
+          "states": 3101,
+          "min_hl": 1
+        },
+        {
+          "sched": "GSSG",
+          "states": 2393,
+          "min_hl": 0
+        },
+        {
+          "sched": "GSSS",
+          "states": 1630,
+          "min_hl": 2
+        },
+        {
+          "sched": "SGGG",
+          "states": 13077,
+          "min_hl": 3
+        }
+      ],
+      "surviving_by_d": {
+        "0": 1,
+        "1": 2,
+        "2": 2,
+        "3": 3
+      },
+      "elapsed_s": 15.49
+    },
+    "F_p0=4_even": {
+      "name": "F_p0=4_even",
+      "closed": false,
+      "kraft": false,
+      "bound": null,
+      "expanded": 10,
+      "closed_leaves_count": 4,
+      "open_leaves_count": 7,
+      "open_sample": [
+        {
+          "sched": "GSGS",
+          "states": 3261,
+          "min_hl": 2
+        },
+        {
+          "sched": "GSSG",
+          "states": 2579,
+          "min_hl": 1
+        },
+        {
+          "sched": "GSSS",
+          "states": 1598,
+          "min_hl": 1
+        },
+        {
+          "sched": "SGSG",
+          "states": 3185,
+          "min_hl": 1
+        },
+        {
+          "sched": "SGSS",
+          "states": 1623,
+          "min_hl": 2
+        },
+        {
+          "sched": "SSGG",
+          "states": 3672,
+          "min_hl": 2
+        }
+      ],
+      "surviving_by_d": {
+        "0": 1,
+        "1": 2,
+        "2": 3,
+        "3": 4
+      },
+      "elapsed_s": 6.92
+    },
+    "F_p0=4_odd": {
+      "name": "F_p0=4_odd",
+      "closed": false,
+      "kraft": false,
+      "bound": null,
+      "expanded": 9,
+      "closed_leaves_count": 4,
+      "open_leaves_count": 6,
+      "open_sample": [
+        {
+          "sched": "SSG",
+          "states": 326,
+          "min_hl": 1
+        },
+        {
+          "sched": "GSGS",
+          "states": 3101,
+          "min_hl": 1
+        },
+        {
+          "sched": "GSSG",
+          "states": 2393,
+          "min_hl": 1
+        },
+        {
+          "sched": "GSSS",
+          "states": 1630,
+          "min_hl": 2
+        },
+        {
+          "sched": "SGSG",
+          "states": 2982,
+          "min_hl": 1
+        },
+        {
+          "sched": "SGSS",
+          "states": 1657,
+          "min_hl": 2
+        }
+      ],
+      "surviving_by_d": {
+        "0": 1,
+        "1": 2,
+        "2": 3,
+        "3": 3
+      },
+      "elapsed_s": 6.09
+    },
+    "F_p0=5_even": {
+      "name": "F_p0=5_even",
+      "closed": false,
+      "kraft": false,
+      "bound": null,
+      "expanded": 10,
+      "closed_leaves_count": 4,
+      "open_leaves_count": 7,
+      "open_sample": [
+        {
+          "sched": "GSGS",
+          "states": 3261,
+          "min_hl": 3
+        },
+        {
+          "sched": "GSSG",
+          "states": 2579,
+          "min_hl": 2
+        },
+        {
+          "sched": "GSSS",
+          "states": 1598,
+          "min_hl": 2
+        },
+        {
+          "sched": "SGSG",
+          "states": 3185,
+          "min_hl": 2
+        },
+        {
+          "sched": "SGSS",
+          "states": 1623,
+          "min_hl": 2
+        },
+        {
+          "sched": "SSGG",
+          "states": 3672,
+          "min_hl": 2
+        }
+      ],
+      "surviving_by_d": {
+        "0": 1,
+        "1": 2,
+        "2": 3,
+        "3": 4
+      },
+      "elapsed_s": 7.71
+    },
+    "F_p0=5_odd": {
+      "name": "F_p0=5_odd",
+      "closed": false,
+      "kraft": false,
+      "bound": null,
+      "expanded": 9,
+      "closed_leaves_count": 4,
+      "open_leaves_count": 6,
+      "open_sample": [
+        {
+          "sched": "SSG",
+          "states": 326,
+          "min_hl": 2
+        },
+        {
+          "sched": "GSGS",
+          "states": 3101,
+          "min_hl": 2
+        },
+        {
+          "sched": "GSSG",
+          "states": 2393,
+          "min_hl": 1
+        },
+        {
+          "sched": "GSSS",
+          "states": 1630,
+          "min_hl": 3
+        },
+        {
+          "sched": "SGSG",
+          "states": 2982,
+          "min_hl": 1
+        },
+        {
+          "sched": "SGSS",
+          "states": 1657,
+          "min_hl": 2
+        }
+      ],
+      "surviving_by_d": {
+        "0": 1,
+        "1": 2,
+        "2": 3,
+        "3": 3
+      },
+      "elapsed_s": 7.82
+    },
+    "F_p0=6_even": {
+      "name": "F_p0=6_even",
+      "closed": false,
+      "kraft": false,
+      "bound": null,
+      "expanded": 11,
+      "closed_leaves_count": 6,
+      "open_leaves_count": 6,
+      "open_sample": [
+        {
+          "sched": "GSSG",
+          "states": 2579,
+          "min_hl": 4
+        },
+        {
+          "sched": "GSSS",
+          "states": 1598,
+          "min_hl": 2
+        },
+        {
+          "sched": "SGSS",
+          "states": 1623,
+          "min_hl": 1
+        },
+        {
+          "sched": "SSGS",
+          "states": 1158,
+          "min_hl": 2
+        },
+        {
+          "sched": "GSGSG",
+          "states": 17534,
+          "min_hl": 1
+        },
+        {
+          "sched": "GSGSS",
+          "states": 12078,
+          "min_hl": 2
+        }
+      ],
+      "surviving_by_d": {
+        "0": 1,
+        "1": 2,
+        "2": 3,
+        "3": 4,
+        "4": 1
+      },
+      "elapsed_s": 18.7
+    },
+    "F_p0=6_odd": {
+      "name": "F_p0=6_odd",
+      "closed": false,
+      "kraft": false,
+      "bound": null,
+      "expanded": 11,
+      "closed_leaves_count": 6,
+      "open_leaves_count": 6,
+      "open_sample": [
+        {
+          "sched": "GSSG",
+          "states": 2393,
+          "min_hl": 3
+        },
+        {
+          "sched": "GSSS",
+          "states": 1630,
+          "min_hl": 2
+        },
+        {
+          "sched": "SGSS",
+          "states": 1657,
+          "min_hl": 2
+        },
+        {
+          "sched": "SSGS",
+          "states": 1201,
+          "min_hl": 3
+        },
+        {
+          "sched": "GSGSG",
+          "states": 18326,
+          "min_hl": 3
+        },
+        {
+          "sched": "GSGSS",
+          "states": 11768,
+          "min_hl": 1
+        }
+      ],
+      "surviving_by_d": {
+        "0": 1,
+        "1": 2,
+        "2": 3,
+        "3": 4,
+        "4": 1
+      },
+      "elapsed_s": 15.05
+    },
+    "F_p0=7_even": {
+      "name": "F_p0=7_even",
+      "closed": false,
+      "kraft": false,
+      "bound": null,
+      "expanded": 10,
+      "closed_leaves_count": 6,
+      "open_leaves_count": 5,
+      "open_sample": [
+        {
+          "sched": "SGSG",
+          "states": 3185,
+          "min_hl": 2
+        },
+        {
+          "sched": "SGSS",
+          "states": 1623,
+          "min_hl": 1
+        },
+        {
+          "sched": "SSGG",
+          "states": 3672,
+          "min_hl": 3
+        },
+        {
+          "sched": "SSGS",
+          "states": 1158,
+          "min_hl": 2
+        },
+        {
+          "sched": "GSSSS",
+          "states": 6019,
+          "min_hl": 1
+        }
+      ],
+      "surviving_by_d": {
+        "0": 1,
+        "1": 2,
+        "2": 3,
+        "3": 3,
+        "4": 1
+      },
+      "elapsed_s": 7.09
+    },
+    "F_p0=7_odd": {
+      "name": "F_p0=7_odd",
+      "closed": false,
+      "kraft": false,
+      "bound": null,
+      "expanded": 9,
+      "closed_leaves_count": 5,
+      "open_leaves_count": 5,
+      "open_sample": [
+        {
+          "sched": "GSSS",
+          "states": 1630,
+          "min_hl": 2
+        },
+        {
+          "sched": "SGSG",
+          "states": 2982,
+          "min_hl": 2
+        },
+        {
+          "sched": "SGSS",
+          "states": 1657,
+          "min_hl": 3
+        },
+        {
+          "sched": "SSGG",
+          "states": 3486,
+          "min_hl": 1
+        },
+        {
+          "sched": "SSGS",
+          "states": 1201,
+          "min_hl": 2
+        }
+      ],
+      "surviving_by_d": {
+        "0": 1,
+        "1": 2,
+        "2": 3,
+        "3": 3
+      },
+      "elapsed_s": 6.31
+    },
+    "F_p0=8_even": {
+      "name": "F_p0=8_even",
+      "closed": false,
+      "kraft": false,
+      "bound": null,
+      "expanded": 12,
+      "closed_leaves_count": 5,
+      "open_leaves_count": 8,
+      "open_sample": [
+        {
+          "sched": "GSSG",
+          "states": 2579,
+          "min_hl": 2
+        },
+        {
+          "sched": "GSSS",
+          "states": 1598,
+          "min_hl": 2
+        },
+        {
+          "sched": "SGSG",
+          "states": 3185,
+          "min_hl": 3
+        },
+        {
+          "sched": "SGSS",
+          "states": 1623,
+          "min_hl": 2
+        },
+        {
+          "sched": "SSGS",
+          "states": 1158,
+          "min_hl": 1
+        },
+        {
+          "sched": "SSSG",
+          "states": 867,
+          "min_hl": 0
+        }
+      ],
+      "surviving_by_d": {
+        "0": 1,
+        "1": 2,
+        "2": 3,
+        "3": 5,
+        "4": 1
+      },
+      "elapsed_s": 17.35
+    },
+    "F_p0=8_odd": {
+      "name": "F_p0=8_odd",
+      "closed": false,
+      "kraft": false,
+      "bound": null,
+      "expanded": 12,
+      "closed_leaves_count": 5,
+      "open_leaves_count": 8,
+      "open_sample": [
+        {
+          "sched": "GSSG",
+          "states": 2393,
+          "min_hl": 1
+        },
+        {
+          "sched": "GSSS",
+          "states": 1630,
+          "min_hl": 3
+        },
+        {
+          "sched": "SGSG",
+          "states": 2982,
+          "min_hl": 1
+        },
+        {
+          "sched": "SGSS",
+          "states": 1657,
+          "min_hl": 2
+        },
+        {
+          "sched": "SSGS",
+          "states": 1201,
+          "min_hl": 2
+        },
+        {
+          "sched": "SSSG",
+          "states": 908,
+          "min_hl": 2
+        }
+      ],
+      "surviving_by_d": {
+        "0": 1,
+        "1": 2,
+        "2": 3,
+        "3": 5,
+        "4": 1
+      },
+      "elapsed_s": 17.72
+    },
+    "F_p0=9_even": {
+      "name": "F_p0=9_even",
+      "closed": false,
+      "kraft": false,
+      "bound": null,
+      "expanded": 12,
+      "closed_leaves_count": 6,
+      "open_leaves_count": 7,
+      "open_sample": [
+        {
+          "sched": "SGSG",
+          "states": 3185,
+          "min_hl": 2
+        },
+        {
+          "sched": "SGSS",
+          "states": 1623,
+          "min_hl": 2
+        },
+        {
+          "sched": "SSGS",
+          "states": 1158,
+          "min_hl": 1
+        },
+        {
+          "sched": "SSSG",
+          "states": 867,
+          "min_hl": 1
+        },
+        {
+          "sched": "GSSGS",
+          "states": 9200,
+          "min_hl": 3
+        },
+        {
+          "sched": "GSSSG",
+          "states": 7345,
+          "min_hl": 3
+        }
+      ],
+      "surviving_by_d": {
+        "0": 1,
+        "1": 2,
+        "2": 3,
+        "3": 4,
+        "4": 2
+      },
+      "elapsed_s": 10.38
+    },
+    "F_p0=9_odd": {
+      "name": "F_p0=9_odd",
+      "closed": false,
+      "kraft": false,
+      "bound": null,
+      "expanded": 10,
+      "closed_leaves_count": 5,
+      "open_leaves_count": 6,
+      "open_sample": [
+        {
+          "sched": "GSSG",
+          "states": 2393,
+          "min_hl": 3
+        },
+        {
+          "sched": "GSSS",
+          "states": 1630,
+          "min_hl": 3
+        },
+        {
+          "sched": "SGSG",
+          "states": 2982,
+          "min_hl": 1
+        },
+        {
+          "sched": "SGSS",
+          "states": 1657,
+          "min_hl": 2
+        },
+        {
+          "sched": "SSGS",
+          "states": 1201,
+          "min_hl": 2
+        },
+        {
+          "sched": "SSSG",
+          "states": 908,
+          "min_hl": 3
+        }
+      ],
+      "surviving_by_d": {
+        "0": 1,
+        "1": 2,
+        "2": 3,
+        "3": 4
+      },
+      "elapsed_s": 6.13
+    }
+  }
+}

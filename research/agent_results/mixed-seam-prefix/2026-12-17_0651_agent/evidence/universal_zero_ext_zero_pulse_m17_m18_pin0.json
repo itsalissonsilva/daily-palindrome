@@ -1,0 +1,62 @@
+[
+  {
+    "batch_id": "univ_zeroext_zeropulse_m17_pin0_tsh0",
+    "family": "w5_I0",
+    "m": 17,
+    "pin_col": 0,
+    "t_sh": 0,
+    "exterior": "NONE (exact A0=17 + proved LeftCore[5])",
+    "pulse_assumption": "NONE (all 2^48 profiles unrestricted!)",
+    "status": "unsat",
+    "elapsed_sec": 398.82,
+    "smt2": "univ_zeroext_zeropulse_m17_pin0_tsh0.smt2"
+  },
+  {
+    "batch_id": "univ_zeroext_zeropulse_m17_pin0_tsh1",
+    "family": "w5_I0",
+    "m": 17,
+    "pin_col": 0,
+    "t_sh": 1,
+    "exterior": "NONE (exact A0=17 + proved LeftCore[5])",
+    "pulse_assumption": "NONE (all 2^48 profiles unrestricted!)",
+    "status": "unsat",
+    "elapsed_sec": 550.68,
+    "smt2": "univ_zeroext_zeropulse_m17_pin0_tsh1.smt2"
+  },
+  {
+    "batch_id": "univ_zeroext_zeropulse_m17_pin0_tsh2",
+    "family": "w5_I0",
+    "m": 17,
+    "pin_col": 0,
+    "t_sh": 2,
+    "exterior": "NONE (exact A0=17 + proved LeftCore[5])",
+    "pulse_assumption": "NONE (all 2^48 profiles unrestricted!)",
+    "status": "unsat",
+    "elapsed_sec": 295.17,
+    "smt2": "univ_zeroext_zeropulse_m17_pin0_tsh2.smt2"
+  },
+  {
+    "batch_id": "univ_zeroext_zeropulse_m17_pin0_tsh3",
+    "family": "w5_I0",
+    "m": 17,
+    "pin_col": 0,
+    "t_sh": 3,
+    "exterior": "NONE (exact A0=17 + proved LeftCore[5])",
+    "pulse_assumption": "NONE (all 2^48 profiles unrestricted!)",
+    "status": "unsat",
+    "elapsed_sec": 534.43,
+    "smt2": "univ_zeroext_zeropulse_m17_pin0_tsh3.smt2"
+  },
+  {
+    "batch_id": "univ_zeroext_zeropulse_m18_pin0_tsh0",
+    "family": "w5_I0",
+    "m": 18,
+    "pin_col": 0,
+    "t_sh": 0,
+    "exterior": "NONE (exact A0=17 + proved LeftCore[5])",
+    "pulse_assumption": "NONE (all 2^48 profiles unrestricted!)",
+    "status": "unknown",
+    "elapsed_sec": 720.58,
+    "smt2": null
+  }
+]

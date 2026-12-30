@@ -1,0 +1,71 @@
+{
+  "checked_x_up_to": 300000,
+  "S_even_hits": 11766,
+  "S_odd_hits": 1580,
+  "G_hits": 27644,
+  "census": {
+    "4": {
+      "W": 4,
+      "is_odd": false,
+      "total": 72,
+      "no_S": 36,
+      "no_G": 36,
+      "depth0_unreachable": 20,
+      "depth0_frac": 0.27778
+    },
+    "6": {
+      "W": 6,
+      "is_odd": false,
+      "total": 648,
+      "no_S": 324,
+      "no_G": 408,
+      "depth0_unreachable": 214,
+      "depth0_frac": 0.33025
+    },
+    "8": {
+      "W": 8,
+      "is_odd": false,
+      "total": 5832,
+      "no_S": 2996,
+      "no_G": 4422,
+      "depth0_unreachable": 2356,
+      "depth0_frac": 0.40398
+    },
+    "10": {
+      "W": 10,
+      "is_odd": false,
+      "total": 52488,
+      "no_S": 27620,
+      "no_G": 43866,
+      "depth0_unreachable": 23694,
+      "depth0_frac": 0.45142
+    },
+    "5": {
+      "W": 5,
+      "is_odd": true,
+      "total": 360,
+      "no_S": 180,
+      "no_G": 330,
+      "depth0_unreachable": 166,
+      "depth0_frac": 0.46111
+    },
+    "7": {
+      "W": 7,
+      "is_odd": true,
+      "total": 3240,
+      "no_S": 1644,
+      "no_G": 3070,
+      "depth0_unreachable": 1560,
+      "depth0_frac": 0.48148
+    },
+    "9": {
+      "W": 9,
+      "is_odd": true,
+      "total": 29160,
+      "no_S": 15372,
+      "no_G": 28105,
+      "depth0_unreachable": 14846,
+      "depth0_frac": 0.50912
+    }
+  }
+}

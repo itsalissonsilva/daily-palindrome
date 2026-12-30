@@ -1,0 +1,373 @@
+{
+  "stage1_mixed_n33_fix": [
+    {
+      "batch_id": "leftstrip_A2_n33_pin0_m21_ev_7_29_tsh0",
+      "family": "w5_I0",
+      "phase": 0,
+      "n": 33,
+      "pin_col": 0,
+      "m": 21,
+      "mode": "ev_7_29",
+      "t_sh": 0,
+      "exterior": "ZERO_ASSUMPTION_A2",
+      "status": "unsat",
+      "elapsed_sec": 48.78
+    }
+  ],
+  "stage2_stray_shards": [
+    {
+      "batch_id": "close_stray_M10_wo0_tsh3_FULL_UNRESTRICTED_sh7",
+      "M": 10,
+      "wo": 0,
+      "t_sh": 3,
+      "mode": "FULL_UNRESTRICTED",
+      "parent_shard": 7,
+      "n_sub": 2,
+      "status": "unsat",
+      "wall_sec": 250.36,
+      "subs": [
+        {
+          "n_states": 36,
+          "status": "unsat",
+          "sec": 123.14,
+          "sub": 0
+        },
+        {
+          "n_states": 36,
+          "status": "unsat",
+          "sec": 122.84,
+          "sub": 1
+        }
+      ]
+    },
+    {
+      "batch_id": "close_stray_M10_wo0_tsh3_FULL_UNRESTRICTED_sh9",
+      "M": 10,
+      "wo": 0,
+      "t_sh": 3,
+      "mode": "FULL_UNRESTRICTED",
+      "parent_shard": 9,
+      "n_sub": 2,
+      "status": "unsat",
+      "wall_sec": 213.66,
+      "subs": [
+        {
+          "n_states": 36,
+          "status": "unsat",
+          "sec": 113.61,
+          "sub": 0
+        },
+        {
+          "n_states": 36,
+          "status": "unsat",
+          "sec": 95.49,
+          "sub": 1
+        }
+      ]
+    },
+    {
+      "batch_id": "close_stray_M10_wo1_tsh1_FULL_UNRESTRICTED_sh0",
+      "M": 10,
+      "wo": 1,
+      "t_sh": 1,
+      "mode": "FULL_UNRESTRICTED",
+      "parent_shard": 0,
+      "n_sub": 1,
+      "status": "unsat",
+      "wall_sec": 119.02,
+      "subs": [
+        {
+          "n_states": 71,
+          "status": "unsat",
+          "sec": 116.51,
+          "sub": 0
+        }
+      ]
+    },
+    {
+      "batch_id": "close_stray_M10_wo1_tsh1_FULL_UNRESTRICTED_sh1",
+      "M": 10,
+      "wo": 1,
+      "t_sh": 1,
+      "mode": "FULL_UNRESTRICTED",
+      "parent_shard": 1,
+      "n_sub": 1,
+      "status": "unsat",
+      "wall_sec": 110.82,
+      "subs": [
+        {
+          "n_states": 72,
+          "status": "unsat",
+          "sec": 108.66,
+          "sub": 0
+        }
+      ]
+    },
+    {
+      "batch_id": "close_stray_M11_wo0_tsh2_ev_56_sh14",
+      "M": 11,
+      "wo": 0,
+      "t_sh": 2,
+      "mode": "ev_56",
+      "parent_shard": 14,
+      "n_sub": 1,
+      "status": "unsat",
+      "wall_sec": 42.32,
+      "subs": [
+        {
+          "n_states": 71,
+          "status": "unsat",
+          "sec": 40.45,
+          "sub": 0
+        }
+      ]
+    },
+    {
+      "batch_id": "close_stray_M11_wo0_tsh2_ev_56_sh15",
+      "M": 11,
+      "wo": 0,
+      "t_sh": 2,
+      "mode": "ev_56",
+      "parent_shard": 15,
+      "n_sub": 1,
+      "status": "unsat",
+      "wall_sec": 56.42,
+      "subs": [
+        {
+          "n_states": 72,
+          "status": "unsat",
+          "sec": 54.42,
+          "sub": 0
+        }
+      ]
+    },
+    {
+      "batch_id": "close_stray_M11_wo1_tsh1_iso_t13_sh10",
+      "M": 11,
+      "wo": 1,
+      "t_sh": 1,
+      "mode": "iso_t13",
+      "parent_shard": 10,
+      "n_sub": 2,
+      "status": "unsat",
+      "wall_sec": 329.89,
+      "subs": [
+        {
+          "n_states": 35,
+          "status": "unsat",
+          "sec": 139.06,
+          "sub": 0
+        },
+        {
+          "n_states": 36,
+          "status": "unsat",
+          "sec": 186.17,
+          "sub": 1
+        }
+      ]
+    },
+    {
+      "batch_id": "close_stray_M12_wo0_tsh0_ev_30_31_sh8",
+      "M": 12,
+      "wo": 0,
+      "t_sh": 0,
+      "mode": "ev_30_31",
+      "parent_shard": 8,
+      "n_sub": 1,
+      "status": "unsat",
+      "wall_sec": 103.79,
+      "subs": [
+        {
+          "n_states": 71,
+          "status": "unsat",
+          "sec": 100.59,
+          "sub": 0
+        }
+      ]
+    }
+  ],
+  "stage3_zero_ext_single_half": [
+    {
+      "batch_id": "leftstrip_A2_n30_pin0_m18_ev_29_tsh0",
+      "family": "w5_I0",
+      "phase": 0,
+      "n": 30,
+      "pin_col": 0,
+      "m": 18,
+      "mode": "ev_29",
+      "t_sh": 0,
+      "exterior": "ZERO_ASSUMPTION_A2",
+      "status": "unknown",
+      "elapsed_sec": 240.33
+    },
+    {
+      "batch_id": "leftstrip_A2_n30_pin0_m18_ev_29_tsh1",
+      "family": "w5_I0",
+      "phase": 0,
+      "n": 30,
+      "pin_col": 0,
+      "m": 18,
+      "mode": "ev_29",
+      "t_sh": 1,
+      "exterior": "ZERO_ASSUMPTION_A2",
+      "status": "unknown",
+      "elapsed_sec": 242.94
+    },
+    {
+      "batch_id": "leftstrip_A2_n30_pin0_m18_ev_29_tsh2",
+      "family": "w5_I0",
+      "phase": 0,
+      "n": 30,
+      "pin_col": 0,
+      "m": 18,
+      "mode": "ev_29",
+      "t_sh": 2,
+      "exterior": "ZERO_ASSUMPTION_A2",
+      "status": "unknown",
+      "elapsed_sec": 240.22
+    },
+    {
+      "batch_id": "leftstrip_A2_n30_pin0_m18_ev_29_tsh3",
+      "family": "w5_I0",
+      "phase": 0,
+      "n": 30,
+      "pin_col": 0,
+      "m": 18,
+      "mode": "ev_29",
+      "t_sh": 3,
+      "exterior": "ZERO_ASSUMPTION_A2",
+      "status": "unknown",
+      "elapsed_sec": 240.53
+    },
+    {
+      "batch_id": "leftstrip_A2_n30_pin0_m18_ev_30_31_tsh0",
+      "family": "w5_I0",
+      "phase": 0,
+      "n": 30,
+      "pin_col": 0,
+      "m": 18,
+      "mode": "ev_30_31",
+      "t_sh": 0,
+      "exterior": "ZERO_ASSUMPTION_A2",
+      "status": "unknown",
+      "elapsed_sec": 240.34
+    },
+    {
+      "batch_id": "leftstrip_A2_n30_pin0_m18_ev_30_31_tsh1",
+      "family": "w5_I0",
+      "phase": 0,
+      "n": 30,
+      "pin_col": 0,
+      "m": 18,
+      "mode": "ev_30_31",
+      "t_sh": 1,
+      "exterior": "ZERO_ASSUMPTION_A2",
+      "status": "unknown",
+      "elapsed_sec": 240.21
+    },
+    {
+      "batch_id": "leftstrip_A2_n30_pin0_m18_ev_30_31_tsh2",
+      "family": "w5_I0",
+      "phase": 0,
+      "n": 30,
+      "pin_col": 0,
+      "m": 18,
+      "mode": "ev_30_31",
+      "t_sh": 2,
+      "exterior": "ZERO_ASSUMPTION_A2",
+      "status": "unknown",
+      "elapsed_sec": 240.21
+    },
+    {
+      "batch_id": "leftstrip_A2_n30_pin0_m18_ev_30_31_tsh3",
+      "family": "w5_I0",
+      "phase": 0,
+      "n": 30,
+      "pin_col": 0,
+      "m": 18,
+      "mode": "ev_30_31",
+      "t_sh": 3,
+      "exterior": "ZERO_ASSUMPTION_A2",
+      "status": "unknown",
+      "elapsed_sec": 240.27
+    },
+    {
+      "batch_id": "leftstrip_A2_n30_pin0_m18_ev_67_tsh0",
+      "family": "w5_I0",
+      "phase": 0,
+      "n": 30,
+      "pin_col": 0,
+      "m": 18,
+      "mode": "ev_67",
+      "t_sh": 0,
+      "exterior": "ZERO_ASSUMPTION_A2",
+      "status": "unknown",
+      "elapsed_sec": 240.67
+    },
+    {
+      "batch_id": "leftstrip_A2_n30_pin0_m18_ev_67_tsh1",
+      "family": "w5_I0",
+      "phase": 0,
+      "n": 30,
+      "pin_col": 0,
+      "m": 18,
+      "mode": "ev_67",
+      "t_sh": 1,
+      "exterior": "ZERO_ASSUMPTION_A2",
+      "status": "unknown",
+      "elapsed_sec": 240.29
+    },
+    {
+      "batch_id": "leftstrip_A2_n30_pin0_m18_ev_67_tsh2",
+      "family": "w5_I0",
+      "phase": 0,
+      "n": 30,
+      "pin_col": 0,
+      "m": 18,
+      "mode": "ev_67",
+      "t_sh": 2,
+      "exterior": "ZERO_ASSUMPTION_A2",
+      "status": "unsat",
+      "elapsed_sec": 197.16
+    },
+    {
+      "batch_id": "leftstrip_A2_n30_pin0_m18_ev_67_tsh3",
+      "family": "w5_I0",
+      "phase": 0,
+      "n": 30,
+      "pin_col": 0,
+      "m": 18,
+      "mode": "ev_67",
+      "t_sh": 3,
+      "exterior": "ZERO_ASSUMPTION_A2",
+      "status": "unsat",
+      "elapsed_sec": 168.46
+    },
+    {
+      "batch_id": "leftstrip_A2_n30_pin0_m18_ev_29_30_tsh0",
+      "family": "w5_I0",
+      "phase": 0,
+      "n": 30,
+      "pin_col": 0,
+      "m": 18,
+      "mode": "ev_29_30",
+      "t_sh": 0,
+      "exterior": "ZERO_ASSUMPTION_A2",
+      "status": "unknown",
+      "elapsed_sec": 240.26
+    },
+    {
+      "batch_id": "leftstrip_A2_n30_pin0_m18_ev_29_30_tsh1",
+      "family": "w5_I0",
+      "phase": 0,
+      "n": 30,
+      "pin_col": 0,
+      "m": 18,
+      "mode": "ev_29_30",
+      "t_sh": 1,
+      "exterior": "ZERO_ASSUMPTION_A2",
+      "status": "unknown",
+      "elapsed_sec": 240.26
+    }
+  ]
+}

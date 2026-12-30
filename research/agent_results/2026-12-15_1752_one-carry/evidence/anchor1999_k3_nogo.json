@@ -1,0 +1,604 @@
+{
+  "pool_size": 200,
+  "compact_pool_size": 192,
+  "tests": {
+    "single_x1999_all_block_k_all_period_P_K2": {
+      "one_shot_status": "UNSAT",
+      "one_shot_s": 0.832,
+      "meta": {
+        "vars": 1076,
+        "cons": 2935,
+        "status_code": 2,
+        "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+      },
+      "mus": {
+        "K": 2,
+        "period": 1,
+        "verified_without_symmetry_breaking": true,
+        "final_verify_status": "UNSAT",
+        "mus_elapsed_s": 36.402,
+        "pos_words": [
+          [
+            "2 2 17 7 0 4 7 15 17 7 6 4 1 9 12 0 9 3 15 3 5 17 2 7 1 14 12 3 15 15 9 0 9 6 17 10 8 8 1 9 8 17 7 12 0 7 1 2 10 18 10 9 1 1 17 16 8 8 8 2 4 14 18 10 6 17 0 8 17 16 9 15 13 9 3 7 9 14 1 10 10 12 18 9 17 5 15 4 0 6 2 4 11 17 6 11 9 3 2 2 5 17 4 17 14 3 12 10 12 18 8 13 4 9 12 9 8 14 17 14 12 1 9 17 6 15 17 13 7 18 9 5 15 5 15 1 0 4 12 3 15 10 15 7 10 0 2 7 17 16 18 8 10 10 10 12 15 6 9 3 2 2 2 17 6 17 9 9 1 0 2 4 8 1 13 10 18 18 8 6 17 5 6 0 0 6 1 9 12 14 14 17 1 10 2 4 4 1 9 15 10 17 9 9 9 4 8 13 13 3 10 3 18 5 11 9 7 7 1 8 4 1 16 2 9 14 9 9 3 2 6 12 8 10 1 18 0 11 4 2 11 2 15 7 1 1 15 14 12 12 15 7 14 4 2 8 1 14 1 12 1 11 8 6 6 13 3 7 9 14 1 4 2 0 2 3 15 17 5 6 8 10 4 8 0 2 12 10 5 15 14 10 17 11 8 4 2 1 17 9 9 8 9 14 1 10 11 17 15 1 6 3 11 17 2 9 13 16 16 11 9 1 2 13 12 8 17 8 17 1 6 1 15 10 15 1 6 5 15 8 17 11 16 17 9 3 10 14 14 15 5 14 6 9 9 8 9 5 8 12 16 3 9 9 9 10 10 4 4 14 18 18 16 15 3 4 4 5 12 10 18 1 4 4 0 2 8 8 17 1 10 8 2 17 7 0 4 8 1 18 9 3 2 6 3 15 14 7 13 1 16 3 1 16 4 9 7 E"
+          ]
+        ],
+        "neg_words": [
+          [
+            {
+              "word": "13 O2",
+              "steps_to_F": 1,
+              "int": 914
+            },
+            {
+              "word": "13 O4",
+              "steps_to_F": 1,
+              "int": 924
+            },
+            {
+              "word": "13 O6",
+              "steps_to_F": 2,
+              "int": 934
+            },
+            {
+              "word": "13 O8",
+              "steps_to_F": 2,
+              "int": 944
+            },
+            {
+              "word": "13 O10",
+              "steps_to_F": 1,
+              "int": 954
+            },
+            {
+              "word": "13 O12",
+              "steps_to_F": 1,
+              "int": 964
+            },
+            {
+              "word": "13 O14",
+              "steps_to_F": 1,
+              "int": 974
+            },
+            {
+              "word": "13 O16",
+              "steps_to_F": 2,
+              "int": 984
+            },
+            {
+              "word": "13 O18",
+              "steps_to_F": 2,
+              "int": 994
+            },
+            {
+              "word": "14 E",
+              "steps_to_F": 3,
+              "int": 95
+            },
+            {
+              "word": "14 O0",
+              "steps_to_F": 1,
+              "int": 905
+            },
+            {
+              "word": "14 O2",
+              "steps_to_F": 1,
+              "int": 915
+            },
+            {
+              "word": "14 O4",
+              "steps_to_F": 1,
+              "int": 925
+            },
+            {
+              "word": "14 O6",
+              "steps_to_F": 3,
+              "int": 935
+            },
+            {
+              "word": "14 O8",
+              "steps_to_F": 4,
+              "int": 945
+            },
+            {
+              "word": "14 O10",
+              "steps_to_F": 1,
+              "int": 955
+            },
+            {
+              "word": "14 O12",
+              "steps_to_F": 1,
+              "int": 965
+            },
+            {
+              "word": "14 O14",
+              "steps_to_F": 3,
+              "int": 975
+            },
+            {
+              "word": "14 O16",
+              "steps_to_F": 7,
+              "int": 985
+            },
+            {
+              "word": "14 O18",
+              "steps_to_F": 3,
+              "int": 995
+            },
+            {
+              "word": "15 E",
+              "steps_to_F": 3,
+              "int": 96
+            },
+            {
+              "word": "15 O0",
+              "steps_to_F": 1,
+              "int": 906
+            },
+            {
+              "word": "15 O2",
+              "steps_to_F": 1,
+              "int": 916
+            },
+            {
+              "word": "15 O4",
+              "steps_to_F": 3,
+              "int": 926
+            },
+            {
+              "word": "15 O6",
+              "steps_to_F": 4,
+              "int": 936
+            },
+            {
+              "word": "15 O8",
+              "steps_to_F": 3,
+              "int": 946
+            },
+            {
+              "word": "15 O10",
+              "steps_to_F": 1,
+              "int": 956
+            },
+            {
+              "word": "15 O12",
+              "steps_to_F": 1,
+              "int": 966
+            },
+            {
+              "word": "15 O14",
+              "steps_to_F": 3,
+              "int": 976
+            },
+            {
+              "word": "15 O18",
+              "steps_to_F": 3,
+              "int": 996
+            },
+            {
+              "word": "16 E",
+              "steps_to_F": 5,
+              "int": 97
+            },
+            {
+              "word": "16 O0",
+              "steps_to_F": 1,
+              "int": 907
+            },
+            {
+              "word": "16 O2",
+              "steps_to_F": 1,
+              "int": 917
+            },
+            {
+              "word": "16 O4",
+              "steps_to_F": 3,
+              "int": 927
+            },
+            {
+              "word": "16 O6",
+              "steps_to_F": 16,
+              "int": 937
+            },
+            {
+              "word": "16 O8",
+              "steps_to_F": 3,
+              "int": 947
+            },
+            {
+              "word": "16 O10",
+              "steps_to_F": 1,
+              "int": 957
+            },
+            {
+              "word": "16 O12",
+              "steps_to_F": 3,
+              "int": 967
+            },
+            {
+              "word": "16 O14",
+              "steps_to_F": 5,
+              "int": 977
+            },
+            {
+              "word": "16 O16",
+              "steps_to_F": 3,
+              "int": 987
+            },
+            {
+              "word": "16 O18",
+              "steps_to_F": 5,
+              "int": 997
+            },
+            {
+              "word": "17 E",
+              "steps_to_F": 23,
+              "int": 98
+            },
+            {
+              "word": "17 O0",
+              "steps_to_F": 1,
+              "int": 908
+            },
+            {
+              "word": "17 O2",
+              "steps_to_F": 3,
+              "int": 918
+            },
+            {
+              "word": "17 O4",
+              "steps_to_F": 9,
+              "int": 928
+            },
+            {
+              "word": "17 O6",
+              "steps_to_F": 3,
+              "int": 938
+            },
+            {
+              "word": "17 O8",
+              "steps_to_F": 13,
+              "int": 948
+            },
+            {
+              "word": "17 O10",
+              "steps_to_F": 1,
+              "int": 958
+            },
+            {
+              "word": "17 O12",
+              "steps_to_F": 21,
+              "int": 968
+            },
+            {
+              "word": "17 O16",
+              "steps_to_F": 5,
+              "int": 988
+            },
+            {
+              "word": "17 O18",
+              "steps_to_F": 16,
+              "int": 998
+            },
+            {
+              "word": "18 E",
+              "steps_to_F": 5,
+              "int": 99
+            },
+            {
+              "word": "18 O0",
+              "steps_to_F": 1,
+              "int": 909
+            },
+            {
+              "word": "18 O2",
+              "steps_to_F": 3,
+              "int": 919
+            },
+            {
+              "word": "18 O4",
+              "steps_to_F": 4,
+              "int": 929
+            },
+            {
+              "word": "18 O6",
+              "steps_to_F": 3,
+              "int": 939
+            },
+            {
+              "word": "18 O8",
+              "steps_to_F": 7,
+              "int": 949
+            },
+            {
+              "word": "18 O10",
+              "steps_to_F": 3,
+              "int": 959
+            },
+            {
+              "word": "18 O12",
+              "steps_to_F": 3,
+              "int": 969
+            },
+            {
+              "word": "18 O14",
+              "steps_to_F": 3,
+              "int": 979
+            },
+            {
+              "word": "18 O16",
+              "steps_to_F": 18,
+              "int": 989
+            },
+            {
+              "word": "18 O18",
+              "steps_to_F": 15,
+              "int": 999
+            },
+            {
+              "word": "2 16 4 9 7 E",
+              "steps_to_F": 14,
+              "int": 2949700070
+            },
+            {
+              "word": "2 2 17 7 7 E",
+              "steps_to_F": 8,
+              "int": 2297700800
+            },
+            {
+              "word": "2 10 E",
+              "steps_to_F": 1,
+              "int": 2910
+            },
+            {
+              "word": "2 10 7 E",
+              "steps_to_F": 3,
+              "int": 297010
+            },
+            {
+              "word": "2 11 E",
+              "steps_to_F": 1,
+              "int": 2920
+            },
+            {
+              "word": "2 11 7 E",
+              "steps_to_F": 3,
+              "int": 297020
+            },
+            {
+              "word": "2 12 E",
+              "steps_to_F": 1,
+              "int": 2930
+            },
+            {
+              "word": "2 12 7 E",
+              "steps_to_F": 3,
+              "int": 297030
+            },
+            {
+              "word": "2 13 E",
+              "steps_to_F": 1,
+              "int": 2940
+            },
+            {
+              "word": "2 13 7 E",
+              "steps_to_F": 3,
+              "int": 297040
+            },
+            {
+              "word": "2 14 E",
+              "steps_to_F": 1,
+              "int": 2950
+            },
+            {
+              "word": "2 14 7 E",
+              "steps_to_F": 8,
+              "int": 297050
+            },
+            {
+              "word": "2 15 E",
+              "steps_to_F": 3,
+              "int": 2960
+            },
+            {
+              "word": "2 15 7 E",
+              "steps_to_F": 3,
+              "int": 297060
+            },
+            {
+              "word": "2 16 E",
+              "steps_to_F": 4,
+              "int": 2970
+            },
+            {
+              "word": "2 16 7 E",
+              "steps_to_F": 3,
+              "int": 297070
+            },
+            {
+              "word": "2 17 E",
+              "steps_to_F": 3,
+              "int": 2980
+            },
+            {
+              "word": "2 17 7 E",
+              "steps_to_F": 3,
+              "int": 297080
+            },
+            {
+              "word": "2 18 E",
+              "steps_to_F": 13,
+              "int": 2990
+            },
+            {
+              "word": "2 18 7 E",
+              "steps_to_F": 3,
+              "int": 297090
+            },
+            {
+              "word": "2 2 10 E",
+              "steps_to_F": 1,
+              "int": 229100
+            },
+            {
+              "word": "2 2 10 7 E",
+              "steps_to_F": 4,
+              "int": 22970100
+            },
+            {
+              "word": "2 2 11 E",
+              "steps_to_F": 1,
+              "int": 229200
+            },
+            {
+              "word": "2 2 11 7 E",
+              "steps_to_F": 4,
+              "int": 22970200
+            },
+            {
+              "word": "2 2 12 E",
+              "steps_to_F": 1,
+              "int": 229300
+            },
+            {
+              "word": "2 2 12 7 E",
+              "steps_to_F": 4,
+              "int": 22970300
+            },
+            {
+              "word": "2 2 13 E",
+              "steps_to_F": 1,
+              "int": 229400
+            },
+            {
+              "word": "2 2 14 E",
+              "steps_to_F": 1,
+              "int": 229500
+            },
+            {
+              "word": "2 2 14 7 E",
+              "steps_to_F": 19,
+              "int": 22970500
+            },
+            {
+              "word": "2 2 15 E",
+              "steps_to_F": 6,
+              "int": 229600
+            },
+            {
+              "word": "2 2 15 7 E",
+              "steps_to_F": 22,
+              "int": 22970600
+            },
+            {
+              "word": "2 2 16 7 E",
+              "steps_to_F": 12,
+              "int": 22970700
+            },
+            {
+              "word": "2 2 17 0 E",
+              "steps_to_F": 6,
+              "int": 22900800
+            },
+            {
+              "word": "2 2 17 1 7 E",
+              "steps_to_F": 17,
+              "int": 2291700800
+            },
+            {
+              "word": "2 2 17 3 E",
+              "steps_to_F": 6,
+              "int": 22930800
+            },
+            {
+              "word": "2 2 17 4 E",
+              "steps_to_F": 6,
+              "int": 22940800
+            },
+            {
+              "word": "2 2 17 4 7 E",
+              "steps_to_F": 19,
+              "int": 2294700800
+            },
+            {
+              "word": "2 2 17 5 7 E",
+              "steps_to_F": 6,
+              "int": 2295700800
+            },
+            {
+              "word": "2 2 17 6 7 E",
+              "steps_to_F": 12,
+              "int": 2296700800
+            },
+            {
+              "word": "2 2 17 8 E",
+              "steps_to_F": 14,
+              "int": 22980800
+            },
+            {
+              "word": "2 2 17 10 E",
+              "steps_to_F": 8,
+              "int": 22991800
+            },
+            {
+              "word": "2 2 17 12 E",
+              "steps_to_F": 14,
+              "int": 22993800
+            },
+            {
+              "word": "2 2 17 14 7 E",
+              "steps_to_F": 8,
+              "int": 2299705800
+            },
+            {
+              "word": "2 2 17 7 3 E",
+              "steps_to_F": 8,
+              "int": 2297300800
+            },
+            {
+              "word": "2 2 17 7 9 E",
+              "steps_to_F": 8,
+              "int": 2297900800
+            },
+            {
+              "word": "2 2 17 7 14 E",
+              "steps_to_F": 8,
+              "int": 2297950800
+            }
+          ]
+        ],
+        "impl_pairs": [
+          []
+        ]
+      }
+    },
+    "single_x1999_all_block_k_all_period_P_K3": {
+      "one_shot_status": "SAT",
+      "one_shot_s": 1.486,
+      "meta": {
+        "vars": 1671,
+        "cons": 5648,
+        "status_code": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+      },
+      "cegar_verdict": "SOLVER_TIMEOUT",
+      "cegar_rounds": 34,
+      "cegar_elapsed_s": 74.621,
+      "cegar_counts": null
+    },
+    "x1999_2001_all_block1_K3": {
+      "one_shot_status": "SAT",
+      "one_shot_s": 2.173,
+      "meta": {
+        "vars": 4167,
+        "cons": 13974,
+        "status_code": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+      },
+      "cegar_verdict": "SOLVER_TIMEOUT",
+      "cegar_rounds": 34,
+      "cegar_elapsed_s": 123.733,
+      "cegar_counts": null
+    }
+  },
+  "elapsed_s": 239.784
+}

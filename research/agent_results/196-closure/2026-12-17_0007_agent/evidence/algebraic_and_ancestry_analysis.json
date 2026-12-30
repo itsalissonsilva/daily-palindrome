@@ -1,0 +1,146 @@
+{
+  "ancestry_1step": {
+    "196_t2115_control": {
+      "width": 882,
+      "stay_parent": true,
+      "growth_parent": false
+    },
+    "sub1_spectral_twin": {
+      "width": 882,
+      "stay_parent": false,
+      "growth_parent": false
+    },
+    "sub2_matching_prefix": {
+      "width": 882,
+      "stay_parent": false,
+      "growth_parent": false
+    },
+    "sub2_at_2118": {
+      "width": 883,
+      "stay_parent": true,
+      "growth_parent": false
+    }
+  },
+  "196_w3_1680": {
+    "k_dist": {
+      "1": 919,
+      "2": 322,
+      "0": 197,
+      "3": 176,
+      "4": 64
+    },
+    "min_exc_after_w100": [
+      0,
+      [
+        295,
+        130,
+        1
+      ]
+    ],
+    "min_layer_carries_by_k_w100": {
+      "1": 40,
+      "2": 42,
+      "3": 54,
+      "4": 43
+    },
+    "zero_common_col_count": 8
+  },
+  "delayed_last10_cps": [
+    {
+      "t": 264,
+      "w": 122,
+      "k": 0,
+      "exc_u": 8,
+      "stay_carries": []
+    },
+    {
+      "t": 265,
+      "w": 123,
+      "k": 3,
+      "exc_u": 4,
+      "stay_carries": [
+        42,
+        75,
+        46
+      ]
+    },
+    {
+      "t": 269,
+      "w": 124,
+      "k": 0,
+      "exc_u": 4,
+      "stay_carries": []
+    },
+    {
+      "t": 270,
+      "w": 125,
+      "k": 3,
+      "exc_u": 4,
+      "stay_carries": [
+        44,
+        66,
+        61
+      ]
+    },
+    {
+      "t": 274,
+      "w": 126,
+      "k": 3,
+      "exc_u": 4,
+      "stay_carries": [
+        57,
+        67,
+        72
+      ]
+    },
+    {
+      "t": 278,
+      "w": 127,
+      "k": 3,
+      "exc_u": 6,
+      "stay_carries": [
+        57,
+        63,
+        70
+      ]
+    },
+    {
+      "t": 282,
+      "w": 128,
+      "k": 0,
+      "exc_u": 10,
+      "stay_carries": []
+    },
+    {
+      "t": 283,
+      "w": 129,
+      "k": 3,
+      "exc_u": 12,
+      "stay_carries": [
+        63,
+        53,
+        70
+      ]
+    },
+    {
+      "t": 287,
+      "w": 130,
+      "k": 3,
+      "exc_u": 4,
+      "stay_carries": [
+        51,
+        80,
+        86
+      ]
+    },
+    {
+      "t": 291,
+      "w": 131,
+      "k": 1,
+      "exc_u": 0,
+      "stay_carries": [
+        0
+      ]
+    }
+  ]
+}

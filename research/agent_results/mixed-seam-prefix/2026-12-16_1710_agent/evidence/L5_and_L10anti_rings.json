@@ -1,0 +1,279 @@
+{
+  "L5_general": [
+    {
+      "period": 1,
+      "symRep": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "has9": false
+    },
+    {
+      "period": 1,
+      "symRep": [
+        12,
+        12,
+        12,
+        12,
+        12
+      ],
+      "has9": false
+    },
+    {
+      "period": 1,
+      "symRep": [
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "has9": false
+    },
+    {
+      "period": 1,
+      "symRep": [
+        18,
+        18,
+        18,
+        18,
+        18
+      ],
+      "has9": false
+    },
+    {
+      "period": 3,
+      "symRep": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "has9": false
+    },
+    {
+      "period": 3,
+      "symRep": [
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "has9": false
+    },
+    {
+      "period": 5,
+      "symRep": [
+        17,
+        11,
+        10,
+        11,
+        17
+      ],
+      "has9": false
+    },
+    {
+      "period": 5,
+      "symRep": [
+        1,
+        7,
+        8,
+        7,
+        1
+      ],
+      "has9": false
+    },
+    {
+      "period": 5,
+      "symRep": [
+        17,
+        3,
+        14,
+        3,
+        17
+      ],
+      "has9": false
+    },
+    {
+      "period": 5,
+      "symRep": [
+        1,
+        15,
+        4,
+        15,
+        1
+      ],
+      "has9": false
+    },
+    {
+      "period": 15,
+      "symRep": [
+        10,
+        4,
+        6,
+        4,
+        10
+      ],
+      "has9": false
+    },
+    {
+      "period": 15,
+      "symRep": [
+        17,
+        13,
+        14,
+        13,
+        17
+      ],
+      "has9": false
+    },
+    {
+      "period": 15,
+      "symRep": [
+        1,
+        17,
+        12,
+        17,
+        1
+      ],
+      "has9": false
+    },
+    {
+      "period": 15,
+      "symRep": [
+        17,
+        1,
+        6,
+        1,
+        17
+      ],
+      "has9": false
+    },
+    {
+      "period": 30,
+      "symRep": [
+        16,
+        14,
+        12,
+        14,
+        16
+      ],
+      "has9": false
+    },
+    {
+      "period": 30,
+      "symRep": [
+        4,
+        2,
+        0,
+        2,
+        4
+      ],
+      "has9": false
+    },
+    {
+      "period": 30,
+      "symRep": [
+        2,
+        4,
+        6,
+        4,
+        2
+      ],
+      "has9": false
+    },
+    {
+      "period": 30,
+      "symRep": [
+        16,
+        10,
+        8,
+        10,
+        16
+      ],
+      "has9": false
+    },
+    {
+      "period": 90,
+      "symRep": [
+        18,
+        0,
+        0,
+        0,
+        18
+      ],
+      "has9": false
+    }
+  ],
+  "L10_anti": [
+    {
+      "period": 10,
+      "symRep": [
+        12,
+        15,
+        9,
+        3,
+        6,
+        6,
+        3,
+        9,
+        15,
+        12
+      ],
+      "has9": true
+    },
+    {
+      "period": 20,
+      "symRep": [
+        5,
+        18,
+        9,
+        0,
+        13,
+        13,
+        0,
+        9,
+        18,
+        5
+      ],
+      "has9": true
+    },
+    {
+      "period": 60,
+      "symRep": [
+        0,
+        7,
+        9,
+        11,
+        18,
+        18,
+        11,
+        9,
+        7,
+        0
+      ],
+      "has9": true
+    },
+    {
+      "period": 160,
+      "symRep": [
+        16,
+        7,
+        9,
+        11,
+        2,
+        2,
+        11,
+        9,
+        7,
+        16
+      ],
+      "has9": true
+    }
+  ]
+}

@@ -1,0 +1,706 @@
+{
+  "generated_at": "2026-12-18T07:29:36.489Z",
+  "total_reps": 29,
+  "total_orders": 55,
+  "all_width_excluded_reps": 29,
+  "open_reps": 0,
+  "verified_witnesses": 0,
+  "coverage_lines": 110,
+  "coverage_open_lines": 0,
+  "input_hashes": {
+    "canonical_cuts_json": "309e519e11dfdf510acdd24954475f93ad22914ef829a528784e42c6cc69ec7f",
+    "clock_blocks_21_json": "0a6f9a726985f3cb46dc8ddbd6695361d0e6070a29b975fcdea9071e86707903"
+  },
+  "code_hashes": {
+    "exact_cut_rs": "857b693ee4fd447fc3e51f49ac49821555c4070255652cf7d831c3a698fafc25",
+    "model_data_txt": "f840c6c81219704d4cef725d21b7da520ec44b7106a7d24ab3f619723a4e7dd0",
+    "batch_results_jsonl": "c6d5fc3a23aa53447088852dffa90978333ff721828f268d13e0401e3074f8fa",
+    "coverage_jsonl": "561b33453c48806363a729c19ee0b74c77dd962d1af378f700b2215014e7badf"
+  },
+  "certificates": [
+    {
+      "rep": [
+        0,
+        2
+      ],
+      "orders": [
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "vanished_depth": 107,
+      "peak_edges": 1496473,
+      "max_contact24": [
+        6,
+        7
+      ],
+      "file": "excl_0_2.json",
+      "sha256": "7075d6f59facb4b4d41f869b834d1168488259e61aeb4ebd89980a640e704660"
+    },
+    {
+      "rep": [
+        0,
+        3
+      ],
+      "orders": [
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "vanished_depth": 107,
+      "peak_edges": 11635050,
+      "max_contact24": [
+        8,
+        7
+      ],
+      "file": "excl_0_3.json",
+      "sha256": "c34d74ab287f3ebc7a47a5865306a664e537a6c6f731938e55de77dd6f692a6c"
+    },
+    {
+      "rep": [
+        0,
+        5
+      ],
+      "orders": [
+        [
+          0,
+          5
+        ],
+        [
+          5,
+          0
+        ]
+      ],
+      "vanished_depth": 43,
+      "peak_edges": 945642,
+      "max_contact24": [
+        6,
+        5
+      ],
+      "file": "excl_0_5.json",
+      "sha256": "a74afda781ec6cbea6495a4ae01073c74700010664f81fe27d3bcbd0c38a1e22"
+    },
+    {
+      "rep": [
+        0,
+        9
+      ],
+      "orders": [
+        [
+          0,
+          9
+        ],
+        [
+          9,
+          0
+        ]
+      ],
+      "vanished_depth": 24,
+      "peak_edges": 293930,
+      "max_contact24": [
+        0,
+        0
+      ],
+      "file": "excl_0_9.json",
+      "sha256": "a8e043a6f9ff7529ee83e398cd586bcdb1d84bb9650fb6344742f6203a7c634a"
+    },
+    {
+      "rep": [
+        0,
+        10
+      ],
+      "orders": [
+        [
+          0,
+          10
+        ],
+        [
+          10,
+          0
+        ]
+      ],
+      "vanished_depth": 42,
+      "peak_edges": 354140,
+      "max_contact24": [
+        4,
+        5
+      ],
+      "file": "excl_0_10.json",
+      "sha256": "145823282943f409d751a268c51389d6b1d48afc43c56537044732af93e494b6"
+    },
+    {
+      "rep": [
+        0,
+        11
+      ],
+      "orders": [
+        [
+          0,
+          11
+        ],
+        [
+          11,
+          0
+        ]
+      ],
+      "vanished_depth": 53,
+      "peak_edges": 2054612,
+      "max_contact24": [
+        5,
+        6
+      ],
+      "file": "excl_0_11.json",
+      "sha256": "07478dbbda08d12a3b9d9e0545dbfb7956b7801674e55a7ed863f011fcf1f515"
+    },
+    {
+      "rep": [
+        1,
+        2
+      ],
+      "orders": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "vanished_depth": 72,
+      "peak_edges": 10439461,
+      "max_contact24": [
+        7,
+        7
+      ],
+      "file": "excl_1_2.json",
+      "sha256": "4a97fd7acc1d81bb4e247451f0ffb2763b062f0c44cf1e505dbd3e33af67648e"
+    },
+    {
+      "rep": [
+        1,
+        3
+      ],
+      "orders": [
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "vanished_depth": 101,
+      "peak_edges": 26105810,
+      "max_contact24": [
+        8,
+        8
+      ],
+      "file": "excl_1_3.json",
+      "sha256": "1c04aa49ea84728db0579ab346d4a76572828fa831262bc0572fdf7dcbd54132"
+    },
+    {
+      "rep": [
+        1,
+        4
+      ],
+      "orders": [
+        [
+          1,
+          4
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "vanished_depth": 53,
+      "peak_edges": 1603754,
+      "max_contact24": [
+        6,
+        5
+      ],
+      "file": "excl_1_4.json",
+      "sha256": "783540ccb2d58d4b9a2674dd612d79789c86dd6dd22b9e952c88d714ae926cf1"
+    },
+    {
+      "rep": [
+        1,
+        5
+      ],
+      "orders": [
+        [
+          1,
+          5
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "vanished_depth": 133,
+      "peak_edges": 5208548,
+      "max_contact24": [
+        8,
+        9
+      ],
+      "file": "excl_1_5.json",
+      "sha256": "f48de26a70a3fe458ec1aa60623086ef0bf80effe2cd1d74e3a24c1122b52e28"
+    },
+    {
+      "rep": [
+        1,
+        6
+      ],
+      "orders": [
+        [
+          1,
+          6
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "vanished_depth": 54,
+      "peak_edges": 530738,
+      "max_contact24": [
+        6,
+        6
+      ],
+      "file": "excl_1_6.json",
+      "sha256": "e172372d24d6c706b13d23012bfd90e11a53459b003f9563436258f7052ca945"
+    },
+    {
+      "rep": [
+        1,
+        7
+      ],
+      "orders": [
+        [
+          1,
+          7
+        ],
+        [
+          7,
+          1
+        ]
+      ],
+      "vanished_depth": 47,
+      "peak_edges": 267676,
+      "max_contact24": [
+        5,
+        5
+      ],
+      "file": "excl_1_7.json",
+      "sha256": "1d572d92cdcd84dad9a23cadeaf32c69d971b3fd372bd899b6938e7b72413402"
+    },
+    {
+      "rep": [
+        1,
+        8
+      ],
+      "orders": [
+        [
+          1,
+          8
+        ],
+        [
+          8,
+          1
+        ]
+      ],
+      "vanished_depth": 50,
+      "peak_edges": 2636590,
+      "max_contact24": [
+        6,
+        7
+      ],
+      "file": "excl_1_8.json",
+      "sha256": "811fc7d4415b1ee5396ba7f943d1a41cab84828ae937b755242c4d9e5caf1953"
+    },
+    {
+      "rep": [
+        1,
+        9
+      ],
+      "orders": [
+        [
+          1,
+          9
+        ],
+        [
+          9,
+          1
+        ]
+      ],
+      "vanished_depth": 87,
+      "peak_edges": 46751874,
+      "max_contact24": [
+        7,
+        8
+      ],
+      "file": "excl_1_9.json",
+      "sha256": "c5fc51b52d25ae94bc73681d16438b481c2bcf108faf6cbd7030e41fec5f18bb"
+    },
+    {
+      "rep": [
+        1,
+        10
+      ],
+      "orders": [
+        [
+          1,
+          10
+        ],
+        [
+          10,
+          1
+        ]
+      ],
+      "vanished_depth": 54,
+      "peak_edges": 1730701,
+      "max_contact24": [
+        6,
+        7
+      ],
+      "file": "excl_1_10.json",
+      "sha256": "b240aa7f6b67d675245bac69ef4fa0650901dfdc53e2ade610dd62901783674b"
+    },
+    {
+      "rep": [
+        1,
+        11
+      ],
+      "orders": [
+        [
+          1,
+          11
+        ],
+        [
+          11,
+          1
+        ]
+      ],
+      "vanished_depth": 138,
+      "peak_edges": 17960510,
+      "max_contact24": [
+        8,
+        8
+      ],
+      "file": "excl_1_11.json",
+      "sha256": "268e91199b4c9ad96a0f838555cca944110db3342e78ed7d89ec53ef98cef87f"
+    },
+    {
+      "rep": [
+        1,
+        20
+      ],
+      "orders": [
+        [
+          1,
+          20
+        ],
+        [
+          20,
+          1
+        ]
+      ],
+      "vanished_depth": 56,
+      "peak_edges": 1379499,
+      "max_contact24": [
+        6,
+        6
+      ],
+      "file": "excl_1_20.json",
+      "sha256": "348ee97dd872c8959fde90257207ab005ac250793aee045c43c6ee26563e7bb1"
+    },
+    {
+      "rep": [
+        2,
+        3
+      ],
+      "orders": [
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "vanished_depth": 55,
+      "peak_edges": 719663,
+      "max_contact24": [
+        6,
+        6
+      ],
+      "file": "excl_2_3.json",
+      "sha256": "b3cce6e3b05e460baf0ac3dcda9df6eee34ac7e78a67ce35e17f5a6fa1d1fc1e"
+    },
+    {
+      "rep": [
+        3,
+        3
+      ],
+      "orders": [
+        [
+          3,
+          3
+        ]
+      ],
+      "vanished_depth": 94,
+      "peak_edges": 18129170,
+      "max_contact24": [
+        7,
+        7
+      ],
+      "file": "excl_3_3.json",
+      "sha256": "6281b7a7d5244e73a7033edd8f945ead02e300facb9f6759e90763c7adb8f6f9"
+    },
+    {
+      "rep": [
+        3,
+        8
+      ],
+      "orders": [
+        [
+          3,
+          8
+        ],
+        [
+          8,
+          3
+        ]
+      ],
+      "vanished_depth": 56,
+      "peak_edges": 1079573,
+      "max_contact24": [
+        6,
+        6
+      ],
+      "file": "excl_3_8.json",
+      "sha256": "590847bfd71144c55162a9c7d4835c86dc5390e241eab84e07ef89156d7e4d1a"
+    },
+    {
+      "rep": [
+        3,
+        9
+      ],
+      "orders": [
+        [
+          3,
+          9
+        ],
+        [
+          9,
+          3
+        ]
+      ],
+      "vanished_depth": 122,
+      "peak_edges": 5039469,
+      "max_contact24": [
+        7,
+        7
+      ],
+      "file": "excl_3_9.json",
+      "sha256": "110b684da8aa24269f22fc9ccee877f62ced0380cc8d7650e09fbf0f7e8e1658"
+    },
+    {
+      "rep": [
+        3,
+        10
+      ],
+      "orders": [
+        [
+          3,
+          10
+        ],
+        [
+          10,
+          3
+        ]
+      ],
+      "vanished_depth": 59,
+      "peak_edges": 461059,
+      "max_contact24": [
+        5,
+        6
+      ],
+      "file": "excl_3_10.json",
+      "sha256": "577938413943e09453e4a8225855cbf8d387405d55bbfe63fb5b39112c461414"
+    },
+    {
+      "rep": [
+        3,
+        11
+      ],
+      "orders": [
+        [
+          3,
+          11
+        ],
+        [
+          11,
+          3
+        ]
+      ],
+      "vanished_depth": 68,
+      "peak_edges": 1977977,
+      "max_contact24": [
+        7,
+        6
+      ],
+      "file": "excl_3_11.json",
+      "sha256": "cd6898cc413ece3f5faff9dc6b353337a12f84382d679fa5f532fbdb6aebba1d"
+    },
+    {
+      "rep": [
+        5,
+        9
+      ],
+      "orders": [
+        [
+          5,
+          9
+        ],
+        [
+          9,
+          5
+        ]
+      ],
+      "vanished_depth": 43,
+      "peak_edges": 754147,
+      "max_contact24": [
+        4,
+        6
+      ],
+      "file": "excl_5_9.json",
+      "sha256": "5bf627b63f24e00463b2f92fcdab9c0183b5a80603e38a3d2d02929dd3734d10"
+    },
+    {
+      "rep": [
+        8,
+        11
+      ],
+      "orders": [
+        [
+          8,
+          11
+        ],
+        [
+          11,
+          8
+        ]
+      ],
+      "vanished_depth": 31,
+      "peak_edges": 309832,
+      "max_contact24": [
+        3,
+        3
+      ],
+      "file": "excl_8_11.json",
+      "sha256": "71cfccf96ddff7f6b0ddcd36b849a393695ddb861f4f6aef5ed7ffc9f055eb10"
+    },
+    {
+      "rep": [
+        9,
+        9
+      ],
+      "orders": [
+        [
+          9,
+          9
+        ]
+      ],
+      "vanished_depth": 137,
+      "peak_edges": 19890621,
+      "max_contact24": [
+        8,
+        8
+      ],
+      "file": "excl_9_9.json",
+      "sha256": "73f046279f578c59f0fab8a1bd4ec277f5e32371df7d27810ca18954ef8b93d9"
+    },
+    {
+      "rep": [
+        9,
+        11
+      ],
+      "orders": [
+        [
+          9,
+          11
+        ],
+        [
+          11,
+          9
+        ]
+      ],
+      "vanished_depth": 60,
+      "peak_edges": 2975493,
+      "max_contact24": [
+        7,
+        7
+      ],
+      "file": "excl_9_11.json",
+      "sha256": "3438101b19af3bfc690d4853cbce020f510a059505794c4f7976b5a202e59860"
+    },
+    {
+      "rep": [
+        10,
+        11
+      ],
+      "orders": [
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          10
+        ]
+      ],
+      "vanished_depth": 35,
+      "peak_edges": 300938,
+      "max_contact24": [
+        4,
+        4
+      ],
+      "file": "excl_10_11.json",
+      "sha256": "a9ae5b17eb85e6c0bba609a6a1ad56def4e3cffe16d8098cae7069aa8b613115"
+    },
+    {
+      "rep": [
+        11,
+        11
+      ],
+      "orders": [
+        [
+          11,
+          11
+        ]
+      ],
+      "vanished_depth": 78,
+      "peak_edges": 6278322,
+      "max_contact24": [
+        7,
+        7
+      ],
+      "file": "excl_11_11.json",
+      "sha256": "1181323fef74fbde7d43d8d296dfc4eeb0e6ed52b05d1ade53783dbeba3a0158"
+    }
+  ]
+}

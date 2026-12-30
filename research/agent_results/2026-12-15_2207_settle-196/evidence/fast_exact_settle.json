@@ -1,0 +1,67 @@
+{
+  "depth5_all_f": {
+    "F_even": {
+      "dead_d5": [
+        [
+          "GSSGG",
+          1
+        ],
+        [
+          "SGGGG",
+          1
+        ],
+        [
+          "SGSGG",
+          1
+        ]
+      ],
+      "live_d5_count": 21
+    },
+    "F_odd": {
+      "dead_d5": [
+        [
+          "GSSGG",
+          1
+        ],
+        [
+          "SGGGG",
+          1
+        ],
+        [
+          "SGSGG",
+          1
+        ]
+      ],
+      "live_d5_count": 21
+    }
+  },
+  "gggssssgsss": {
+    "status": "GSSSG_LIVE",
+    "gsss_live_states": 2615364,
+    "gsss_min_hl": 23,
+    "gsss_witness": {
+      "seed": "13305595908092124899349493388831119080949440220",
+      "start_width": 47,
+      "end_width": 51,
+      "depth": 11,
+      "schedule": "GGGSSSSGSSS",
+      "earlier_F_steps": []
+    },
+    "gsss_pcounts": {
+      "1": 1,
+      "2": 2,
+      "3": 2,
+      "4": 7,
+      "5": 18,
+      "6": 43,
+      "7": 51,
+      "8": 106,
+      "9": 382,
+      "10": 740,
+      "11": 1401,
+      "12": 2694
+    },
+    "gsssg_live": true,
+    "gssss_live": false
+  }
+}

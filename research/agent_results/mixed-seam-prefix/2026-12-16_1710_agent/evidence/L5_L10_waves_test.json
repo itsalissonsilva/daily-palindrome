@@ -1,0 +1,240 @@
+[
+  {
+    "name": "L5_17_11",
+    "per": 20,
+    "free": 6,
+    "strip_status": "sat",
+    "sec": 4.26
+  },
+  {
+    "name": "L5_17_11",
+    "per": 20,
+    "free": 8,
+    "strip_status": "unknown",
+    "sec": 20.06
+  },
+  {
+    "name": "L5_17_11",
+    "per": 20,
+    "phys_n": 3,
+    "status": "unsat"
+  },
+  {
+    "name": "L5_17_11",
+    "per": 20,
+    "phys_n": 4,
+    "status": "unsat"
+  },
+  {
+    "name": "L5_17_11",
+    "per": 20,
+    "phys_n": 5,
+    "status": "unsat"
+  },
+  {
+    "name": "L5_17_11",
+    "per": 20,
+    "phys_n": 6,
+    "status": "unsat"
+  },
+  {
+    "name": "L5_17_11",
+    "per": 20,
+    "phys_n": 7,
+    "status": "unsat"
+  },
+  {
+    "name": "L5_17_11",
+    "per": 20,
+    "phys_n": 8,
+    "status": "unsat"
+  },
+  {
+    "name": "L5_17_11",
+    "per": 20,
+    "phys_n": 9,
+    "status": "unknown"
+  },
+  {
+    "name": "L5_1_7",
+    "per": 20,
+    "free": 6,
+    "strip_status": "sat",
+    "sec": 2.47
+  },
+  {
+    "name": "L5_1_7",
+    "per": 20,
+    "free": 8,
+    "strip_status": "sat",
+    "sec": 19.81
+  },
+  {
+    "name": "L5_1_7",
+    "per": 20,
+    "phys_n": 3,
+    "status": "unsat"
+  },
+  {
+    "name": "L5_1_7",
+    "per": 20,
+    "phys_n": 4,
+    "status": "unsat"
+  },
+  {
+    "name": "L5_1_7",
+    "per": 20,
+    "phys_n": 5,
+    "status": "unsat"
+  },
+  {
+    "name": "L5_1_7",
+    "per": 20,
+    "phys_n": 6,
+    "status": "unsat"
+  },
+  {
+    "name": "L5_1_7",
+    "per": 20,
+    "phys_n": 7,
+    "status": "unsat"
+  },
+  {
+    "name": "L5_1_7",
+    "per": 20,
+    "phys_n": 8,
+    "status": "unsat"
+  },
+  {
+    "name": "L5_1_7",
+    "per": 20,
+    "phys_n": 9,
+    "status": "unsat"
+  },
+  {
+    "name": "L5_17_3",
+    "per": 20,
+    "free": 6,
+    "strip_status": "unsat",
+    "sec": 2.05
+  },
+  {
+    "name": "L5_1_15",
+    "per": 20,
+    "free": 6,
+    "strip_status": "unsat",
+    "sec": 0.94
+  },
+  {
+    "name": "L10_w4_A",
+    "per": 20,
+    "free": 6,
+    "strip_status": "sat",
+    "sec": 1.88
+  },
+  {
+    "name": "L10_w4_A",
+    "per": 20,
+    "free": 8,
+    "strip_status": "sat",
+    "sec": 12.32
+  },
+  {
+    "name": "L10_w4_A",
+    "per": 20,
+    "phys_n": 3,
+    "status": "unsat"
+  },
+  {
+    "name": "L10_w4_A",
+    "per": 20,
+    "phys_n": 4,
+    "status": "unsat"
+  },
+  {
+    "name": "L10_w4_A",
+    "per": 20,
+    "phys_n": 5,
+    "status": "unsat"
+  },
+  {
+    "name": "L10_w4_A",
+    "per": 20,
+    "phys_n": 6,
+    "status": "unsat"
+  },
+  {
+    "name": "L10_w4_A",
+    "per": 20,
+    "phys_n": 7,
+    "status": "unsat"
+  },
+  {
+    "name": "L10_w4_A",
+    "per": 20,
+    "phys_n": 8,
+    "status": "unsat"
+  },
+  {
+    "name": "L10_w4_A",
+    "per": 20,
+    "phys_n": 9,
+    "status": "unsat"
+  },
+  {
+    "name": "L10_w4_B",
+    "per": 20,
+    "free": 6,
+    "strip_status": "sat",
+    "sec": 1.45
+  },
+  {
+    "name": "L10_w4_B",
+    "per": 20,
+    "free": 8,
+    "strip_status": "sat",
+    "sec": 3.88
+  },
+  {
+    "name": "L10_w4_B",
+    "per": 20,
+    "phys_n": 3,
+    "status": "unsat"
+  },
+  {
+    "name": "L10_w4_B",
+    "per": 20,
+    "phys_n": 4,
+    "status": "unsat"
+  },
+  {
+    "name": "L10_w4_B",
+    "per": 20,
+    "phys_n": 5,
+    "status": "unsat"
+  },
+  {
+    "name": "L10_w4_B",
+    "per": 20,
+    "phys_n": 6,
+    "status": "unsat"
+  },
+  {
+    "name": "L10_w4_B",
+    "per": 20,
+    "phys_n": 7,
+    "status": "unsat"
+  },
+  {
+    "name": "L10_w4_B",
+    "per": 20,
+    "phys_n": 8,
+    "status": "unsat"
+  },
+  {
+    "name": "L10_w4_B",
+    "per": 20,
+    "phys_n": 9,
+    "status": "unsat"
+  }
+]

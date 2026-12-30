@@ -1,0 +1,1945 @@
+{
+  "high_padding": [
+    {
+      "a": 3,
+      "b": 1,
+      "inputs": 2048,
+      "minor_size": 64,
+      "t": 6
+    },
+    {
+      "a": 5,
+      "b": 1,
+      "inputs": 2048,
+      "minor_size": 64,
+      "t": 6
+    },
+    {
+      "a": 21,
+      "b": 1,
+      "inputs": 2048,
+      "minor_size": 64,
+      "t": 6
+    }
+  ],
+  "rank_table": [
+    {
+      "a": 1,
+      "b": 1,
+      "full": {
+        "F2": 4,
+        "Q": 4,
+        "exceptions": 0,
+        "lower": 2,
+        "residual_states_examined": 11
+      },
+      "killed": {
+        "F2": 6,
+        "Q": 6,
+        "exceptions": 2,
+        "lower": 2,
+        "residual_states_examined": 14
+      },
+      "q": 2,
+      "t": 1
+    },
+    {
+      "a": 1,
+      "b": 1,
+      "full": {
+        "F2": 4,
+        "Q": 4,
+        "exceptions": 0,
+        "lower": 2,
+        "residual_states_examined": 11
+      },
+      "killed": {
+        "F2": 5,
+        "Q": 5,
+        "exceptions": 2,
+        "lower": 2,
+        "residual_states_examined": 12
+      },
+      "q": 3,
+      "t": 1
+    },
+    {
+      "a": 1,
+      "b": 1,
+      "full": {
+        "F2": 4,
+        "Q": 4,
+        "exceptions": 0,
+        "lower": 2,
+        "residual_states_examined": 11
+      },
+      "killed": {
+        "F2": 5,
+        "Q": 5,
+        "exceptions": 2,
+        "lower": 2,
+        "residual_states_examined": 12
+      },
+      "q": 10,
+      "t": 1
+    },
+    {
+      "a": 1,
+      "b": 1,
+      "full": {
+        "F2": 9,
+        "Q": 9,
+        "exceptions": 0,
+        "lower": 5,
+        "residual_states_examined": 27
+      },
+      "killed": {
+        "F2": 10,
+        "Q": 10,
+        "exceptions": 4,
+        "lower": 5,
+        "residual_states_examined": 29
+      },
+      "q": 2,
+      "t": 2
+    },
+    {
+      "a": 1,
+      "b": 1,
+      "full": {
+        "F2": 8,
+        "Q": 8,
+        "exceptions": 0,
+        "lower": 5,
+        "residual_states_examined": 23
+      },
+      "killed": {
+        "F2": 8,
+        "Q": 8,
+        "exceptions": 4,
+        "lower": 5,
+        "residual_states_examined": 25
+      },
+      "q": 3,
+      "t": 2
+    },
+    {
+      "a": 1,
+      "b": 1,
+      "full": {
+        "F2": 7,
+        "Q": 7,
+        "exceptions": 0,
+        "lower": 4,
+        "residual_states_examined": 17
+      },
+      "killed": {
+        "F2": 7,
+        "Q": 7,
+        "exceptions": 4,
+        "lower": 4,
+        "residual_states_examined": 18
+      },
+      "q": 10,
+      "t": 2
+    },
+    {
+      "a": 1,
+      "b": 1,
+      "full": {
+        "F2": 17,
+        "Q": 17,
+        "exceptions": 0,
+        "lower": 11,
+        "residual_states_examined": 62
+      },
+      "killed": {
+        "F2": 18,
+        "Q": 18,
+        "exceptions": 8,
+        "lower": 11,
+        "residual_states_examined": 62
+      },
+      "q": 2,
+      "t": 3
+    },
+    {
+      "a": 1,
+      "b": 1,
+      "full": {
+        "F2": 15,
+        "Q": 15,
+        "exceptions": 0,
+        "lower": 10,
+        "residual_states_examined": 46
+      },
+      "killed": {
+        "F2": 15,
+        "Q": 15,
+        "exceptions": 8,
+        "lower": 10,
+        "residual_states_examined": 47
+      },
+      "q": 3,
+      "t": 3
+    },
+    {
+      "a": 1,
+      "b": 1,
+      "full": {
+        "F2": 11,
+        "Q": 11,
+        "exceptions": 0,
+        "lower": 8,
+        "residual_states_examined": 29
+      },
+      "killed": {
+        "F2": 11,
+        "Q": 11,
+        "exceptions": 8,
+        "lower": 8,
+        "residual_states_examined": 30
+      },
+      "q": 10,
+      "t": 3
+    },
+    {
+      "a": 1,
+      "b": 1,
+      "full": {
+        "F2": 31,
+        "Q": 31,
+        "exceptions": 0,
+        "lower": 23,
+        "residual_states_examined": 135
+      },
+      "killed": {
+        "F2": 32,
+        "Q": 32,
+        "exceptions": 16,
+        "lower": 23,
+        "residual_states_examined": 132
+      },
+      "q": 2,
+      "t": 4
+    },
+    {
+      "a": 1,
+      "b": 1,
+      "full": {
+        "F2": 26,
+        "Q": 26,
+        "exceptions": 0,
+        "lower": 21,
+        "residual_states_examined": 108
+      },
+      "killed": {
+        "F2": 26,
+        "Q": 26,
+        "exceptions": 16,
+        "lower": 21,
+        "residual_states_examined": 110
+      },
+      "q": 3,
+      "t": 4
+    },
+    {
+      "a": 1,
+      "b": 1,
+      "full": {
+        "F2": 21,
+        "Q": 21,
+        "exceptions": 0,
+        "lower": 17,
+        "residual_states_examined": 77
+      },
+      "killed": {
+        "F2": 21,
+        "Q": 21,
+        "exceptions": 16,
+        "lower": 17,
+        "residual_states_examined": 78
+      },
+      "q": 10,
+      "t": 4
+    },
+    {
+      "a": 1,
+      "b": 1,
+      "full": {
+        "F2": 57,
+        "Q": 57,
+        "exceptions": 0,
+        "lower": 47,
+        "residual_states_examined": 284
+      },
+      "killed": {
+        "F2": 58,
+        "Q": 58,
+        "exceptions": 32,
+        "lower": 47,
+        "residual_states_examined": 278
+      },
+      "q": 2,
+      "t": 5
+    },
+    {
+      "a": 1,
+      "b": 1,
+      "full": {
+        "F2": 50,
+        "Q": 50,
+        "exceptions": 0,
+        "lower": 42,
+        "residual_states_examined": 240
+      },
+      "killed": {
+        "F2": 50,
+        "Q": 50,
+        "exceptions": 32,
+        "lower": 42,
+        "residual_states_examined": 239
+      },
+      "q": 3,
+      "t": 5
+    },
+    {
+      "a": 1,
+      "b": 1,
+      "full": {
+        "F2": 40,
+        "Q": 40,
+        "exceptions": 0,
+        "lower": 35,
+        "residual_states_examined": 146
+      },
+      "killed": {
+        "F2": 40,
+        "Q": 40,
+        "exceptions": 32,
+        "lower": 35,
+        "residual_states_examined": 147
+      },
+      "q": 10,
+      "t": 5
+    },
+    {
+      "a": 1,
+      "b": 1,
+      "full": {
+        "F2": 107,
+        "Q": 107,
+        "exceptions": 0,
+        "lower": 95,
+        "residual_states_examined": 585
+      },
+      "killed": {
+        "F2": 108,
+        "Q": 108,
+        "exceptions": 64,
+        "lower": 95,
+        "residual_states_examined": 576
+      },
+      "q": 2,
+      "t": 6
+    },
+    {
+      "a": 1,
+      "b": 1,
+      "full": {
+        "F2": 92,
+        "Q": 92,
+        "exceptions": 0,
+        "lower": 85,
+        "residual_states_examined": 472
+      },
+      "killed": {
+        "F2": 92,
+        "Q": 92,
+        "exceptions": 64,
+        "lower": 85,
+        "residual_states_examined": 468
+      },
+      "q": 3,
+      "t": 6
+    },
+    {
+      "a": 1,
+      "b": 1,
+      "full": {
+        "F2": 75,
+        "Q": 75,
+        "exceptions": 0,
+        "lower": 70,
+        "residual_states_examined": 248
+      },
+      "killed": {
+        "F2": 75,
+        "Q": 75,
+        "exceptions": 64,
+        "lower": 70,
+        "residual_states_examined": 249
+      },
+      "q": 10,
+      "t": 6
+    },
+    {
+      "a": 1,
+      "b": 1,
+      "full": {
+        "F2": 205,
+        "Q": 205,
+        "exceptions": 0,
+        "lower": 191,
+        "residual_states_examined": 1190
+      },
+      "killed": {
+        "F2": 206,
+        "Q": 206,
+        "exceptions": 128,
+        "lower": 191,
+        "residual_states_examined": 1178
+      },
+      "q": 2,
+      "t": 7
+    },
+    {
+      "a": 1,
+      "b": 1,
+      "full": {
+        "F2": 180,
+        "Q": 180,
+        "exceptions": 0,
+        "lower": 170,
+        "residual_states_examined": 998
+      },
+      "killed": {
+        "F2": 180,
+        "Q": 180,
+        "exceptions": 128,
+        "lower": 170,
+        "residual_states_examined": 992
+      },
+      "q": 3,
+      "t": 7
+    },
+    {
+      "a": 1,
+      "b": 1,
+      "full": {
+        "F2": 146,
+        "Q": 146,
+        "exceptions": 0,
+        "lower": 140,
+        "residual_states_examined": 660
+      },
+      "killed": {
+        "F2": 146,
+        "Q": 146,
+        "exceptions": 128,
+        "lower": 140,
+        "residual_states_examined": 662
+      },
+      "q": 10,
+      "t": 7
+    },
+    {
+      "a": 1,
+      "b": 3,
+      "full": {
+        "F2": 6,
+        "Q": 6,
+        "exceptions": 0,
+        "lower": 2,
+        "residual_states_examined": 18
+      },
+      "killed": {
+        "F2": 7,
+        "Q": 7,
+        "exceptions": 2,
+        "lower": 2,
+        "residual_states_examined": 20
+      },
+      "q": 2,
+      "t": 1
+    },
+    {
+      "a": 1,
+      "b": 3,
+      "full": {
+        "F2": 5,
+        "Q": 5,
+        "exceptions": 0,
+        "lower": 2,
+        "residual_states_examined": 15
+      },
+      "killed": {
+        "F2": 5,
+        "Q": 5,
+        "exceptions": 2,
+        "lower": 2,
+        "residual_states_examined": 15
+      },
+      "q": 3,
+      "t": 1
+    },
+    {
+      "a": 1,
+      "b": 3,
+      "full": {
+        "F2": 5,
+        "Q": 5,
+        "exceptions": 0,
+        "lower": 2,
+        "residual_states_examined": 13
+      },
+      "killed": {
+        "F2": 5,
+        "Q": 5,
+        "exceptions": 2,
+        "lower": 2,
+        "residual_states_examined": 14
+      },
+      "q": 10,
+      "t": 1
+    },
+    {
+      "a": 1,
+      "b": 3,
+      "full": {
+        "F2": 11,
+        "Q": 11,
+        "exceptions": 0,
+        "lower": 5,
+        "residual_states_examined": 33
+      },
+      "killed": {
+        "F2": 13,
+        "Q": 13,
+        "exceptions": 3,
+        "lower": 5,
+        "residual_states_examined": 35
+      },
+      "q": 2,
+      "t": 2
+    },
+    {
+      "a": 1,
+      "b": 3,
+      "full": {
+        "F2": 10,
+        "Q": 10,
+        "exceptions": 0,
+        "lower": 5,
+        "residual_states_examined": 34
+      },
+      "killed": {
+        "F2": 10,
+        "Q": 10,
+        "exceptions": 3,
+        "lower": 5,
+        "residual_states_examined": 35
+      },
+      "q": 3,
+      "t": 2
+    },
+    {
+      "a": 1,
+      "b": 3,
+      "full": {
+        "F2": 7,
+        "Q": 7,
+        "exceptions": 0,
+        "lower": 4,
+        "residual_states_examined": 19
+      },
+      "killed": {
+        "F2": 7,
+        "Q": 7,
+        "exceptions": 3,
+        "lower": 4,
+        "residual_states_examined": 20
+      },
+      "q": 10,
+      "t": 2
+    },
+    {
+      "a": 1,
+      "b": 3,
+      "full": {
+        "F2": 22,
+        "Q": 22,
+        "exceptions": 0,
+        "lower": 11,
+        "residual_states_examined": 82
+      },
+      "killed": {
+        "F2": 23,
+        "Q": 23,
+        "exceptions": 5,
+        "lower": 11,
+        "residual_states_examined": 82
+      },
+      "q": 2,
+      "t": 3
+    },
+    {
+      "a": 1,
+      "b": 3,
+      "full": {
+        "F2": 17,
+        "Q": 17,
+        "exceptions": 0,
+        "lower": 10,
+        "residual_states_examined": 75
+      },
+      "killed": {
+        "F2": 17,
+        "Q": 17,
+        "exceptions": 5,
+        "lower": 10,
+        "residual_states_examined": 76
+      },
+      "q": 3,
+      "t": 3
+    },
+    {
+      "a": 1,
+      "b": 3,
+      "full": {
+        "F2": 13,
+        "Q": 13,
+        "exceptions": 0,
+        "lower": 8,
+        "residual_states_examined": 35
+      },
+      "killed": {
+        "F2": 13,
+        "Q": 13,
+        "exceptions": 5,
+        "lower": 8,
+        "residual_states_examined": 36
+      },
+      "q": 10,
+      "t": 3
+    },
+    {
+      "a": 1,
+      "b": 3,
+      "full": {
+        "F2": 41,
+        "Q": 41,
+        "exceptions": 0,
+        "lower": 23,
+        "residual_states_examined": 177
+      },
+      "killed": {
+        "F2": 41,
+        "Q": 41,
+        "exceptions": 9,
+        "lower": 23,
+        "residual_states_examined": 175
+      },
+      "q": 2,
+      "t": 4
+    },
+    {
+      "a": 1,
+      "b": 3,
+      "full": {
+        "F2": 30,
+        "Q": 30,
+        "exceptions": 0,
+        "lower": 21,
+        "residual_states_examined": 167
+      },
+      "killed": {
+        "F2": 30,
+        "Q": 30,
+        "exceptions": 9,
+        "lower": 21,
+        "residual_states_examined": 165
+      },
+      "q": 3,
+      "t": 4
+    },
+    {
+      "a": 1,
+      "b": 3,
+      "full": {
+        "F2": 24,
+        "Q": 24,
+        "exceptions": 0,
+        "lower": 17,
+        "residual_states_examined": 84
+      },
+      "killed": {
+        "F2": 24,
+        "Q": 24,
+        "exceptions": 9,
+        "lower": 17,
+        "residual_states_examined": 87
+      },
+      "q": 10,
+      "t": 4
+    },
+    {
+      "a": 1,
+      "b": 3,
+      "full": {
+        "F2": 73,
+        "Q": 73,
+        "exceptions": 0,
+        "lower": 47,
+        "residual_states_examined": 408
+      },
+      "killed": {
+        "F2": 73,
+        "Q": 73,
+        "exceptions": 17,
+        "lower": 47,
+        "residual_states_examined": 397
+      },
+      "q": 2,
+      "t": 5
+    },
+    {
+      "a": 1,
+      "b": 3,
+      "full": {
+        "F2": 53,
+        "Q": 53,
+        "exceptions": 0,
+        "lower": 42,
+        "residual_states_examined": 440
+      },
+      "killed": {
+        "F2": 53,
+        "Q": 53,
+        "exceptions": 17,
+        "lower": 42,
+        "residual_states_examined": 436
+      },
+      "q": 3,
+      "t": 5
+    },
+    {
+      "a": 1,
+      "b": 3,
+      "full": {
+        "F2": 47,
+        "Q": 47,
+        "exceptions": 0,
+        "lower": 35,
+        "residual_states_examined": 165
+      },
+      "killed": {
+        "F2": 47,
+        "Q": 47,
+        "exceptions": 17,
+        "lower": 35,
+        "residual_states_examined": 167
+      },
+      "q": 10,
+      "t": 5
+    },
+    {
+      "a": 3,
+      "b": 1,
+      "full": {
+        "F2": 7,
+        "Q": 7,
+        "exceptions": 0,
+        "lower": 6,
+        "residual_states_examined": 24
+      },
+      "killed": {
+        "F2": 10,
+        "Q": 10,
+        "exceptions": 2,
+        "lower": 6,
+        "residual_states_examined": 28
+      },
+      "q": 2,
+      "t": 1
+    },
+    {
+      "a": 3,
+      "b": 1,
+      "full": {
+        "F2": 7,
+        "Q": 7,
+        "exceptions": 0,
+        "lower": 6,
+        "residual_states_examined": 27
+      },
+      "killed": {
+        "F2": 8,
+        "Q": 8,
+        "exceptions": 2,
+        "lower": 6,
+        "residual_states_examined": 29
+      },
+      "q": 3,
+      "t": 1
+    },
+    {
+      "a": 3,
+      "b": 1,
+      "full": {
+        "F2": 7,
+        "Q": 7,
+        "exceptions": 0,
+        "lower": 6,
+        "residual_states_examined": 25
+      },
+      "killed": {
+        "F2": 8,
+        "Q": 8,
+        "exceptions": 2,
+        "lower": 6,
+        "residual_states_examined": 27
+      },
+      "q": 10,
+      "t": 1
+    },
+    {
+      "a": 3,
+      "b": 1,
+      "full": {
+        "F2": 25,
+        "Q": 25,
+        "exceptions": 0,
+        "lower": 22,
+        "residual_states_examined": 87
+      },
+      "killed": {
+        "F2": 28,
+        "Q": 28,
+        "exceptions": 3,
+        "lower": 22,
+        "residual_states_examined": 89
+      },
+      "q": 2,
+      "t": 2
+    },
+    {
+      "a": 3,
+      "b": 1,
+      "full": {
+        "F2": 24,
+        "Q": 24,
+        "exceptions": 0,
+        "lower": 22,
+        "residual_states_examined": 104
+      },
+      "killed": {
+        "F2": 25,
+        "Q": 25,
+        "exceptions": 3,
+        "lower": 22,
+        "residual_states_examined": 106
+      },
+      "q": 3,
+      "t": 2
+    },
+    {
+      "a": 3,
+      "b": 1,
+      "full": {
+        "F2": 23,
+        "Q": 23,
+        "exceptions": 0,
+        "lower": 22,
+        "residual_states_examined": 80
+      },
+      "killed": {
+        "F2": 24,
+        "Q": 24,
+        "exceptions": 3,
+        "lower": 22,
+        "residual_states_examined": 81
+      },
+      "q": 10,
+      "t": 2
+    },
+    {
+      "a": 3,
+      "b": 1,
+      "full": {
+        "F2": 74,
+        "Q": 74,
+        "exceptions": 0,
+        "lower": 68,
+        "residual_states_examined": 278
+      },
+      "killed": {
+        "F2": 76,
+        "Q": 76,
+        "exceptions": 4,
+        "lower": 68,
+        "residual_states_examined": 277
+      },
+      "q": 2,
+      "t": 3
+    },
+    {
+      "a": 3,
+      "b": 1,
+      "full": {
+        "F2": 73,
+        "Q": 73,
+        "exceptions": 0,
+        "lower": 68,
+        "residual_states_examined": 555
+      },
+      "killed": {
+        "F2": 73,
+        "Q": 73,
+        "exceptions": 4,
+        "lower": 68,
+        "residual_states_examined": 557
+      },
+      "q": 3,
+      "t": 3
+    },
+    {
+      "a": 3,
+      "b": 1,
+      "full": {
+        "F2": 70,
+        "Q": 70,
+        "exceptions": 0,
+        "lower": 68,
+        "residual_states_examined": 259
+      },
+      "killed": {
+        "F2": 70,
+        "Q": 70,
+        "exceptions": 4,
+        "lower": 68,
+        "residual_states_examined": 259
+      },
+      "q": 10,
+      "t": 3
+    },
+    {
+      "a": 3,
+      "b": 1,
+      "full": {
+        "F2": 209,
+        "Q": 209,
+        "exceptions": 0,
+        "lower": 196,
+        "residual_states_examined": 823
+      },
+      "killed": {
+        "F2": 210,
+        "Q": 210,
+        "exceptions": 6,
+        "lower": 196,
+        "residual_states_examined": 819
+      },
+      "q": 2,
+      "t": 4
+    },
+    {
+      "a": 3,
+      "b": 1,
+      "full": {
+        "F2": 204,
+        "Q": 204,
+        "exceptions": 0,
+        "lower": 196,
+        "residual_states_examined": 3219
+      },
+      "killed": {
+        "F2": 204,
+        "Q": 204,
+        "exceptions": 6,
+        "lower": 196,
+        "residual_states_examined": 3221
+      },
+      "q": 3,
+      "t": 4
+    },
+    {
+      "a": 3,
+      "b": 1,
+      "full": {
+        "F2": 199,
+        "Q": 199,
+        "exceptions": 0,
+        "lower": 196,
+        "residual_states_examined": 827
+      },
+      "killed": {
+        "F2": 199,
+        "Q": 199,
+        "exceptions": 6,
+        "lower": 196,
+        "residual_states_examined": 828
+      },
+      "q": 10,
+      "t": 4
+    },
+    {
+      "a": 3,
+      "b": 1,
+      "full": {
+        "F2": 575,
+        "Q": 575,
+        "exceptions": 0,
+        "lower": 550,
+        "residual_states_examined": 2390
+      },
+      "killed": {
+        "F2": 576,
+        "Q": 576,
+        "exceptions": 9,
+        "lower": 550,
+        "residual_states_examined": 2378
+      },
+      "q": 2,
+      "t": 5
+    },
+    {
+      "a": 3,
+      "b": 1,
+      "full": {
+        "F2": 564,
+        "Q": 564,
+        "exceptions": 0,
+        "lower": 550,
+        "residual_states_examined": 20888
+      },
+      "killed": {
+        "F2": 564,
+        "Q": 564,
+        "exceptions": 9,
+        "lower": 550,
+        "residual_states_examined": 20885
+      },
+      "q": 3,
+      "t": 5
+    },
+    {
+      "a": 3,
+      "b": 1,
+      "full": {
+        "F2": 557,
+        "Q": 557,
+        "exceptions": 0,
+        "lower": 550,
+        "residual_states_examined": 2665
+      },
+      "killed": {
+        "F2": 557,
+        "Q": 557,
+        "exceptions": 9,
+        "lower": 550,
+        "residual_states_examined": 2667
+      },
+      "q": 10,
+      "t": 5
+    },
+    {
+      "a": 5,
+      "b": 1,
+      "full": {
+        "F2": 10,
+        "Q": 10,
+        "exceptions": 0,
+        "lower": 8,
+        "residual_states_examined": 32
+      },
+      "killed": {
+        "F2": 12,
+        "Q": 12,
+        "exceptions": 2,
+        "lower": 8,
+        "residual_states_examined": 36
+      },
+      "q": 2,
+      "t": 1
+    },
+    {
+      "a": 5,
+      "b": 1,
+      "full": {
+        "F2": 9,
+        "Q": 9,
+        "exceptions": 0,
+        "lower": 8,
+        "residual_states_examined": 34
+      },
+      "killed": {
+        "F2": 11,
+        "Q": 11,
+        "exceptions": 2,
+        "lower": 8,
+        "residual_states_examined": 38
+      },
+      "q": 3,
+      "t": 1
+    },
+    {
+      "a": 5,
+      "b": 1,
+      "full": {
+        "F2": 9,
+        "Q": 9,
+        "exceptions": 0,
+        "lower": 8,
+        "residual_states_examined": 31
+      },
+      "killed": {
+        "F2": 10,
+        "Q": 10,
+        "exceptions": 2,
+        "lower": 8,
+        "residual_states_examined": 33
+      },
+      "q": 10,
+      "t": 1
+    },
+    {
+      "a": 5,
+      "b": 1,
+      "full": {
+        "F2": 45,
+        "Q": 45,
+        "exceptions": 0,
+        "lower": 40,
+        "residual_states_examined": 153
+      },
+      "killed": {
+        "F2": 48,
+        "Q": 48,
+        "exceptions": 3,
+        "lower": 40,
+        "residual_states_examined": 156
+      },
+      "q": 2,
+      "t": 2
+    },
+    {
+      "a": 5,
+      "b": 1,
+      "full": {
+        "F2": 44,
+        "Q": 44,
+        "exceptions": 0,
+        "lower": 40,
+        "residual_states_examined": 172
+      },
+      "killed": {
+        "F2": 45,
+        "Q": 45,
+        "exceptions": 3,
+        "lower": 40,
+        "residual_states_examined": 176
+      },
+      "q": 3,
+      "t": 2
+    },
+    {
+      "a": 5,
+      "b": 1,
+      "full": {
+        "F2": 41,
+        "Q": 41,
+        "exceptions": 0,
+        "lower": 40,
+        "residual_states_examined": 136
+      },
+      "killed": {
+        "F2": 42,
+        "Q": 42,
+        "exceptions": 3,
+        "lower": 40,
+        "residual_states_examined": 138
+      },
+      "q": 10,
+      "t": 2
+    },
+    {
+      "a": 5,
+      "b": 1,
+      "full": {
+        "F2": 195,
+        "Q": 195,
+        "exceptions": 0,
+        "lower": 184,
+        "residual_states_examined": 693
+      },
+      "killed": {
+        "F2": 198,
+        "Q": 198,
+        "exceptions": 4,
+        "lower": 184,
+        "residual_states_examined": 695
+      },
+      "q": 2,
+      "t": 3
+    },
+    {
+      "a": 5,
+      "b": 1,
+      "full": {
+        "F2": 192,
+        "Q": 192,
+        "exceptions": 0,
+        "lower": 184,
+        "residual_states_examined": 1058
+      },
+      "killed": {
+        "F2": 194,
+        "Q": 194,
+        "exceptions": 4,
+        "lower": 184,
+        "residual_states_examined": 1063
+      },
+      "q": 3,
+      "t": 3
+    },
+    {
+      "a": 5,
+      "b": 1,
+      "full": {
+        "F2": 186,
+        "Q": 186,
+        "exceptions": 0,
+        "lower": 184,
+        "residual_states_examined": 619
+      },
+      "killed": {
+        "F2": 187,
+        "Q": 187,
+        "exceptions": 4,
+        "lower": 184,
+        "residual_states_examined": 621
+      },
+      "q": 10,
+      "t": 3
+    },
+    {
+      "a": 5,
+      "b": 1,
+      "full": {
+        "F2": 884,
+        "Q": 884,
+        "exceptions": 0,
+        "lower": 856,
+        "residual_states_examined": 3183
+      },
+      "killed": {
+        "F2": 887,
+        "Q": 887,
+        "exceptions": 6,
+        "lower": 856,
+        "residual_states_examined": 3178
+      },
+      "q": 2,
+      "t": 4
+    },
+    {
+      "a": 5,
+      "b": 1,
+      "full": {
+        "F2": 877,
+        "Q": 877,
+        "exceptions": 0,
+        "lower": 856,
+        "residual_states_examined": 7963
+      },
+      "killed": {
+        "F2": 878,
+        "Q": 878,
+        "exceptions": 6,
+        "lower": 856,
+        "residual_states_examined": 7967
+      },
+      "q": 3,
+      "t": 4
+    },
+    {
+      "a": 5,
+      "b": 1,
+      "full": {
+        "F2": 862,
+        "Q": 862,
+        "exceptions": 0,
+        "lower": 856,
+        "residual_states_examined": 2825
+      },
+      "killed": {
+        "F2": 862,
+        "Q": 862,
+        "exceptions": 6,
+        "lower": 856,
+        "residual_states_examined": 2829
+      },
+      "q": 10,
+      "t": 4
+    },
+    {
+      "a": 21,
+      "b": 1,
+      "full": {
+        "F2": 30,
+        "Q": 30,
+        "exceptions": 0,
+        "lower": 24,
+        "residual_states_examined": 96
+      },
+      "killed": {
+        "F2": 32,
+        "Q": 32,
+        "exceptions": 2,
+        "lower": 24,
+        "residual_states_examined": 100
+      },
+      "q": 2,
+      "t": 1
+    },
+    {
+      "a": 21,
+      "b": 1,
+      "full": {
+        "F2": 28,
+        "Q": 28,
+        "exceptions": 0,
+        "lower": 24,
+        "residual_states_examined": 94
+      },
+      "killed": {
+        "F2": 29,
+        "Q": 29,
+        "exceptions": 2,
+        "lower": 24,
+        "residual_states_examined": 98
+      },
+      "q": 3,
+      "t": 1
+    },
+    {
+      "a": 21,
+      "b": 1,
+      "full": {
+        "F2": 26,
+        "Q": 26,
+        "exceptions": 0,
+        "lower": 24,
+        "residual_states_examined": 83
+      },
+      "killed": {
+        "F2": 27,
+        "Q": 27,
+        "exceptions": 2,
+        "lower": 24,
+        "residual_states_examined": 86
+      },
+      "q": 10,
+      "t": 1
+    },
+    {
+      "a": 21,
+      "b": 1,
+      "full": {
+        "F2": 529,
+        "Q": 529,
+        "exceptions": 0,
+        "lower": 472,
+        "residual_states_examined": 1773
+      },
+      "killed": {
+        "F2": 532,
+        "Q": 532,
+        "exceptions": 3,
+        "lower": 472,
+        "residual_states_examined": 1777
+      },
+      "q": 2,
+      "t": 2
+    },
+    {
+      "a": 21,
+      "b": 1,
+      "full": {
+        "F2": 510,
+        "Q": 510,
+        "exceptions": 0,
+        "lower": 472,
+        "residual_states_examined": 1745
+      },
+      "killed": {
+        "F2": 512,
+        "Q": 512,
+        "exceptions": 3,
+        "lower": 472,
+        "residual_states_examined": 1750
+      },
+      "q": 3,
+      "t": 2
+    },
+    {
+      "a": 21,
+      "b": 1,
+      "full": {
+        "F2": 484,
+        "Q": 484,
+        "exceptions": 0,
+        "lower": 472,
+        "residual_states_examined": 1514
+      },
+      "killed": {
+        "F2": 485,
+        "Q": 485,
+        "exceptions": 3,
+        "lower": 472,
+        "residual_states_examined": 1519
+      },
+      "q": 10,
+      "t": 2
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "full": {
+        "F2": 8,
+        "Q": 8,
+        "exceptions": 0,
+        "lower": 6,
+        "residual_states_examined": 27
+      },
+      "killed": {
+        "F2": 11,
+        "Q": 11,
+        "exceptions": 2,
+        "lower": 6,
+        "residual_states_examined": 31
+      },
+      "q": 2,
+      "t": 1
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "full": {
+        "F2": 8,
+        "Q": 8,
+        "exceptions": 0,
+        "lower": 6,
+        "residual_states_examined": 31
+      },
+      "killed": {
+        "F2": 10,
+        "Q": 10,
+        "exceptions": 2,
+        "lower": 6,
+        "residual_states_examined": 34
+      },
+      "q": 3,
+      "t": 1
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "full": {
+        "F2": 8,
+        "Q": 8,
+        "exceptions": 0,
+        "lower": 6,
+        "residual_states_examined": 26
+      },
+      "killed": {
+        "F2": 9,
+        "Q": 9,
+        "exceptions": 2,
+        "lower": 6,
+        "residual_states_examined": 28
+      },
+      "q": 10,
+      "t": 1
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "full": {
+        "F2": 29,
+        "Q": 29,
+        "exceptions": 0,
+        "lower": 22,
+        "residual_states_examined": 99
+      },
+      "killed": {
+        "F2": 30,
+        "Q": 30,
+        "exceptions": 3,
+        "lower": 22,
+        "residual_states_examined": 101
+      },
+      "q": 2,
+      "t": 2
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "full": {
+        "F2": 27,
+        "Q": 27,
+        "exceptions": 0,
+        "lower": 22,
+        "residual_states_examined": 124
+      },
+      "killed": {
+        "F2": 28,
+        "Q": 28,
+        "exceptions": 3,
+        "lower": 22,
+        "residual_states_examined": 127
+      },
+      "q": 3,
+      "t": 2
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "full": {
+        "F2": 25,
+        "Q": 25,
+        "exceptions": 0,
+        "lower": 22,
+        "residual_states_examined": 81
+      },
+      "killed": {
+        "F2": 25,
+        "Q": 25,
+        "exceptions": 3,
+        "lower": 22,
+        "residual_states_examined": 83
+      },
+      "q": 10,
+      "t": 2
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "full": {
+        "F2": 81,
+        "Q": 81,
+        "exceptions": 0,
+        "lower": 68,
+        "residual_states_examined": 285
+      },
+      "killed": {
+        "F2": 81,
+        "Q": 81,
+        "exceptions": 4,
+        "lower": 68,
+        "residual_states_examined": 287
+      },
+      "q": 2,
+      "t": 3
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "full": {
+        "F2": 78,
+        "Q": 78,
+        "exceptions": 0,
+        "lower": 68,
+        "residual_states_examined": 688
+      },
+      "killed": {
+        "F2": 78,
+        "Q": 78,
+        "exceptions": 4,
+        "lower": 68,
+        "residual_states_examined": 690
+      },
+      "q": 3,
+      "t": 3
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "full": {
+        "F2": 72,
+        "Q": 72,
+        "exceptions": 0,
+        "lower": 68,
+        "residual_states_examined": 250
+      },
+      "killed": {
+        "F2": 72,
+        "Q": 72,
+        "exceptions": 4,
+        "lower": 68,
+        "residual_states_examined": 251
+      },
+      "q": 10,
+      "t": 3
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "full": {
+        "F2": 220,
+        "Q": 220,
+        "exceptions": 0,
+        "lower": 196,
+        "residual_states_examined": 804
+      },
+      "killed": {
+        "F2": 221,
+        "Q": 221,
+        "exceptions": 5,
+        "lower": 196,
+        "residual_states_examined": 802
+      },
+      "q": 2,
+      "t": 4
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "full": {
+        "F2": 211,
+        "Q": 211,
+        "exceptions": 0,
+        "lower": 196,
+        "residual_states_examined": 4355
+      },
+      "killed": {
+        "F2": 211,
+        "Q": 211,
+        "exceptions": 5,
+        "lower": 196,
+        "residual_states_examined": 4354
+      },
+      "q": 3,
+      "t": 4
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "full": {
+        "F2": 205,
+        "Q": 205,
+        "exceptions": 0,
+        "lower": 196,
+        "residual_states_examined": 793
+      },
+      "killed": {
+        "F2": 205,
+        "Q": 205,
+        "exceptions": 5,
+        "lower": 196,
+        "residual_states_examined": 794
+      },
+      "q": 10,
+      "t": 4
+    },
+    {
+      "a": 3,
+      "b": 11,
+      "full": {
+        "F2": 14,
+        "Q": 14,
+        "exceptions": 0,
+        "lower": 6,
+        "residual_states_examined": 44
+      },
+      "killed": {
+        "F2": 15,
+        "Q": 15,
+        "exceptions": 2,
+        "lower": 6,
+        "residual_states_examined": 46
+      },
+      "q": 2,
+      "t": 1
+    },
+    {
+      "a": 3,
+      "b": 11,
+      "full": {
+        "F2": 11,
+        "Q": 11,
+        "exceptions": 0,
+        "lower": 6,
+        "residual_states_examined": 41
+      },
+      "killed": {
+        "F2": 11,
+        "Q": 11,
+        "exceptions": 2,
+        "lower": 6,
+        "residual_states_examined": 42
+      },
+      "q": 3,
+      "t": 1
+    },
+    {
+      "a": 3,
+      "b": 11,
+      "full": {
+        "F2": 9,
+        "Q": 9,
+        "exceptions": 0,
+        "lower": 6,
+        "residual_states_examined": 28
+      },
+      "killed": {
+        "F2": 9,
+        "Q": 9,
+        "exceptions": 2,
+        "lower": 6,
+        "residual_states_examined": 30
+      },
+      "q": 10,
+      "t": 1
+    },
+    {
+      "a": 3,
+      "b": 11,
+      "full": {
+        "F2": 45,
+        "Q": 45,
+        "exceptions": 0,
+        "lower": 22,
+        "residual_states_examined": 148
+      },
+      "killed": {
+        "F2": 44,
+        "Q": 44,
+        "exceptions": 3,
+        "lower": 22,
+        "residual_states_examined": 148
+      },
+      "q": 2,
+      "t": 2
+    },
+    {
+      "a": 3,
+      "b": 11,
+      "full": {
+        "F2": 34,
+        "Q": 34,
+        "exceptions": 0,
+        "lower": 22,
+        "residual_states_examined": 147
+      },
+      "killed": {
+        "F2": 34,
+        "Q": 34,
+        "exceptions": 3,
+        "lower": 22,
+        "residual_states_examined": 148
+      },
+      "q": 3,
+      "t": 2
+    },
+    {
+      "a": 3,
+      "b": 11,
+      "full": {
+        "F2": 30,
+        "Q": 30,
+        "exceptions": 0,
+        "lower": 22,
+        "residual_states_examined": 97
+      },
+      "killed": {
+        "F2": 31,
+        "Q": 31,
+        "exceptions": 3,
+        "lower": 22,
+        "residual_states_examined": 99
+      },
+      "q": 10,
+      "t": 2
+    },
+    {
+      "a": 3,
+      "b": 11,
+      "full": {
+        "F2": 122,
+        "Q": 122,
+        "exceptions": 0,
+        "lower": 68,
+        "residual_states_examined": 436
+      },
+      "killed": {
+        "F2": 123,
+        "Q": 123,
+        "exceptions": 4,
+        "lower": 68,
+        "residual_states_examined": 434
+      },
+      "q": 2,
+      "t": 3
+    },
+    {
+      "a": 3,
+      "b": 11,
+      "full": {
+        "F2": 94,
+        "Q": 94,
+        "exceptions": 0,
+        "lower": 68,
+        "residual_states_examined": 664
+      },
+      "killed": {
+        "F2": 94,
+        "Q": 94,
+        "exceptions": 4,
+        "lower": 68,
+        "residual_states_examined": 662
+      },
+      "q": 3,
+      "t": 3
+    },
+    {
+      "a": 3,
+      "b": 11,
+      "full": {
+        "F2": 89,
+        "Q": 89,
+        "exceptions": 0,
+        "lower": 68,
+        "residual_states_examined": 290
+      },
+      "killed": {
+        "F2": 90,
+        "Q": 90,
+        "exceptions": 4,
+        "lower": 68,
+        "residual_states_examined": 290
+      },
+      "q": 10,
+      "t": 3
+    },
+    {
+      "a": 3,
+      "b": 11,
+      "full": {
+        "F2": 293,
+        "Q": 293,
+        "exceptions": 0,
+        "lower": 196,
+        "residual_states_examined": 1079
+      },
+      "killed": {
+        "F2": 293,
+        "Q": 293,
+        "exceptions": 5,
+        "lower": 196,
+        "residual_states_examined": 1075
+      },
+      "q": 2,
+      "t": 4
+    },
+    {
+      "a": 3,
+      "b": 11,
+      "full": {
+        "F2": 248,
+        "Q": 248,
+        "exceptions": 0,
+        "lower": 196,
+        "residual_states_examined": 3500
+      },
+      "killed": {
+        "F2": 248,
+        "Q": 248,
+        "exceptions": 5,
+        "lower": 196,
+        "residual_states_examined": 3498
+      },
+      "q": 3,
+      "t": 4
+    },
+    {
+      "a": 3,
+      "b": 11,
+      "full": {
+        "F2": 249,
+        "Q": 249,
+        "exceptions": 0,
+        "lower": 196,
+        "residual_states_examined": 891
+      },
+      "killed": {
+        "F2": 249,
+        "Q": 249,
+        "exceptions": 5,
+        "lower": 196,
+        "residual_states_examined": 893
+      },
+      "q": 10,
+      "t": 4
+    }
+  ],
+  "tails": [
+    {
+      "a": 1,
+      "b": 1,
+      "distinct_slopes": 1,
+      "maximum_extra_carry": 1,
+      "prefixes": 512,
+      "width": 9
+    },
+    {
+      "a": 1,
+      "b": 3,
+      "distinct_slopes": 1,
+      "maximum_extra_carry": 3,
+      "prefixes": 512,
+      "width": 9
+    },
+    {
+      "a": 3,
+      "b": 1,
+      "distinct_slopes": 10,
+      "maximum_extra_carry": 0,
+      "prefixes": 512,
+      "width": 9
+    },
+    {
+      "a": 5,
+      "b": 1,
+      "distinct_slopes": 10,
+      "maximum_extra_carry": 0,
+      "prefixes": 512,
+      "width": 9
+    },
+    {
+      "a": 21,
+      "b": 1,
+      "distinct_slopes": 10,
+      "maximum_extra_carry": 0,
+      "prefixes": 512,
+      "width": 9
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "distinct_slopes": 10,
+      "maximum_extra_carry": 1,
+      "prefixes": 512,
+      "width": 9
+    },
+    {
+      "a": 3,
+      "b": 11,
+      "distinct_slopes": 10,
+      "maximum_extra_carry": 2,
+      "prefixes": 512,
+      "width": 9
+    }
+  ]
+}

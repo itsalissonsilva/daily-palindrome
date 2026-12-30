@@ -1,0 +1,286 @@
+{
+  "controls": [
+    {
+      "ext_idx": 0,
+      "depth": 4,
+      "phase": 0,
+      "require_discrepancy": false,
+      "status": "sat",
+      "sec": 26.03,
+      "row0": [
+        7,
+        4,
+        6,
+        0
+      ],
+      "discrep_steps": 14
+    }
+  ],
+  "results": [
+    {
+      "ext_idx": 0,
+      "depth": 1,
+      "phase": 0,
+      "require_discrepancy": true,
+      "status": "sat",
+      "sec": 3.07,
+      "row0": [
+        16
+      ],
+      "discrep_steps": 37
+    },
+    {
+      "ext_idx": 0,
+      "depth": 2,
+      "phase": 0,
+      "require_discrepancy": true,
+      "status": "sat",
+      "sec": 4.04,
+      "row0": [
+        12,
+        3
+      ],
+      "discrep_steps": 21
+    },
+    {
+      "ext_idx": 0,
+      "depth": 3,
+      "phase": 0,
+      "require_discrepancy": true,
+      "status": "sat",
+      "sec": 8.65,
+      "row0": [
+        3,
+        12,
+        2
+      ],
+      "discrep_steps": 20
+    },
+    {
+      "ext_idx": 0,
+      "depth": 4,
+      "phase": 0,
+      "require_discrepancy": true,
+      "status": "sat",
+      "sec": 9.15,
+      "row0": [
+        3,
+        3,
+        0,
+        14
+      ],
+      "discrep_steps": 6
+    },
+    {
+      "ext_idx": 0,
+      "depth": 5,
+      "phase": 0,
+      "require_discrepancy": true,
+      "status": "sat",
+      "sec": 15.6,
+      "row0": [
+        16,
+        4,
+        15,
+        10,
+        2
+      ],
+      "discrep_steps": 7
+    },
+    {
+      "ext_idx": 0,
+      "depth": 6,
+      "phase": 0,
+      "require_discrepancy": true,
+      "status": "sat",
+      "sec": 21.79,
+      "row0": [
+        7,
+        4,
+        8,
+        11,
+        3,
+        10
+      ],
+      "discrep_steps": 2
+    },
+    {
+      "ext_idx": 0,
+      "depth": 7,
+      "phase": 0,
+      "require_discrepancy": true,
+      "status": "sat",
+      "sec": 180.85,
+      "row0": [
+        7,
+        4,
+        15,
+        0,
+        17,
+        12,
+        12
+      ],
+      "discrep_steps": 2
+    },
+    {
+      "ext_idx": 0,
+      "depth": 8,
+      "phase": 0,
+      "require_discrepancy": true,
+      "status": "unknown",
+      "sec": 223.23
+    },
+    {
+      "ext_idx": 0,
+      "depth": 9,
+      "phase": 0,
+      "require_discrepancy": true,
+      "status": "unknown",
+      "sec": 265.17
+    },
+    {
+      "ext_idx": 0,
+      "depth": 1,
+      "phase": 1,
+      "require_discrepancy": true,
+      "status": "sat",
+      "sec": 13.43,
+      "row0": [
+        9
+      ],
+      "discrep_steps": 37
+    },
+    {
+      "ext_idx": 0,
+      "depth": 2,
+      "phase": 1,
+      "require_discrepancy": true,
+      "status": "sat",
+      "sec": 10.53,
+      "row0": [
+        4,
+        17
+      ],
+      "discrep_steps": 15
+    },
+    {
+      "ext_idx": 0,
+      "depth": 3,
+      "phase": 1,
+      "require_discrepancy": true,
+      "status": "sat",
+      "sec": 10.59,
+      "row0": [
+        13,
+        6,
+        1
+      ],
+      "discrep_steps": 10
+    },
+    {
+      "ext_idx": 0,
+      "depth": 4,
+      "phase": 1,
+      "require_discrepancy": true,
+      "status": "sat",
+      "sec": 14.64,
+      "row0": [
+        4,
+        8,
+        10,
+        8
+      ],
+      "discrep_steps": 9
+    },
+    {
+      "ext_idx": 0,
+      "depth": 5,
+      "phase": 1,
+      "require_discrepancy": true,
+      "status": "sat",
+      "sec": 24.27,
+      "row0": [
+        4,
+        8,
+        11,
+        3,
+        13
+      ],
+      "discrep_steps": 3
+    },
+    {
+      "ext_idx": 0,
+      "depth": 6,
+      "phase": 1,
+      "require_discrepancy": true,
+      "status": "sat",
+      "sec": 60.41,
+      "row0": [
+        4,
+        8,
+        15,
+        6,
+        15,
+        6
+      ],
+      "discrep_steps": 3
+    },
+    {
+      "ext_idx": 0,
+      "depth": 7,
+      "phase": 1,
+      "require_discrepancy": true,
+      "status": "sat",
+      "sec": 94.39,
+      "row0": [
+        4,
+        15,
+        1,
+        2,
+        10,
+        14,
+        0
+      ],
+      "discrep_steps": 6
+    },
+    {
+      "ext_idx": 0,
+      "depth": 8,
+      "phase": 1,
+      "require_discrepancy": true,
+      "status": "sat",
+      "sec": 122.36,
+      "row0": [
+        4,
+        15,
+        1,
+        2,
+        8,
+        7,
+        18,
+        11
+      ],
+      "discrep_steps": 2
+    },
+    {
+      "ext_idx": 0,
+      "depth": 9,
+      "phase": 1,
+      "require_discrepancy": true,
+      "status": "sat",
+      "sec": 190.01,
+      "row0": [
+        4,
+        15,
+        1,
+        2,
+        8,
+        13,
+        9,
+        15,
+        15
+      ],
+      "discrep_steps": 2
+    }
+  ]
+}

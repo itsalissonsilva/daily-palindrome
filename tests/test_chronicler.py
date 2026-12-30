@@ -25,11 +25,12 @@ class ChroniclerTests(unittest.TestCase):
             empirical_results=[],
             open_conjectures=[],
             lead_theorem_code="",
+            publication_date="2026-09-27",
         )
         with open(path, "r", encoding="utf-8") as article_file:
             article = article_file.read()
-        self.assertEqual(os.path.basename(path), "volume_01_" + os.path.basename(path).split("_", 2)[2])
-        self.assertIn("# The Daily Palindrome — Vol. 01", article)
+        self.assertEqual(os.path.basename(path), "volume_01_2026-09-27.md")
+        self.assertIn("# The Daily Palindrome: Vol. 01", article)
         self.assertIn("## 1. Main Findings", article)
         self.assertNotIn("**Date:**", article)
         self.assertNotIn("**Theme:**", article)
@@ -63,14 +64,43 @@ class ChroniclerTests(unittest.TestCase):
             article = article_file.read()
         self.assertIn("# Weekly Research Outlook", article)
         self.assertIn("## Status Review", article)
-        self.assertIn("## Advancements", article)
-        self.assertIn("## Plan for the Week Ahead", article)
+        self.assertIn("## Certified Findings Reviewed", article)
+        self.assertIn("## New Research Plan", article)
         self.assertNotIn("PARTIAL_SORRY", article)
 
         with open(os.path.join(self.site, "dispatches.json"), "r", encoding="utf-8") as index_file:
             index = json.load(index_file)
         self.assertEqual(index[0]["kind"], "weekly_outlook")
+        self.assertEqual(index[0]["label"], "Weekly Outlook")
         self.assertEqual(index[0]["title"], "Weekly Research Outlook")
+
+    def test_public_state_excludes_internal_telemetry(self):
+        state_path = os.path.join(self.temp_dir.name, "pm_state.json")
+        with open(state_path, "w", encoding="utf-8") as state_file:
+            json.dump({
+                "current_cycle": 2,
+                "frontier": [{
+                    "id": "ENUM-001", "title": "Count", "status": "CERTIFIED_PROVEN",
+                    "module": "Enumeration", "lemma_name": "count", "dependencies": [],
+                    "empirical_task": {"type": "count", "secret": "internal"},
+                    "last_telemetry": {"certificate_id": "cert", "source_sha256": "private"},
+                }],
+                "proven_knowledge_base": ["ENUM-001"],
+                "daily_cycles": [{
+                    "cycle": 1, "certified_items": ["ENUM-001"],
+                    "empirical_tests": 1, "article": "volume_01.md",
+                    "run_id": "private",
+                }],
+            }, state_file)
+        self.chronicler.sync_site_index()
+        with open(os.path.join(self.site, "pm_state.json"), "r", encoding="utf-8") as public_file:
+            public_state = json.load(public_file)
+        self.assertEqual(public_state["frontier"][0]["last_telemetry"],
+                         {"certificate_id": "cert"})
+        self.assertEqual(public_state["frontier"][0]["empirical_task"],
+                         {"type": "count"})
+        self.assertNotIn("run_id", public_state["daily_cycles"][0])
+        self.assertNotIn("source_sha256", public_state["frontier"][0]["last_telemetry"])
 
     def test_checked_in_articles_and_site_copy_contract(self):
         repository_root = os.path.dirname(os.path.dirname(__file__))
@@ -82,6 +112,7 @@ class ChroniclerTests(unittest.TestCase):
         self.assertIn("An autonomous research web blog", site)
         self.assertIn(".kernel-status", site)
         self.assertIn("display: none", site)
+        self.assertNotIn('id="nav-blackboard"', site)
         for role, detail in (
             ("Proof Strategist", "Decomposition"),
             ("Formalizer", "Lean 4 Kernel"),
@@ -96,13 +127,24 @@ class ChroniclerTests(unittest.TestCase):
             with open(os.path.join(dispatch_dir, filename), "r", encoding="utf-8") as article_file:
                 article = article_file.read()
             if filename.startswith("volume_"):
-                self.assertIn("# The Daily Palindrome — Vol.", article)
+                self.assertRegex(article, r"^# The Daily Palindrome(?: —|:) Vol\.")
                 self.assertIn("## 1. Main Findings", article)
             elif filename.startswith("launch_"):
                 self.assertTrue(article.startswith("# Launch\n"))
             self.assertNotIn("**Executive Status:**", article)
             self.assertNotIn("0 unclosed goals", article)
             self.assertNotIn("Palindrome Continuum", article)
+
+        with open(
+            os.path.join(repository_root, "site", "blackboard", "index.html"),
+            "r",
+            encoding="utf-8",
+        ) as blackboard_file:
+            blackboard = blackboard_file.read()
+        self.assertIn("Expandable agent dependency graph", blackboard)
+        self.assertIn('data-testid="expand-all"', blackboard)
+        self.assertIn("button.dataset.testid = `agent-${agent.id}`", blackboard)
+        self.assertIn("public state only", blackboard)
 
 
 if __name__ == "__main__":

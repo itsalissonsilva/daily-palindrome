@@ -1,0 +1,59 @@
+{
+  "k9_11299541d": {
+    "112995410": {
+      "status": "NONE_FOUND",
+      "expanded": 9211
+    },
+    "112995411": {
+      "status": "NONE_FOUND",
+      "expanded": 8822
+    },
+    "112995412": {
+      "status": "NONE_FOUND",
+      "expanded": 9200
+    },
+    "112995413": {
+      "status": "NONE_FOUND",
+      "expanded": 10248
+    },
+    "112995414": {
+      "status": "NONE_FOUND",
+      "expanded": 9626
+    },
+    "112995415": {
+      "status": "NONE_FOUND",
+      "expanded": 9651
+    },
+    "112995416": {
+      "status": "NONE_FOUND",
+      "expanded": 9617
+    },
+    "112995417": {
+      "status": "NONE_FOUND",
+      "expanded": 9147
+    }
+  },
+  "k1123": {
+    "k7": {
+      "status": "NONE_FOUND",
+      "expanded": 7063
+    },
+    "k8": {
+      "status": "NONE_FOUND",
+      "expanded": 6246
+    },
+    "k9": {
+      "status": "NONE_FOUND",
+      "expanded": 5602
+    },
+    "k10": {
+      "status": "NONE_FOUND",
+      "expanded": 5464
+    }
+  },
+  "depth3_112995410": {
+    "total": 751,
+    "surv_1col": 751,
+    "surv_2col": 751
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "orbit_196": {
+    "max_t": 3000,
+    "W_at_max_t": 1268,
+    "overall_alpha": 0.421667,
+    "min_defect_t_ge_10": {
+      "defects": 1,
+      "t": 10,
+      "W": 8
+    },
+    "min_defect_ratio_t_ge_10": {
+      "ratio": 0.1,
+      "t": 40,
+      "W": 20
+    },
+    "mean_S_over_W_t_ge_200": 4.50547,
+    "min_S_over_W_t_ge_200": 3.54737,
+    "max_S_over_W_t_ge_200": 5.47321,
+    "mean_carry_ratio_t_ge_200": 0.50012,
+    "min_carry_ratio_t_ge_200": 0.28696,
+    "missing_4_schedules_newest_first": [
+      "GSGG",
+      "GGGG"
+    ],
+    "missing_5_schedules_newest_first": [
+      "SSSSS",
+      "SGSGG",
+      "SGGGG",
+      "GSSGG",
+      "GSGGS",
+      "GSGGG",
+      "GGSGG",
+      "GGGGS",
+      "GGGGG"
+    ],
+    "win200_alpha_min_max": [
+      0.345,
+      0.455
+    ],
+    "mod_coverage_t_ge_200": {
+      "9": "6/9",
+      "11": "1/11",
+      "27": "18/27",
+      "37": "37/37",
+      "99": "6/99",
+      "101": "101/101",
+      "121": "11/121",
+      "999": "656/999",
+      "1001": "91/1001"
+    },
+    "elapsed_s": 2.659
+  },
+  "q3_q4": {
+    "Q_c3_even": {
+      "closed": false,
+      "max_depth_bound": null,
+      "max_d_seen": 11,
+      "closed_empty": 11,
+      "closed_prefix": 2,
+      "closed_finite": 0,
+      "cycles": [],
+      "open_count": 1,
+      "open_leaves": [
+        [
+          "GSSSGSGSGSS",
+          64554,
+          41
+        ]
+      ],
+      "elapsed_s": 14.65
+    },
+    "Q_c3_odd": {
+      "closed": false,
+      "max_depth_bound": null,
+      "max_d_seen": 11,
+      "closed_empty": 18,
+      "closed_prefix": 3,
+      "closed_finite": 0,
+      "cycles": [],
+      "open_count": 1,
+      "open_leaves": [
+        [
+          "GSSSGSGSGSS",
+          64550,
+          13
+        ]
+      ],
+      "elapsed_s": 15.81
+    },
+    "Q_c4_even": {
+      "closed": false,
+      "max_depth_bound": null,
+      "max_d_seen": 9,
+      "closed_empty": 22,
+      "closed_prefix": 4,
+      "closed_finite": 0,
+      "cycles": [],
+      "open_count": 4,
+      "open_leaves": [
+        [
+          "GSSGSGSGSS",
+          25786,
+          16
+        ],
+        [
+          "GSSGSGSSGS",
+          16573,
+          16
+        ],
+        [
+          "GSSGSSSGSG",
+          23267,
+          9
+        ],
+        [
+          "GSSGSSSGSS",
+          28306,
+          4
+        ]
+      ],
+      "elapsed_s": 26.01
+    }
+  }
+}

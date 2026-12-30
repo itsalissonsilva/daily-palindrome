@@ -1,0 +1,380 @@
+{
+  "sanity": [
+    {
+      "base": 2,
+      "sched": "SG",
+      "exists": true,
+      "min_len": 2,
+      "reachable_states": 2,
+      "witness_rows": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "base": 4,
+      "sched": "SSG",
+      "exists": true,
+      "min_len": 2,
+      "reachable_states": 2,
+      "witness_rows": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          4,
+          3
+        ]
+      ]
+    },
+    {
+      "base": 6,
+      "sched": "SG",
+      "exists": true,
+      "min_len": 5,
+      "reachable_states": 15,
+      "witness_rows": [
+        [
+          4,
+          7,
+          7,
+          6,
+          8
+        ],
+        [
+          9,
+          3,
+          4,
+          2,
+          5
+        ]
+      ]
+    },
+    {
+      "base": 6,
+      "sched": "SGSG",
+      "exists": true,
+      "min_len": 5,
+      "reachable_states": 37,
+      "witness_rows": [
+        [
+          4,
+          7,
+          7,
+          6,
+          8
+        ],
+        [
+          9,
+          3,
+          4,
+          2,
+          5
+        ],
+        [
+          4,
+          7,
+          7,
+          6,
+          8
+        ],
+        [
+          9,
+          3,
+          4,
+          2,
+          5
+        ]
+      ]
+    },
+    {
+      "base": 8,
+      "sched": "SG",
+      "exists": true,
+      "min_len": 3,
+      "reachable_states": 8,
+      "witness_rows": [
+        [
+          6,
+          9,
+          11
+        ],
+        [
+          13,
+          3,
+          7
+        ]
+      ]
+    },
+    {
+      "base": 8,
+      "sched": "SSSG",
+      "exists": true,
+      "min_len": 2,
+      "reachable_states": 2,
+      "witness_rows": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          8,
+          7
+        ]
+      ]
+    }
+  ],
+  "base10": [
+    {
+      "base": 10,
+      "sched": "SG",
+      "exists": false,
+      "min_len": null,
+      "reachable_states": 8,
+      "witness_rows": null
+    },
+    {
+      "base": 10,
+      "sched": "SSG",
+      "exists": false,
+      "min_len": null,
+      "reachable_states": 5,
+      "witness_rows": null
+    },
+    {
+      "base": 10,
+      "sched": "SSSG",
+      "exists": false,
+      "min_len": null,
+      "reachable_states": 29,
+      "witness_rows": null
+    },
+    {
+      "base": 10,
+      "sched": "GGS",
+      "exists": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "base": 10,
+      "sched": "GGSS",
+      "exists": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "base": 10,
+      "sched": "GSGS",
+      "exists": false,
+      "min_len": null,
+      "reachable_states": 16,
+      "witness_rows": null
+    },
+    {
+      "base": 10,
+      "sched": "GGSSS",
+      "exists": false,
+      "min_len": null,
+      "reachable_states": 22,
+      "witness_rows": null
+    },
+    {
+      "base": 10,
+      "sched": "GSGSS",
+      "exists": false,
+      "min_len": null,
+      "reachable_states": 4,
+      "witness_rows": null
+    },
+    {
+      "base": 10,
+      "sched": "GGSSSS",
+      "exists": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "base": 10,
+      "sched": "GSGSSS",
+      "exists": false,
+      "min_len": null,
+      "reachable_states": 4,
+      "witness_rows": null
+    },
+    {
+      "base": 10,
+      "sched": "GSSGSS",
+      "exists": false,
+      "min_len": null,
+      "reachable_states": 9,
+      "witness_rows": null
+    },
+    {
+      "base": 10,
+      "sched": "GGGS",
+      "exists": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "base": 10,
+      "sched": "GGGSS",
+      "exists": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "base": 10,
+      "sched": "GGSGS",
+      "exists": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    }
+  ],
+  "base11_17": [
+    {
+      "base": 11,
+      "sched": "SG",
+      "exists": false,
+      "min_len": null,
+      "reachable_states": 31,
+      "witness_rows": null
+    },
+    {
+      "base": 11,
+      "sched": "SSG",
+      "exists": true,
+      "min_len": 5,
+      "reachable_states": 33,
+      "witness_rows": [
+        [
+          3,
+          9,
+          15,
+          14,
+          4
+        ],
+        [
+          6,
+          19,
+          9,
+          7,
+          10
+        ],
+        [
+          13,
+          16,
+          19,
+          15,
+          10
+        ]
+      ]
+    },
+    {
+      "base": 11,
+      "sched": "SSSG",
+      "exists": false,
+      "min_len": null,
+      "reachable_states": 4,
+      "witness_rows": null
+    },
+    {
+      "base": 11,
+      "sched": "GGS",
+      "exists": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "base": 11,
+      "sched": "GGSS",
+      "exists": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "base": 11,
+      "sched": "GSGS",
+      "exists": false,
+      "min_len": null,
+      "reachable_states": 133,
+      "witness_rows": null
+    },
+    {
+      "base": 17,
+      "sched": "SG",
+      "exists": false,
+      "min_len": null,
+      "reachable_states": 74,
+      "witness_rows": null
+    },
+    {
+      "base": 17,
+      "sched": "SSG",
+      "exists": false,
+      "min_len": null,
+      "reachable_states": 14,
+      "witness_rows": null
+    },
+    {
+      "base": 17,
+      "sched": "SSSG",
+      "exists": false,
+      "min_len": null,
+      "reachable_states": 154,
+      "witness_rows": null
+    },
+    {
+      "base": 17,
+      "sched": "GGS",
+      "exists": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "base": 17,
+      "sched": "GGSS",
+      "exists": false,
+      "min_len": null,
+      "reachable_states": 0,
+      "witness_rows": null
+    },
+    {
+      "base": 17,
+      "sched": "GSGS",
+      "exists": false,
+      "min_len": null,
+      "reachable_states": 258,
+      "witness_rows": null
+    }
+  ]
+}

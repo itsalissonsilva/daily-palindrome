@@ -1,0 +1,80 @@
+[
+  {
+    "n": 26,
+    "t_sh": 0,
+    "suf3": [
+      6,
+      4,
+      7
+    ],
+    "inline": true,
+    "len4": true,
+    "status": "unknown",
+    "sec": 62.19
+  },
+  {
+    "n": 26,
+    "t_sh": 0,
+    "suf3": [
+      6,
+      13,
+      7
+    ],
+    "inline": true,
+    "len4": true,
+    "status": "unknown",
+    "sec": 60.74
+  },
+  {
+    "n": 30,
+    "t_sh": 0,
+    "suf3": [
+      6,
+      4,
+      7
+    ],
+    "inline": true,
+    "len4": true,
+    "status": "unknown",
+    "sec": 60.8
+  },
+  {
+    "n": 26,
+    "t_sh": 0,
+    "suf3": [
+      6,
+      4,
+      7
+    ],
+    "inline": false,
+    "len4": true,
+    "status": "unknown",
+    "sec": 86.49
+  },
+  {
+    "n": 26,
+    "t_sh": 0,
+    "suf3": [
+      6,
+      13,
+      7
+    ],
+    "inline": false,
+    "len4": true,
+    "status": "unknown",
+    "sec": 69.02
+  },
+  {
+    "n": 30,
+    "t_sh": 0,
+    "suf3": [
+      6,
+      4,
+      7
+    ],
+    "inline": false,
+    "len4": true,
+    "status": "unknown",
+    "sec": 63.57
+  }
+]

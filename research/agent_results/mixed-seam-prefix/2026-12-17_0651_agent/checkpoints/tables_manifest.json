@@ -1,0 +1,212 @@
+{
+  "leftcore11": {
+    "size": 2410282,
+    "sha256": "2aca17995327ce5b9e217211bd73b897f1e89520073c35b6dd8c889094da051d",
+    "orientation": "units-first, A_0=17"
+  },
+  "rightdp10": {
+    "sizes": [
+      1516356,
+      3738120,
+      2173304,
+      1125676,
+      1516356,
+      3738120,
+      2173304,
+      1125676
+    ],
+    "sha256": {
+      "0": "3d5378606fd153d7e0a51d520f339904a304b28e548252e54236a1fe18d6cd09",
+      "1": "6504cbc62742f7b15258effd1bf80b6a568594867cbd411673d606dac818606e",
+      "2": "dadaa97f41b789325d4faef7924a3e6f1fc48341f6395e0c5e4bd289495dc9b4",
+      "3": "8f657636d9ac7ed051367719d9cd1dcf1c80531a467c4b251572735f47942577",
+      "4": "7cfc76c52d8c7ecd49c464670069417c9e630b65aa810e5b2331a9c67d0cc2f0",
+      "5": "3c1850fe7cd0077199404dd82eecc29480778cc092dabe4d8edd952fa0221b81",
+      "6": "f29672f24c804b943ae3637c91dfb9fbf186a3deb7a98eee90c8a212bcd7fb2b",
+      "7": "d7b8965834dc2273d76c5622ccf93a7a04bcd2b1a3a0d376173e4eaac1227a28"
+    },
+    "orientation": "units-first, right-anchored"
+  },
+  "join_counts_t0": {
+    "n17": {
+      "ov": 4,
+      "nKeys": 130321,
+      "nonEmptyKeys": 48021,
+      "emptyKeys": 82300,
+      "total": "28419666",
+      "maxKeyProd": "24976"
+    },
+    "n18": {
+      "ov": 3,
+      "nKeys": 6859,
+      "nonEmptyKeys": 6816,
+      "emptyKeys": 43,
+      "total": "542453278",
+      "maxKeyProd": "1692672"
+    },
+    "n19": {
+      "ov": 2,
+      "nKeys": 361,
+      "nonEmptyKeys": 361,
+      "emptyKeys": 0,
+      "total": "10367993684",
+      "maxKeyProd": "211906360"
+    }
+  },
+  "join_counts_t1_7_n16": {
+    "1": {
+      "ov": 5,
+      "nKeys": 2476099,
+      "nonEmptyKeys": 149530,
+      "emptyKeys": 2326569,
+      "total": "3693731",
+      "maxKeyProd": "768"
+    },
+    "2": {
+      "ov": 5,
+      "nKeys": 2476099,
+      "nonEmptyKeys": 116212,
+      "emptyKeys": 2359887,
+      "total": "2208036",
+      "maxKeyProd": "984"
+    },
+    "3": {
+      "ov": 5,
+      "nKeys": 2476099,
+      "nonEmptyKeys": 41277,
+      "emptyKeys": 2434822,
+      "total": "1144192",
+      "maxKeyProd": "400"
+    },
+    "4": {
+      "ov": 5,
+      "nKeys": 2476099,
+      "nonEmptyKeys": 49104,
+      "emptyKeys": 2426995,
+      "total": "1499642",
+      "maxKeyProd": "442"
+    },
+    "5": {
+      "ov": 5,
+      "nKeys": 2476099,
+      "nonEmptyKeys": 149825,
+      "emptyKeys": 2326274,
+      "total": "3715172",
+      "maxKeyProd": "864"
+    },
+    "6": {
+      "ov": 5,
+      "nKeys": 2476099,
+      "nonEmptyKeys": 116068,
+      "emptyKeys": 2360031,
+      "total": "2214618",
+      "maxKeyProd": "902"
+    },
+    "7": {
+      "ov": 5,
+      "nKeys": 2476099,
+      "nonEmptyKeys": 41600,
+      "emptyKeys": 2434499,
+      "total": "1155832",
+      "maxKeyProd": "416"
+    }
+  },
+  "join_counts_t1_7_n17": {
+    "1": {
+      "ov": 4,
+      "nKeys": 130321,
+      "nonEmptyKeys": 94800,
+      "emptyKeys": 35521,
+      "total": "70713734",
+      "maxKeyProd": "32818"
+    },
+    "2": {
+      "ov": 4,
+      "nKeys": 130321,
+      "nonEmptyKeys": 83427,
+      "emptyKeys": 46894,
+      "total": "41465836",
+      "maxKeyProd": "50572"
+    },
+    "3": {
+      "ov": 4,
+      "nKeys": 130321,
+      "nonEmptyKeys": 38750,
+      "emptyKeys": 91571,
+      "total": "21267980",
+      "maxKeyProd": "20448"
+    },
+    "4": {
+      "ov": 4,
+      "nKeys": 130321,
+      "nonEmptyKeys": 48014,
+      "emptyKeys": 82307,
+      "total": "28462428",
+      "maxKeyProd": "23856"
+    },
+    "5": {
+      "ov": 4,
+      "nKeys": 130321,
+      "nonEmptyKeys": 94782,
+      "emptyKeys": 35539,
+      "total": "70612526",
+      "maxKeyProd": "32818"
+    },
+    "6": {
+      "ov": 4,
+      "nKeys": 130321,
+      "nonEmptyKeys": 83418,
+      "emptyKeys": 46903,
+      "total": "41459176",
+      "maxKeyProd": "50572"
+    },
+    "7": {
+      "ov": 4,
+      "nKeys": 130321,
+      "nonEmptyKeys": 38749,
+      "emptyKeys": 91572,
+      "total": "21234692",
+      "maxKeyProd": "21408"
+    }
+  },
+  "control_n17_t0": {
+    "tested": 28419666,
+    "max_frame_port_x": 12,
+    "best_prefix": [
+      17,
+      6,
+      11,
+      2,
+      12,
+      10,
+      15,
+      13,
+      5,
+      7,
+      5,
+      7,
+      1,
+      8,
+      6,
+      4,
+      7
+    ],
+    "survived_nonzero": [
+      28419666,
+      28419666,
+      28419666,
+      28354482,
+      27517342,
+      20226834,
+      7906948,
+      2000316,
+      313294,
+      19302,
+      5702,
+      828,
+      128,
+      0
+    ],
+    "elapsed_sec": 498.1
+  }
+}

@@ -1,0 +1,297 @@
+{
+  "theorems": [
+    {
+      "name": "w2_C11",
+      "tile": [
+        9,
+        1,
+        1,
+        9,
+        17,
+        17
+      ],
+      "L": 6,
+      "P": 12,
+      "all_phases_unsat": true,
+      "max_needed_free": 8,
+      "all_small_n_unsat": true,
+      "phases": [
+        {
+          "j_pin": 0,
+          "free": 8,
+          "status": "unsat",
+          "sec": 5.59
+        },
+        {
+          "j_pin": 1,
+          "free": 8,
+          "status": "unsat",
+          "sec": 2.5
+        },
+        {
+          "j_pin": 2,
+          "free": 8,
+          "status": "unsat",
+          "sec": 2.65
+        },
+        {
+          "j_pin": 3,
+          "free": 8,
+          "status": "unsat",
+          "sec": 11.6
+        },
+        {
+          "j_pin": 4,
+          "free": 8,
+          "status": "unsat",
+          "sec": 5.25
+        },
+        {
+          "j_pin": 5,
+          "free": 8,
+          "status": "unsat",
+          "sec": 2.91
+        }
+      ],
+      "small_n_count": 42,
+      "small_n_non_unsat": []
+    },
+    {
+      "name": "L4_4_2",
+      "tile": [
+        4,
+        2,
+        2,
+        4
+      ],
+      "L": 4,
+      "P": 8,
+      "all_phases_unsat": true,
+      "max_needed_free": 8,
+      "all_small_n_unsat": true,
+      "phases": [
+        {
+          "j_pin": 0,
+          "free": 8,
+          "status": "unsat",
+          "sec": 5.16
+        },
+        {
+          "j_pin": 1,
+          "free": 8,
+          "status": "unsat",
+          "sec": 2.23
+        },
+        {
+          "j_pin": 2,
+          "free": 8,
+          "status": "unsat",
+          "sec": 3.2
+        },
+        {
+          "j_pin": 3,
+          "free": 8,
+          "status": "unsat",
+          "sec": 2.96
+        }
+      ],
+      "small_n_count": 28,
+      "small_n_non_unsat": []
+    },
+    {
+      "name": "L4_14_16",
+      "tile": [
+        14,
+        16,
+        16,
+        14
+      ],
+      "L": 4,
+      "P": 8,
+      "all_phases_unsat": true,
+      "max_needed_free": 8,
+      "all_small_n_unsat": true,
+      "phases": [
+        {
+          "j_pin": 0,
+          "free": 8,
+          "status": "unsat",
+          "sec": 2.68
+        },
+        {
+          "j_pin": 1,
+          "free": 8,
+          "status": "unsat",
+          "sec": 2.06
+        },
+        {
+          "j_pin": 2,
+          "free": 8,
+          "status": "unsat",
+          "sec": 4.34
+        },
+        {
+          "j_pin": 3,
+          "free": 8,
+          "status": "unsat",
+          "sec": 2.41
+        }
+      ],
+      "small_n_count": 28,
+      "small_n_non_unsat": []
+    },
+    {
+      "name": "L3_18_0",
+      "tile": [
+        18,
+        0,
+        18
+      ],
+      "L": 3,
+      "P": 12,
+      "all_phases_unsat": true,
+      "max_needed_free": 8,
+      "all_small_n_unsat": true,
+      "phases": [
+        {
+          "j_pin": 0,
+          "free": 8,
+          "status": "unsat",
+          "sec": 5.1
+        },
+        {
+          "j_pin": 1,
+          "free": 8,
+          "status": "unsat",
+          "sec": 6.11
+        },
+        {
+          "j_pin": 2,
+          "free": 8,
+          "status": "unsat",
+          "sec": 5.52
+        }
+      ],
+      "small_n_count": 21,
+      "small_n_non_unsat": []
+    },
+    {
+      "name": "L5_17_3",
+      "tile": [
+        17,
+        3,
+        14,
+        3,
+        17
+      ],
+      "L": 5,
+      "P": 20,
+      "all_phases_unsat": true,
+      "max_needed_free": 6,
+      "all_small_n_unsat": true,
+      "phases": [
+        {
+          "j_pin": 0,
+          "free": 6,
+          "status": "unsat",
+          "sec": 3.54
+        },
+        {
+          "j_pin": 1,
+          "free": 6,
+          "status": "unsat",
+          "sec": 2.21
+        },
+        {
+          "j_pin": 2,
+          "free": 6,
+          "status": "unsat",
+          "sec": 2.12
+        },
+        {
+          "j_pin": 3,
+          "free": 6,
+          "status": "unsat",
+          "sec": 2.13
+        },
+        {
+          "j_pin": 4,
+          "free": 6,
+          "status": "unsat",
+          "sec": 1.91
+        }
+      ],
+      "small_n_count": 25,
+      "small_n_non_unsat": []
+    },
+    {
+      "name": "L5_1_15",
+      "tile": [
+        1,
+        15,
+        4,
+        15,
+        1
+      ],
+      "L": 5,
+      "P": 20,
+      "all_phases_unsat": true,
+      "max_needed_free": 6,
+      "all_small_n_unsat": true,
+      "phases": [
+        {
+          "j_pin": 0,
+          "free": 6,
+          "status": "unsat",
+          "sec": 2.23
+        },
+        {
+          "j_pin": 1,
+          "free": 6,
+          "status": "unsat",
+          "sec": 2.19
+        },
+        {
+          "j_pin": 2,
+          "free": 6,
+          "status": "unsat",
+          "sec": 2.91
+        },
+        {
+          "j_pin": 3,
+          "free": 6,
+          "status": "unsat",
+          "sec": 2.78
+        },
+        {
+          "j_pin": 4,
+          "free": 6,
+          "status": "unsat",
+          "sec": 2.3
+        }
+      ],
+      "small_n_count": 25,
+      "small_n_non_unsat": []
+    }
+  ],
+  "w2_C11_b2": [
+    {
+      "j_pin": 0,
+      "free": 8,
+      "status": "unsat",
+      "sec": 9.89
+    },
+    {
+      "j_pin": 1,
+      "free": 8,
+      "status": "unsat",
+      "sec": 8.69
+    },
+    {
+      "j_pin": 2,
+      "free": 8,
+      "status": "unsat",
+      "sec": 9.52
+    }
+  ]
+}

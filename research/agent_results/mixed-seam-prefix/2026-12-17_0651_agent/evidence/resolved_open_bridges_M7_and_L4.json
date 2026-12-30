@@ -1,0 +1,180 @@
+{
+  "L4_2_10_M5": [
+    {
+      "wave": "L4_2_10",
+      "M": 5,
+      "wo": 0,
+      "t_sh": 3,
+      "status": "unsat",
+      "sec": 40.19
+    },
+    {
+      "wave": "L4_2_10",
+      "M": 5,
+      "wo": 1,
+      "t_sh": 1,
+      "status": "unsat",
+      "sec": 40.77
+    },
+    {
+      "wave": "L4_2_10",
+      "M": 5,
+      "wo": 1,
+      "t_sh": 2,
+      "status": "unsat",
+      "sec": 84.22
+    }
+  ],
+  "PRIMARY_w5_M7": [
+    {
+      "wave": "PRIMARY_w5_I0",
+      "M": 7,
+      "wo": 0,
+      "t_sh": 2,
+      "overall": "unsat",
+      "branches": [
+        {
+          "branch": "direct_180s",
+          "status": "unsat",
+          "sec": 150.78
+        }
+      ]
+    },
+    {
+      "wave": "PRIMARY_w5_I0",
+      "M": 7,
+      "wo": 1,
+      "t_sh": 0,
+      "overall": "unsat",
+      "branches": [
+        {
+          "branch": "outside_13_37",
+          "status": "unsat",
+          "sec": 78.73
+        },
+        {
+          "branch": "neither",
+          "status": "unsat",
+          "sec": 0.0
+        },
+        {
+          "branch": "only_t13",
+          "status": "unsat",
+          "sec": 0.0
+        },
+        {
+          "branch": "only_t37",
+          "status": "unsat",
+          "sec": 0.0
+        },
+        {
+          "branch": "both_13_37",
+          "status": "unsat",
+          "sec": 0.0
+        }
+      ]
+    },
+    {
+      "wave": "PRIMARY_w5_I0",
+      "M": 7,
+      "wo": 1,
+      "t_sh": 1,
+      "overall": "unsat",
+      "branches": [
+        {
+          "branch": "outside_13_37",
+          "status": "unsat",
+          "sec": 50.04
+        },
+        {
+          "branch": "neither",
+          "status": "unsat",
+          "sec": 0.0
+        },
+        {
+          "branch": "only_t13",
+          "status": "unsat",
+          "sec": 0.0
+        },
+        {
+          "branch": "only_t37",
+          "status": "unsat",
+          "sec": 0.0
+        },
+        {
+          "branch": "both_13_37",
+          "status": "unsat",
+          "sec": 0.0
+        }
+      ]
+    },
+    {
+      "wave": "PRIMARY_w5_I0",
+      "M": 7,
+      "wo": 1,
+      "t_sh": 2,
+      "overall": "unsat",
+      "branches": [
+        {
+          "branch": "outside_13_37",
+          "status": "unsat",
+          "sec": 84.34
+        },
+        {
+          "branch": "neither",
+          "status": "unsat",
+          "sec": 0.0
+        },
+        {
+          "branch": "only_t13",
+          "status": "unsat",
+          "sec": 0.0
+        },
+        {
+          "branch": "only_t37",
+          "status": "unsat",
+          "sec": 0.0
+        },
+        {
+          "branch": "both_13_37",
+          "status": "unsat",
+          "sec": 0.0
+        }
+      ]
+    },
+    {
+      "wave": "PRIMARY_w5_I0",
+      "M": 7,
+      "wo": 1,
+      "t_sh": 3,
+      "overall": "unsat",
+      "branches": [
+        {
+          "branch": "outside_13_37",
+          "status": "unsat",
+          "sec": 91.4
+        },
+        {
+          "branch": "neither",
+          "status": "unsat",
+          "sec": 0.0
+        },
+        {
+          "branch": "only_t13",
+          "status": "unsat",
+          "sec": 0.0
+        },
+        {
+          "branch": "only_t37",
+          "status": "unsat",
+          "sec": 0.0
+        },
+        {
+          "branch": "both_13_37",
+          "status": "unsat",
+          "sec": 0.0
+        }
+      ]
+    }
+  ]
+}

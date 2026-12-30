@@ -1,0 +1,293 @@
+{
+  "part1a_backward": {
+    "pin1": {
+      "single_t13_only": [
+        {
+          "free": 8,
+          "status": "sat",
+          "sec": 3.65,
+          "nz_per_col": [
+            42,
+            33,
+            37,
+            27,
+            23,
+            14,
+            6,
+            1
+          ],
+          "asym_cells": 75
+        },
+        {
+          "free": 9,
+          "status": "sat",
+          "sec": 31.3,
+          "nz_per_col": [
+            46,
+            46,
+            42,
+            35,
+            30,
+            25,
+            12,
+            7,
+            1
+          ],
+          "asym_cells": 111
+        },
+        {
+          "free": 10,
+          "status": "sat",
+          "sec": 40.15,
+          "nz_per_col": [
+            43,
+            41,
+            44,
+            38,
+            34,
+            25,
+            21,
+            9,
+            5,
+            1
+          ],
+          "asym_cells": 143
+        },
+        {
+          "free": 11,
+          "status": "unknown",
+          "sec": 45.1
+        }
+      ],
+      "double_t13_t37": [
+        {
+          "free": 8,
+          "status": "sat",
+          "sec": 8.1,
+          "nz_per_col": [
+            44,
+            39,
+            38,
+            33,
+            27,
+            15,
+            9,
+            2
+          ],
+          "asym_cells": 74
+        },
+        {
+          "free": 9,
+          "status": "sat",
+          "sec": 41.98,
+          "nz_per_col": [
+            43,
+            42,
+            38,
+            39,
+            30,
+            30,
+            16,
+            11,
+            2
+          ],
+          "asym_cells": 100
+        },
+        {
+          "free": 10,
+          "status": "unknown",
+          "sec": 45.01
+        }
+      ]
+    },
+    "pin0": {
+      "subsets_free8": [
+        {
+          "active": [
+            5
+          ],
+          "status": "sat",
+          "sec": 16.19,
+          "nz_per_col": [
+            45,
+            42,
+            36,
+            32,
+            21,
+            17,
+            5,
+            1
+          ]
+        },
+        {
+          "active": [
+            6
+          ],
+          "status": "unsat",
+          "sec": 1.81,
+          "nz_per_col": null
+        },
+        {
+          "active": [
+            5,
+            6
+          ],
+          "status": "sat",
+          "sec": 8.51,
+          "nz_per_col": [
+            43,
+            44,
+            38,
+            36,
+            27,
+            19,
+            9,
+            2
+          ]
+        },
+        {
+          "active": [
+            7
+          ],
+          "status": "unsat",
+          "sec": 1.23,
+          "nz_per_col": null
+        },
+        {
+          "active": [
+            5,
+            7
+          ],
+          "status": "sat",
+          "sec": 3.31,
+          "nz_per_col": [
+            12,
+            11,
+            7,
+            6,
+            5,
+            5,
+            3,
+            2
+          ]
+        },
+        {
+          "active": [
+            6,
+            7
+          ],
+          "status": "sat",
+          "sec": 2.19,
+          "nz_per_col": [
+            12,
+            12,
+            10,
+            9,
+            7,
+            4,
+            4,
+            2
+          ]
+        },
+        {
+          "active": [
+            5,
+            6,
+            7
+          ],
+          "status": "unsat",
+          "sec": 2.05,
+          "nz_per_col": null
+        }
+      ],
+      "deep": [
+        {
+          "free": 9,
+          "status": "unknown",
+          "sec": 45.01
+        },
+        {
+          "free": 10,
+          "status": "unknown",
+          "sec": 45.0
+        }
+      ]
+    }
+  },
+  "part1b_forward_invariants": {
+    "left3_4cycle_P48_status": "unsat",
+    "left3_sec": 4.54,
+    "mod9_mod11": {
+      "0": {
+        "phi9_wave": 0,
+        "mod11_verified": true,
+        "A_m_first12": [
+          3,
+          10,
+          2,
+          1,
+          2,
+          8,
+          7,
+          10,
+          6,
+          10,
+          0,
+          8
+        ]
+      },
+      "1": {
+        "phi9_wave": 0,
+        "mod11_verified": true,
+        "A_m_first12": [
+          3,
+          7,
+          4,
+          1,
+          10,
+          4,
+          8,
+          9,
+          5,
+          5,
+          6,
+          0
+        ]
+      }
+    }
+  },
+  "part1c_physical_reach": [
+    {
+      "n": 10,
+      "pin": 1,
+      "sat": 0,
+      "unsat": 4,
+      "unk": 0,
+      "sec": 31.1
+    },
+    {
+      "n": 10,
+      "pin": 0,
+      "sat": 0,
+      "unsat": 4,
+      "unk": 0,
+      "sec": 39.5
+    },
+    {
+      "n": 18,
+      "pin": 1,
+      "sat": 0,
+      "unsat": 0,
+      "unk": 4,
+      "sec": 112.2
+    },
+    {
+      "n": 18,
+      "pin": 0,
+      "sat": 0,
+      "unsat": 0,
+      "unk": 4,
+      "sec": 108.8
+    }
+  ]
+}

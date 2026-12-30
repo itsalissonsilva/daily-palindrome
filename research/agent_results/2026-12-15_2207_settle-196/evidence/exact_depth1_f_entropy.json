@@ -1,0 +1,124 @@
+[
+  {
+    "sched": "S",
+    "max_q": 8,
+    "capped": false,
+    "states": 4,
+    "full_deg": 3,
+    "lambda": 8.75112023
+  },
+  {
+    "sched": "SS",
+    "max_q": 8,
+    "capped": false,
+    "states": 60,
+    "full_deg": 44,
+    "lambda": 8.58744818
+  },
+  {
+    "sched": "SSS",
+    "max_q": 8,
+    "capped": true,
+    "states": 20001
+  },
+  {
+    "sched": "G",
+    "max_q": 8,
+    "capped": false,
+    "states": 19,
+    "full_deg": 3,
+    "lambda": 6.05478279
+  },
+  {
+    "sched": "SG",
+    "max_q": 8,
+    "capped": false,
+    "states": 54,
+    "full_deg": 14,
+    "lambda": 5.308305
+  },
+  {
+    "sched": "GS",
+    "max_q": 8,
+    "capped": false,
+    "states": 218,
+    "full_deg": 47,
+    "lambda": 6.05478279
+  },
+  {
+    "sched": "SSG",
+    "max_q": 8,
+    "capped": false,
+    "states": 364,
+    "full_deg": 180,
+    "lambda": 5.32589126
+  },
+  {
+    "sched": "SGS",
+    "max_q": 8,
+    "capped": false,
+    "states": 788,
+    "full_deg": 215,
+    "lambda": 5.30782664
+  },
+  {
+    "sched": "S",
+    "max_q": 9,
+    "capped": false,
+    "states": 15,
+    "full_deg": 14,
+    "lambda": 9.93720751
+  },
+  {
+    "sched": "SS",
+    "max_q": 9,
+    "capped": true,
+    "states": 20001
+  },
+  {
+    "sched": "SSS",
+    "max_q": 9,
+    "capped": true,
+    "states": 20001
+  },
+  {
+    "sched": "G",
+    "max_q": 9,
+    "capped": false,
+    "states": 21,
+    "full_deg": 3,
+    "lambda": 6.690745
+  },
+  {
+    "sched": "SG",
+    "max_q": 9,
+    "capped": false,
+    "states": 157,
+    "full_deg": 93,
+    "lambda": 6.35896036
+  },
+  {
+    "sched": "GS",
+    "max_q": 9,
+    "capped": false,
+    "states": 242,
+    "full_deg": 48,
+    "lambda": 6.690745
+  },
+  {
+    "sched": "SSG",
+    "max_q": 9,
+    "capped": false,
+    "states": 7675,
+    "full_deg": 6547,
+    "lambda": 6.41599312
+  },
+  {
+    "sched": "SGS",
+    "max_q": 9,
+    "capped": false,
+    "states": 3856,
+    "full_deg": 2584,
+    "lambda": 6.35872768
+  }
+]

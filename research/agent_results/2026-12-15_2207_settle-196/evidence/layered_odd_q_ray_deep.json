@@ -1,0 +1,170 @@
+{
+  "depth27_audit": {
+    "witness": {
+      "seed": "135503071957928995561131253423191551070185704969306471060155191213251121064589728759060205520",
+      "start_width": 93,
+      "end_width": 101,
+      "depth": 27,
+      "schedule": "GGGSSSSGSSSGSSSGSSSGSSSGSSS",
+      "earlier_F_steps": []
+    },
+    "outer_seq": [
+      1,
+      2,
+      5,
+      10,
+      1,
+      2,
+      5,
+      10,
+      1,
+      2,
+      5,
+      10,
+      1,
+      2,
+      5,
+      10,
+      1,
+      2,
+      5,
+      10,
+      1,
+      2,
+      4,
+      9,
+      18,
+      9,
+      10,
+      1
+    ]
+  },
+  "golden_sweep": {
+    "42": {
+      "H": 42,
+      "endW": 89,
+      "init_dag_states": 1729,
+      "max_k": 2,
+      "trace": [
+        [
+          "GGGSSSSGSSSG",
+          773
+        ],
+        [
+          "GGGSSSSGSSSGSSSG",
+          245
+        ]
+      ],
+      "witness": null
+    },
+    "51": {
+      "H": 51,
+      "endW": 107,
+      "init_dag_states": 10928,
+      "max_k": 2,
+      "trace": [
+        [
+          "GGGSSSSGSSSG",
+          2872
+        ],
+        [
+          "GGGSSSSGSSSGSSSG",
+          296
+        ]
+      ],
+      "witness": null
+    },
+    "54": {
+      "H": 54,
+      "endW": 113,
+      "init_dag_states": 23433,
+      "max_k": 3,
+      "trace": [
+        [
+          "GGGSSSSGSSSG",
+          6653
+        ],
+        [
+          "GGGSSSSGSSSGSSSG",
+          3250
+        ],
+        [
+          "GGGSSSSGSSSGSSSGSSSG",
+          355
+        ]
+      ],
+      "witness": null
+    },
+    "57": {
+      "H": 57,
+      "endW": 119,
+      "init_dag_states": 34223,
+      "max_k": 2,
+      "trace": [
+        [
+          "GGGSSSSGSSSG",
+          12546
+        ],
+        [
+          "GGGSSSSGSSSGSSSG",
+          2495
+        ]
+      ],
+      "witness": null
+    },
+    "60": {
+      "H": 60,
+      "endW": 125,
+      "init_dag_states": 59353,
+      "max_k": 3,
+      "trace": [
+        [
+          "GGGSSSSGSSSG",
+          24434
+        ],
+        [
+          "GGGSSSSGSSSGSSSG",
+          6839
+        ],
+        [
+          "GGGSSSSGSSSGSSSGSSSG",
+          372
+        ]
+      ],
+      "witness": null
+    },
+    "63": {
+      "H": 63,
+      "endW": 131,
+      "init_dag_states": 82097,
+      "max_k": 4,
+      "trace": [
+        [
+          "GGGSSSSGSSSG",
+          47864
+        ],
+        [
+          "GGGSSSSGSSSGSSSG",
+          15653
+        ],
+        [
+          "GGGSSSSGSSSGSSSGSSSG",
+          1306
+        ],
+        [
+          "GGGSSSSGSSSGSSSGSSSGSSSG",
+          209
+        ]
+      ],
+      "witness": {
+        "seed": "137229758126496782413638237106649723817273135773406736238917807608722527603376421262707226835600632726213277583621747822620",
+        "start_width": 123,
+        "end_width": 131,
+        "depth": 27,
+        "schedule": "GGGSSSSGSSSGSSSGSSSGSSSGSSS",
+        "earlier_F_steps": []
+      }
+    }
+  },
+  "best_depth": 27
+}

@@ -1,0 +1,1426 @@
+[
+  {
+    "name": "L6_sym",
+    "total_orbits": 6,
+    "birth_orbits": [
+      {
+        "period": 18,
+        "has9": true,
+        "hasBirth": true,
+        "sum": 46,
+        "rep": [
+          0,
+          0,
+          17,
+          12,
+          17,
+          0
+        ]
+      },
+      {
+        "period": 18,
+        "has9": true,
+        "hasBirth": true,
+        "sum": 44,
+        "rep": [
+          6,
+          6,
+          3,
+          13,
+          13,
+          3
+        ]
+      }
+    ],
+    "all_orbits": [
+      {
+        "period": 18,
+        "has9": true,
+        "hasBirth": true,
+        "sum": 46,
+        "rep": [
+          0,
+          0,
+          17,
+          12,
+          17,
+          0
+        ]
+      },
+      {
+        "period": 18,
+        "has9": true,
+        "hasBirth": true,
+        "sum": 44,
+        "rep": [
+          6,
+          6,
+          3,
+          13,
+          13,
+          3
+        ]
+      },
+      {
+        "period": 48,
+        "has9": false,
+        "hasBirth": false,
+        "sum": 54,
+        "rep": [
+          8,
+          6,
+          15,
+          4,
+          15,
+          6
+        ]
+      },
+      {
+        "period": 48,
+        "has9": false,
+        "hasBirth": false,
+        "sum": 72,
+        "rep": [
+          17,
+          16,
+          16,
+          17,
+          3,
+          3
+        ]
+      },
+      {
+        "period": 6,
+        "has9": true,
+        "hasBirth": false,
+        "sum": 54,
+        "rep": [
+          1,
+          9,
+          17,
+          17,
+          9,
+          1
+        ]
+      },
+      {
+        "period": 12,
+        "has9": true,
+        "hasBirth": false,
+        "sum": 54,
+        "rep": [
+          9,
+          3,
+          3,
+          9,
+          15,
+          15
+        ]
+      }
+    ]
+  },
+  {
+    "name": "L8_sym",
+    "total_orbits": 34,
+    "birth_orbits": [
+      {
+        "period": 72,
+        "has9": true,
+        "hasBirth": true,
+        "sum": 32,
+        "rep": [
+          2,
+          2,
+          0,
+          6,
+          14,
+          6,
+          0,
+          2
+        ]
+      },
+      {
+        "period": 48,
+        "has9": true,
+        "hasBirth": true,
+        "sum": 40,
+        "rep": [
+          2,
+          2,
+          1,
+          13,
+          4,
+          4,
+          13,
+          1
+        ]
+      },
+      {
+        "period": 48,
+        "has9": true,
+        "hasBirth": true,
+        "sum": 104,
+        "rep": [
+          5,
+          14,
+          14,
+          5,
+          17,
+          16,
+          16,
+          17
+        ]
+      },
+      {
+        "period": 48,
+        "has9": true,
+        "hasBirth": true,
+        "sum": 58,
+        "rep": [
+          5,
+          5,
+          9,
+          5,
+          10,
+          10,
+          5,
+          9
+        ]
+      },
+      {
+        "period": 48,
+        "has9": true,
+        "hasBirth": true,
+        "sum": 74,
+        "rep": [
+          5,
+          14,
+          5,
+          9,
+          8,
+          16,
+          8,
+          9
+        ]
+      },
+      {
+        "period": 48,
+        "has9": true,
+        "hasBirth": true,
+        "sum": 72,
+        "rep": [
+          9,
+          16,
+          12,
+          16,
+          9,
+          2,
+          6,
+          2
+        ]
+      },
+      {
+        "period": 72,
+        "has9": true,
+        "hasBirth": true,
+        "sum": 88,
+        "rep": [
+          9,
+          4,
+          14,
+          4,
+          9,
+          18,
+          12,
+          18
+        ]
+      },
+      {
+        "period": 144,
+        "has9": true,
+        "hasBirth": true,
+        "sum": 36,
+        "rep": [
+          0,
+          0,
+          3,
+          9,
+          12,
+          9,
+          3,
+          0
+        ]
+      },
+      {
+        "period": 16,
+        "has9": true,
+        "hasBirth": true,
+        "sum": 84,
+        "rep": [
+          17,
+          0,
+          17,
+          8,
+          15,
+          4,
+          15,
+          8
+        ]
+      },
+      {
+        "period": 144,
+        "has9": true,
+        "hasBirth": true,
+        "sum": 58,
+        "rep": [
+          8,
+          7,
+          9,
+          2,
+          14,
+          2,
+          9,
+          7
+        ]
+      },
+      {
+        "period": 16,
+        "has9": true,
+        "hasBirth": true,
+        "sum": 60,
+        "rep": [
+          10,
+          3,
+          14,
+          3,
+          10,
+          1,
+          18,
+          1
+        ]
+      },
+      {
+        "period": 144,
+        "has9": true,
+        "hasBirth": true,
+        "sum": 72,
+        "rep": [
+          17,
+          13,
+          1,
+          6,
+          1,
+          13,
+          17,
+          4
+        ]
+      },
+      {
+        "period": 80,
+        "has9": true,
+        "hasBirth": true,
+        "sum": 48,
+        "rep": [
+          0,
+          0,
+          10,
+          12,
+          4,
+          12,
+          10,
+          0
+        ]
+      },
+      {
+        "period": 144,
+        "has9": true,
+        "hasBirth": true,
+        "sum": 86,
+        "rep": [
+          4,
+          16,
+          9,
+          11,
+          10,
+          11,
+          9,
+          16
+        ]
+      },
+      {
+        "period": 48,
+        "has9": true,
+        "hasBirth": true,
+        "sum": 68,
+        "rep": [
+          4,
+          15,
+          4,
+          15,
+          4,
+          13,
+          0,
+          13
+        ]
+      },
+      {
+        "period": 48,
+        "has9": true,
+        "hasBirth": true,
+        "sum": 76,
+        "rep": [
+          5,
+          18,
+          5,
+          14,
+          3,
+          14,
+          3,
+          14
+        ]
+      },
+      {
+        "period": 48,
+        "has9": true,
+        "hasBirth": true,
+        "sum": 52,
+        "rep": [
+          5,
+          11,
+          11,
+          5,
+          8,
+          2,
+          2,
+          8
+        ]
+      },
+      {
+        "period": 80,
+        "has9": true,
+        "hasBirth": true,
+        "sum": 114,
+        "rep": [
+          13,
+          18,
+          13,
+          17,
+          10,
+          16,
+          10,
+          17
+        ]
+      },
+      {
+        "period": 48,
+        "has9": true,
+        "hasBirth": true,
+        "sum": 88,
+        "rep": [
+          13,
+          13,
+          9,
+          5,
+          17,
+          17,
+          5,
+          9
+        ]
+      },
+      {
+        "period": 48,
+        "has9": true,
+        "hasBirth": true,
+        "sum": 76,
+        "rep": [
+          15,
+          15,
+          0,
+          9,
+          14,
+          14,
+          9,
+          0
+        ]
+      },
+      {
+        "period": 48,
+        "has9": true,
+        "hasBirth": true,
+        "sum": 56,
+        "rep": [
+          0,
+          13,
+          7,
+          1,
+          14,
+          1,
+          7,
+          13
+        ]
+      },
+      {
+        "period": 16,
+        "has9": true,
+        "hasBirth": true,
+        "sum": 78,
+        "rep": [
+          0,
+          17,
+          9,
+          8,
+          10,
+          8,
+          9,
+          17
+        ]
+      },
+      {
+        "period": 48,
+        "has9": true,
+        "hasBirth": true,
+        "sum": 86,
+        "rep": [
+          0,
+          17,
+          11,
+          10,
+          10,
+          10,
+          11,
+          17
+        ]
+      },
+      {
+        "period": 48,
+        "has9": true,
+        "hasBirth": true,
+        "sum": 62,
+        "rep": [
+          11,
+          2,
+          11,
+          7,
+          10,
+          4,
+          10,
+          7
+        ]
+      },
+      {
+        "period": 16,
+        "has9": true,
+        "hasBirth": true,
+        "sum": 66,
+        "rep": [
+          8,
+          10,
+          9,
+          1,
+          18,
+          1,
+          9,
+          10
+        ]
+      }
+    ],
+    "all_orbits": [
+      {
+        "period": 72,
+        "has9": true,
+        "hasBirth": true,
+        "sum": 32,
+        "rep": [
+          2,
+          2,
+          0,
+          6,
+          14,
+          6,
+          0,
+          2
+        ]
+      },
+      {
+        "period": 48,
+        "has9": true,
+        "hasBirth": true,
+        "sum": 40,
+        "rep": [
+          2,
+          2,
+          1,
+          13,
+          4,
+          4,
+          13,
+          1
+        ]
+      },
+      {
+        "period": 48,
+        "has9": false,
+        "hasBirth": false,
+        "sum": 24,
+        "rep": [
+          0,
+          0,
+          0,
+          6,
+          12,
+          6,
+          0,
+          0
+        ]
+      },
+      {
+        "period": 48,
+        "has9": true,
+        "hasBirth": true,
+        "sum": 104,
+        "rep": [
+          5,
+          14,
+          14,
+          5,
+          17,
+          16,
+          16,
+          17
+        ]
+      },
+      {
+        "period": 48,
+        "has9": true,
+        "hasBirth": true,
+        "sum": 58,
+        "rep": [
+          5,
+          5,
+          9,
+          5,
+          10,
+          10,
+          5,
+          9
+        ]
+      },
+      {
+        "period": 48,
+        "has9": true,
+        "hasBirth": true,
+        "sum": 74,
+        "rep": [
+          5,
+          14,
+          5,
+          9,
+          8,
+          16,
+          8,
+          9
+        ]
+      },
+      {
+        "period": 48,
+        "has9": true,
+        "hasBirth": true,
+        "sum": 72,
+        "rep": [
+          9,
+          16,
+          12,
+          16,
+          9,
+          2,
+          6,
+          2
+        ]
+      },
+      {
+        "period": 72,
+        "has9": true,
+        "hasBirth": true,
+        "sum": 88,
+        "rep": [
+          9,
+          4,
+          14,
+          4,
+          9,
+          18,
+          12,
+          18
+        ]
+      },
+      {
+        "period": 48,
+        "has9": false,
+        "hasBirth": false,
+        "sum": 120,
+        "rep": [
+          18,
+          18,
+          18,
+          18,
+          18,
+          12,
+          6,
+          12
+        ]
+      },
+      {
+        "period": 144,
+        "has9": true,
+        "hasBirth": true,
+        "sum": 36,
+        "rep": [
+          0,
+          0,
+          3,
+          9,
+          12,
+          9,
+          3,
+          0
+        ]
+      },
+      {
+        "period": 16,
+        "has9": true,
+        "hasBirth": true,
+        "sum": 84,
+        "rep": [
+          17,
+          0,
+          17,
+          8,
+          15,
+          4,
+          15,
+          8
+        ]
+      },
+      {
+        "period": 48,
+        "has9": true,
+        "hasBirth": false,
+        "sum": 74,
+        "rep": [
+          8,
+          17,
+          5,
+          2,
+          5,
+          17,
+          8,
+          12
+        ]
+      },
+      {
+        "period": 144,
+        "has9": true,
+        "hasBirth": true,
+        "sum": 58,
+        "rep": [
+          8,
+          7,
+          9,
+          2,
+          14,
+          2,
+          9,
+          7
+        ]
+      },
+      {
+        "period": 16,
+        "has9": true,
+        "hasBirth": true,
+        "sum": 60,
+        "rep": [
+          10,
+          3,
+          14,
+          3,
+          10,
+          1,
+          18,
+          1
+        ]
+      },
+      {
+        "period": 144,
+        "has9": true,
+        "hasBirth": true,
+        "sum": 72,
+        "rep": [
+          17,
+          13,
+          1,
+          6,
+          1,
+          13,
+          17,
+          4
+        ]
+      },
+      {
+        "period": 80,
+        "has9": true,
+        "hasBirth": true,
+        "sum": 48,
+        "rep": [
+          0,
+          0,
+          10,
+          12,
+          4,
+          12,
+          10,
+          0
+        ]
+      },
+      {
+        "period": 144,
+        "has9": true,
+        "hasBirth": true,
+        "sum": 86,
+        "rep": [
+          4,
+          16,
+          9,
+          11,
+          10,
+          11,
+          9,
+          16
+        ]
+      },
+      {
+        "period": 48,
+        "has9": true,
+        "hasBirth": true,
+        "sum": 68,
+        "rep": [
+          4,
+          15,
+          4,
+          15,
+          4,
+          13,
+          0,
+          13
+        ]
+      },
+      {
+        "period": 48,
+        "has9": true,
+        "hasBirth": true,
+        "sum": 76,
+        "rep": [
+          5,
+          18,
+          5,
+          14,
+          3,
+          14,
+          3,
+          14
+        ]
+      },
+      {
+        "period": 48,
+        "has9": true,
+        "hasBirth": false,
+        "sum": 72,
+        "rep": [
+          13,
+          16,
+          13,
+          9,
+          5,
+          2,
+          5,
+          9
+        ]
+      },
+      {
+        "period": 16,
+        "has9": false,
+        "hasBirth": false,
+        "sum": 48,
+        "rep": [
+          5,
+          5,
+          0,
+          17,
+          2,
+          2,
+          17,
+          0
+        ]
+      },
+      {
+        "period": 48,
+        "has9": true,
+        "hasBirth": true,
+        "sum": 52,
+        "rep": [
+          5,
+          11,
+          11,
+          5,
+          8,
+          2,
+          2,
+          8
+        ]
+      },
+      {
+        "period": 48,
+        "has9": true,
+        "hasBirth": false,
+        "sum": 70,
+        "rep": [
+          6,
+          10,
+          1,
+          13,
+          16,
+          13,
+          1,
+          10
+        ]
+      },
+      {
+        "period": 80,
+        "has9": true,
+        "hasBirth": true,
+        "sum": 114,
+        "rep": [
+          13,
+          18,
+          13,
+          17,
+          10,
+          16,
+          10,
+          17
+        ]
+      },
+      {
+        "period": 48,
+        "has9": true,
+        "hasBirth": true,
+        "sum": 88,
+        "rep": [
+          13,
+          13,
+          9,
+          5,
+          17,
+          17,
+          5,
+          9
+        ]
+      },
+      {
+        "period": 48,
+        "has9": true,
+        "hasBirth": true,
+        "sum": 76,
+        "rep": [
+          15,
+          15,
+          0,
+          9,
+          14,
+          14,
+          9,
+          0
+        ]
+      },
+      {
+        "period": 48,
+        "has9": true,
+        "hasBirth": true,
+        "sum": 56,
+        "rep": [
+          0,
+          13,
+          7,
+          1,
+          14,
+          1,
+          7,
+          13
+        ]
+      },
+      {
+        "period": 16,
+        "has9": false,
+        "hasBirth": false,
+        "sum": 60,
+        "rep": [
+          1,
+          7,
+          7,
+          1,
+          5,
+          17,
+          17,
+          5
+        ]
+      },
+      {
+        "period": 16,
+        "has9": true,
+        "hasBirth": true,
+        "sum": 78,
+        "rep": [
+          0,
+          17,
+          9,
+          8,
+          10,
+          8,
+          9,
+          17
+        ]
+      },
+      {
+        "period": 48,
+        "has9": true,
+        "hasBirth": true,
+        "sum": 86,
+        "rep": [
+          0,
+          17,
+          11,
+          10,
+          10,
+          10,
+          11,
+          17
+        ]
+      },
+      {
+        "period": 16,
+        "has9": false,
+        "hasBirth": false,
+        "sum": 120,
+        "rep": [
+          14,
+          16,
+          14,
+          16,
+          16,
+          12,
+          16,
+          16
+        ]
+      },
+      {
+        "period": 48,
+        "has9": true,
+        "hasBirth": true,
+        "sum": 62,
+        "rep": [
+          11,
+          2,
+          11,
+          7,
+          10,
+          4,
+          10,
+          7
+        ]
+      },
+      {
+        "period": 16,
+        "has9": false,
+        "hasBirth": false,
+        "sum": 96,
+        "rep": [
+          16,
+          16,
+          1,
+          18,
+          13,
+          13,
+          18,
+          1
+        ]
+      },
+      {
+        "period": 16,
+        "has9": true,
+        "hasBirth": true,
+        "sum": 66,
+        "rep": [
+          8,
+          10,
+          9,
+          1,
+          18,
+          1,
+          9,
+          10
+        ]
+      }
+    ]
+  },
+  {
+    "name": "L12_anti_w5_all",
+    "total_orbits": 5,
+    "birth_orbits": [
+      {
+        "period": 54,
+        "has9": true,
+        "hasBirth": true,
+        "sum": 108,
+        "rep": [
+          14,
+          6,
+          12,
+          17,
+          5,
+          4,
+          4,
+          12,
+          6,
+          1,
+          13,
+          14
+        ]
+      },
+      {
+        "period": 87,
+        "has9": true,
+        "hasBirth": true,
+        "sum": 108,
+        "rep": [
+          10,
+          14,
+          12,
+          8,
+          11,
+          5,
+          8,
+          4,
+          6,
+          10,
+          7,
+          13
+        ]
+      },
+      {
+        "period": 24,
+        "has9": true,
+        "hasBirth": true,
+        "sum": 108,
+        "rep": [
+          8,
+          10,
+          10,
+          14,
+          5,
+          13,
+          10,
+          8,
+          8,
+          4,
+          13,
+          5
+        ]
+      }
+    ],
+    "all_orbits": [
+      {
+        "period": 48,
+        "has9": true,
+        "hasBirth": false,
+        "sum": 108,
+        "rep": [
+          10,
+          8,
+          5,
+          6,
+          6,
+          5,
+          8,
+          10,
+          13,
+          12,
+          12,
+          13
+        ]
+      },
+      {
+        "period": 54,
+        "has9": true,
+        "hasBirth": true,
+        "sum": 108,
+        "rep": [
+          14,
+          6,
+          12,
+          17,
+          5,
+          4,
+          4,
+          12,
+          6,
+          1,
+          13,
+          14
+        ]
+      },
+      {
+        "period": 87,
+        "has9": true,
+        "hasBirth": true,
+        "sum": 108,
+        "rep": [
+          10,
+          14,
+          12,
+          8,
+          11,
+          5,
+          8,
+          4,
+          6,
+          10,
+          7,
+          13
+        ]
+      },
+      {
+        "period": 24,
+        "has9": true,
+        "hasBirth": false,
+        "sum": 108,
+        "rep": [
+          9,
+          5,
+          14,
+          12,
+          12,
+          15,
+          9,
+          13,
+          4,
+          6,
+          6,
+          3
+        ]
+      },
+      {
+        "period": 24,
+        "has9": true,
+        "hasBirth": true,
+        "sum": 108,
+        "rep": [
+          8,
+          10,
+          10,
+          14,
+          5,
+          13,
+          10,
+          8,
+          8,
+          4,
+          13,
+          5
+        ]
+      }
+    ]
+  },
+  {
+    "name": "L14_anti_w6_all",
+    "total_orbits": 6,
+    "birth_orbits": [
+      {
+        "period": 84,
+        "has9": true,
+        "hasBirth": true,
+        "sum": 126,
+        "rep": [
+          10,
+          16,
+          7,
+          11,
+          2,
+          8,
+          14,
+          8,
+          2,
+          11,
+          7,
+          16,
+          10,
+          4
+        ]
+      },
+      {
+        "period": 147,
+        "has9": true,
+        "hasBirth": true,
+        "sum": 126,
+        "rep": [
+          5,
+          12,
+          12,
+          8,
+          4,
+          1,
+          9,
+          13,
+          6,
+          6,
+          10,
+          14,
+          17,
+          9
+        ]
+      }
+    ],
+    "all_orbits": [
+      {
+        "period": 56,
+        "has9": true,
+        "hasBirth": false,
+        "sum": 126,
+        "rep": [
+          11,
+          9,
+          7,
+          4,
+          6,
+          6,
+          4,
+          7,
+          9,
+          11,
+          14,
+          12,
+          12,
+          14
+        ]
+      },
+      {
+        "period": 56,
+        "has9": true,
+        "hasBirth": false,
+        "sum": 126,
+        "rep": [
+          12,
+          12,
+          11,
+          8,
+          9,
+          10,
+          7,
+          6,
+          6,
+          7,
+          10,
+          9,
+          8,
+          11
+        ]
+      },
+      {
+        "period": 70,
+        "has9": true,
+        "hasBirth": false,
+        "sum": 126,
+        "rep": [
+          11,
+          4,
+          0,
+          4,
+          11,
+          6,
+          12,
+          7,
+          14,
+          18,
+          14,
+          7,
+          12,
+          6
+        ]
+      },
+      {
+        "period": 84,
+        "has9": true,
+        "hasBirth": true,
+        "sum": 126,
+        "rep": [
+          10,
+          16,
+          7,
+          11,
+          2,
+          8,
+          14,
+          8,
+          2,
+          11,
+          7,
+          16,
+          10,
+          4
+        ]
+      },
+      {
+        "period": 147,
+        "has9": true,
+        "hasBirth": true,
+        "sum": 126,
+        "rep": [
+          5,
+          12,
+          12,
+          8,
+          4,
+          1,
+          9,
+          13,
+          6,
+          6,
+          10,
+          14,
+          17,
+          9
+        ]
+      },
+      {
+        "period": 2,
+        "has9": false,
+        "hasBirth": false,
+        "sum": 126,
+        "rep": [
+          7,
+          1,
+          11,
+          17,
+          13,
+          3,
+          10,
+          11,
+          17,
+          7,
+          1,
+          5,
+          15,
+          8
+        ]
+      }
+    ]
+  }
+]

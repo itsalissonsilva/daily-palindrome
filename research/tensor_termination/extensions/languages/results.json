@@ -1,0 +1,162 @@
+{
+  "binary": {
+    "independent_edge_tests": 132496,
+    "phases": [
+      {
+        "bits": "10",
+        "clauses": 12,
+        "coefficients_i_j_l": [
+          48,
+          -12,
+          -36
+        ],
+        "forward": [
+          0,
+          0,
+          -12,
+          192
+        ],
+        "normalized_bounds": [
+          177,
+          240
+        ],
+        "reverse": [
+          -3,
+          48,
+          0,
+          0
+        ],
+        "unique_offsets_j_k_l": [
+          0,
+          0,
+          0
+        ],
+        "width_offset": 0,
+        "word": "1011X0100Y"
+      },
+      {
+        "bits": "01",
+        "clauses": 12,
+        "coefficients_i_j_l": [
+          -60,
+          36,
+          24
+        ],
+        "forward": [
+          -3,
+          0,
+          36,
+          192
+        ],
+        "normalized_bounds": [
+          324,
+          420
+        ],
+        "reverse": [
+          3,
+          -60,
+          0,
+          192
+        ],
+        "unique_offsets_j_k_l": [
+          0,
+          0,
+          0
+        ],
+        "width_offset": 0,
+        "word": "11X1000Y01"
+      },
+      {
+        "bits": "10",
+        "clauses": 12,
+        "coefficients_i_j_l": [
+          48,
+          -24,
+          -24
+        ],
+        "forward": [
+          0,
+          0,
+          -24,
+          384
+        ],
+        "normalized_bounds": [
+          357,
+          432
+        ],
+        "reverse": [
+          -3,
+          48,
+          0,
+          0
+        ],
+        "unique_offsets_j_k_l": [
+          0,
+          0,
+          0
+        ],
+        "width_offset": 0,
+        "word": "1011X0100Y0"
+      },
+      {
+        "bits": "01",
+        "clauses": 4,
+        "coefficients_i_j_l": [
+          -48,
+          24,
+          12
+        ],
+        "forward": [
+          -3,
+          0,
+          24,
+          384
+        ],
+        "normalized_bounds": [
+          720,
+          792
+        ],
+        "reverse": [
+          3,
+          -48,
+          0,
+          384
+        ],
+        "unique_offsets_j_k_l": [
+          0,
+          1,
+          1
+        ],
+        "width_offset": 2,
+        "word": "1100X101Y01"
+      }
+    ]
+  },
+  "clause_tests": 262144,
+  "separations": {
+    "substitution_start": [
+      3,
+      14,
+      116,
+      1864,
+      59664,
+      3818528
+    ],
+    "substitution_verified": 128,
+    "triangle_start": [
+      3,
+      5,
+      6,
+      9,
+      10,
+      12,
+      17,
+      18,
+      20,
+      24,
+      33,
+      34
+    ],
+    "triangle_verified": 4096
+  }
+}

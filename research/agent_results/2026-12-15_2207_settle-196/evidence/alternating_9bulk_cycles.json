@@ -1,0 +1,61 @@
+{
+  "base2_L4": {
+    "base": 2,
+    "cycles": [
+      {
+        "period": 2,
+        "modes": "SG",
+        "a_out_seq": "01",
+        "states": [
+          [
+            1,
+            0
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    ],
+    "slow_count": 0
+  },
+  "base4_L3": {
+    "base": 4,
+    "cycles": [
+      {
+        "period": 3,
+        "modes": "SSG",
+        "a_out_seq": "001",
+        "states": [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4
+          ]
+        ]
+      }
+    ],
+    "slow_count": 0
+  },
+  "base11_L2": {
+    "base": 11,
+    "cycles": [],
+    "slow_count": 0
+  },
+  "base10_L3": {
+    "base": 10,
+    "cycles": [],
+    "slow_count": 0
+  },
+  "base10_L4": {
+    "base": 10,
+    "cycles": [],
+    "slow_count": 0
+  }
+}

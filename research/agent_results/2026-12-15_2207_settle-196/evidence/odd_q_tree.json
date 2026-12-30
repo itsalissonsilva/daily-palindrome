@@ -1,0 +1,1788 @@
+{
+  "first_f": {
+    "enforce_non_f": true,
+    "max_depth": 18,
+    "max_nodes": 250,
+    "max_states_expand": 6000,
+    "elapsed_s": 23.307,
+    "expanded_nodes": 23,
+    "closed_empty": 17,
+    "closed_finite": 0,
+    "closed_prefix": 4,
+    "closed_equiv": 0,
+    "exact_cycles_found": [],
+    "open_frontier_count": 4,
+    "complete_coverage": false,
+    "deepest_witness": {
+      "seed": "376582561667228465559821825100001417117845454721766055185563",
+      "start_width": 60,
+      "end_width": 65,
+      "depth": 11,
+      "schedule": "GSSSGGGSSGS",
+      "earlier_F_steps": []
+    },
+    "open_frontier_summary": [
+      {
+        "schedule": "GGGSSSG",
+        "depth": 7,
+        "states": 6879,
+        "min_half_len": 10,
+        "status": "OPEN_CAP",
+        "cap_reason": "max_states_expand"
+      },
+      {
+        "schedule": "GGGSSSS",
+        "depth": 7,
+        "states": 18435,
+        "min_half_len": 8,
+        "status": "OPEN_CAP",
+        "cap_reason": "max_states_expand"
+      },
+      {
+        "schedule": "GSSSGGSSGS",
+        "depth": 10,
+        "states": 7816,
+        "min_half_len": 14,
+        "status": "OPEN_CAP",
+        "cap_reason": "max_states_expand"
+      },
+      {
+        "schedule": "GSSSGGGSSGS",
+        "depth": 11,
+        "states": 7800,
+        "min_half_len": 30,
+        "status": "OPEN_CAP",
+        "cap_reason": "max_states_expand"
+      }
+    ],
+    "nodes": {
+      "": {
+        "schedule": "",
+        "parity": "odd",
+        "states": 2,
+        "status": "EXPANDED",
+        "children": {
+          "S": "CLOSED_EMPTY",
+          "G": "G"
+        }
+      },
+      "G": {
+        "schedule": "G",
+        "depth": 1,
+        "parity": "even",
+        "states": 5,
+        "min_half_len": 1,
+        "shortest_start_width": 2,
+        "shortest_end_width": 3,
+        "min_dfa_states": 2,
+        "status": "EXPANDED",
+        "children": {
+          "G": "GG",
+          "S": "GS"
+        }
+      },
+      "GG": {
+        "schedule": "GG",
+        "depth": 2,
+        "parity": "odd",
+        "states": 13,
+        "min_half_len": 2,
+        "shortest_start_width": 5,
+        "shortest_end_width": 7,
+        "min_dfa_states": 12,
+        "status": "EXPANDED",
+        "children": {
+          "G": "GGG",
+          "S": "GGS"
+        }
+      },
+      "GGGG": {
+        "schedule": "GGGG",
+        "depth": 4,
+        "status": "CLOSED_EMPTY",
+        "max_branch_depth": 3
+      },
+      "GGG": {
+        "schedule": "GGG",
+        "depth": 3,
+        "parity": "even",
+        "states": 99,
+        "min_half_len": 8,
+        "shortest_start_width": 16,
+        "shortest_end_width": 19,
+        "min_dfa_states": 67,
+        "status": "EXPANDED",
+        "children": {
+          "G": "CLOSED_EMPTY",
+          "S": "GGGS"
+        }
+      },
+      "GGGSG": {
+        "schedule": "GGGSG",
+        "depth": 5,
+        "status": "CLOSED_EMPTY",
+        "max_branch_depth": 4
+      },
+      "GGGS": {
+        "schedule": "GGGS",
+        "depth": 4,
+        "parity": "even",
+        "states": 363,
+        "min_half_len": 8,
+        "shortest_start_width": 16,
+        "shortest_end_width": 19,
+        "min_dfa_states": 260,
+        "status": "EXPANDED",
+        "children": {
+          "G": "CLOSED_EMPTY",
+          "S": "GGGSS"
+        }
+      },
+      "GGGSS": {
+        "schedule": "GGGSS",
+        "depth": 5,
+        "parity": "even",
+        "states": 1361,
+        "min_half_len": 8,
+        "shortest_start_width": 16,
+        "shortest_end_width": 19,
+        "status": "EXPANDED",
+        "children": {
+          "G": "GGGSSG",
+          "S": "GGGSSS"
+        }
+      },
+      "GGGSSGG": {
+        "schedule": "GGGSSGG",
+        "depth": 7,
+        "status": "CLOSED_EMPTY",
+        "max_branch_depth": 6
+      },
+      "GGGSSG": {
+        "schedule": "GGGSSG",
+        "depth": 6,
+        "parity": "odd",
+        "states": 2036,
+        "min_half_len": 10,
+        "shortest_start_width": 21,
+        "shortest_end_width": 25,
+        "status": "EXPANDED",
+        "children": {
+          "G": "CLOSED_EMPTY",
+          "S": "GGGSSGS"
+        }
+      },
+      "GGGSSS": {
+        "schedule": "GGGSSS",
+        "depth": 6,
+        "parity": "even",
+        "states": 5343,
+        "min_half_len": 8,
+        "shortest_start_width": 16,
+        "shortest_end_width": 19,
+        "status": "EXPANDED",
+        "children": {
+          "G": "GGGSSSG",
+          "S": "GGGSSSS"
+        }
+      },
+      "GGGSSSG": {
+        "schedule": "GGGSSSG",
+        "depth": 7,
+        "parity": "odd",
+        "states": 6879,
+        "min_half_len": 10,
+        "shortest_start_width": 21,
+        "shortest_end_width": 25,
+        "status": "OPEN_CAP",
+        "cap_reason": "max_states_expand"
+      },
+      "GGGSSGS": {
+        "schedule": "GGGSSGS",
+        "depth": 7,
+        "parity": "odd",
+        "states": 7547,
+        "min_half_len": 10,
+        "shortest_start_width": 21,
+        "shortest_end_width": 25,
+        "status": "CLOSED_PREFIX",
+        "prefix_certificate": {
+          "L": 5,
+          "steps": 5,
+          "sizes": [
+            28,
+            59,
+            55,
+            3,
+            2,
+            0
+          ],
+          "min_half_len": 10,
+          "all_widths_covered": true,
+          "width_threshold": 10,
+          "sample_prefixes": [
+            [
+              6,
+              13,
+              3,
+              0,
+              10
+            ],
+            [
+              6,
+              13,
+              3,
+              0,
+              15
+            ],
+            [
+              6,
+              13,
+              3,
+              5,
+              0
+            ],
+            [
+              6,
+              13,
+              3,
+              5,
+              4
+            ],
+            [
+              6,
+              13,
+              3,
+              5,
+              5
+            ],
+            [
+              6,
+              13,
+              7,
+              10,
+              10
+            ],
+            [
+              6,
+              13,
+              7,
+              10,
+              14
+            ],
+            [
+              6,
+              13,
+              7,
+              15,
+              0
+            ],
+            [
+              6,
+              13,
+              7,
+              15,
+              4
+            ],
+            [
+              6,
+              13,
+              7,
+              15,
+              9
+            ],
+            [
+              6,
+              14,
+              4,
+              7,
+              12
+            ],
+            [
+              6,
+              14,
+              4,
+              7,
+              16
+            ]
+          ]
+        },
+        "max_branch_depth": 11
+      },
+      "GGGSSSS": {
+        "schedule": "GGGSSSS",
+        "depth": 7,
+        "parity": "even",
+        "states": 18435,
+        "min_half_len": 8,
+        "shortest_start_width": 16,
+        "shortest_end_width": 19,
+        "status": "OPEN_CAP",
+        "cap_reason": "max_states_expand"
+      },
+      "GGSG": {
+        "schedule": "GGSG",
+        "depth": 4,
+        "status": "CLOSED_EMPTY",
+        "max_branch_depth": 3
+      },
+      "GGS": {
+        "schedule": "GGS",
+        "depth": 3,
+        "parity": "odd",
+        "states": 45,
+        "min_half_len": 3,
+        "shortest_start_width": 7,
+        "shortest_end_width": 9,
+        "min_dfa_states": 42,
+        "status": "EXPANDED",
+        "children": {
+          "G": "CLOSED_EMPTY",
+          "S": "GGSS"
+        }
+      },
+      "GGSS": {
+        "schedule": "GGSS",
+        "depth": 4,
+        "parity": "odd",
+        "states": 164,
+        "min_half_len": 3,
+        "shortest_start_width": 7,
+        "shortest_end_width": 9,
+        "min_dfa_states": 159,
+        "status": "CLOSED_PREFIX",
+        "prefix_certificate": {
+          "L": 3,
+          "steps": 2,
+          "sizes": [
+            1,
+            1,
+            0
+          ],
+          "min_half_len": 3,
+          "all_widths_covered": true,
+          "width_threshold": 5,
+          "sample_prefixes": [
+            [
+              2,
+              7,
+              16
+            ]
+          ]
+        },
+        "max_branch_depth": 5
+      },
+      "GSG": {
+        "schedule": "GSG",
+        "depth": 3,
+        "status": "CLOSED_EMPTY",
+        "max_branch_depth": 2
+      },
+      "GS": {
+        "schedule": "GS",
+        "depth": 2,
+        "parity": "even",
+        "states": 14,
+        "min_half_len": 3,
+        "shortest_start_width": 6,
+        "shortest_end_width": 7,
+        "min_dfa_states": 6,
+        "status": "EXPANDED",
+        "children": {
+          "G": "CLOSED_EMPTY",
+          "S": "GSS"
+        }
+      },
+      "GSSG": {
+        "schedule": "GSSG",
+        "depth": 4,
+        "status": "CLOSED_EMPTY",
+        "max_branch_depth": 3
+      },
+      "GSS": {
+        "schedule": "GSS",
+        "depth": 3,
+        "parity": "even",
+        "states": 43,
+        "min_half_len": 4,
+        "shortest_start_width": 8,
+        "shortest_end_width": 9,
+        "min_dfa_states": 21,
+        "status": "EXPANDED",
+        "children": {
+          "G": "CLOSED_EMPTY",
+          "S": "GSSS"
+        }
+      },
+      "GSSSS": {
+        "schedule": "GSSSS",
+        "depth": 5,
+        "status": "CLOSED_EMPTY",
+        "max_branch_depth": 4
+      },
+      "GSSS": {
+        "schedule": "GSSS",
+        "depth": 4,
+        "parity": "even",
+        "states": 139,
+        "min_half_len": 5,
+        "shortest_start_width": 10,
+        "shortest_end_width": 11,
+        "min_dfa_states": 69,
+        "status": "EXPANDED",
+        "children": {
+          "G": "GSSSG",
+          "S": "CLOSED_EMPTY"
+        }
+      },
+      "GSSSG": {
+        "schedule": "GSSSG",
+        "depth": 5,
+        "parity": "odd",
+        "states": 30,
+        "min_half_len": 4,
+        "shortest_start_width": 9,
+        "shortest_end_width": 11,
+        "min_dfa_states": 20,
+        "status": "EXPANDED",
+        "children": {
+          "G": "GSSSGG",
+          "S": "GSSSGS"
+        }
+      },
+      "GSSSGSG": {
+        "schedule": "GSSSGSG",
+        "depth": 7,
+        "status": "CLOSED_EMPTY",
+        "max_branch_depth": 6
+      },
+      "GSSSGS": {
+        "schedule": "GSSSGS",
+        "depth": 6,
+        "parity": "odd",
+        "states": 107,
+        "min_half_len": 4,
+        "shortest_start_width": 9,
+        "shortest_end_width": 11,
+        "min_dfa_states": 83,
+        "status": "EXPANDED",
+        "children": {
+          "G": "CLOSED_EMPTY",
+          "S": "GSSSGSS"
+        }
+      },
+      "GSSSGG": {
+        "schedule": "GSSSGG",
+        "depth": 6,
+        "parity": "even",
+        "states": 211,
+        "min_half_len": 15,
+        "shortest_start_width": 30,
+        "shortest_end_width": 33,
+        "min_dfa_states": 143,
+        "status": "EXPANDED",
+        "children": {
+          "G": "GSSSGGG",
+          "S": "GSSSGGS"
+        }
+      },
+      "GSSSGGGG": {
+        "schedule": "GSSSGGGG",
+        "depth": 8,
+        "status": "CLOSED_EMPTY",
+        "max_branch_depth": 7
+      },
+      "GSSSGGG": {
+        "schedule": "GSSSGGG",
+        "depth": 7,
+        "parity": "odd",
+        "states": 129,
+        "min_half_len": 14,
+        "shortest_start_width": 29,
+        "shortest_end_width": 33,
+        "min_dfa_states": 95,
+        "status": "EXPANDED",
+        "children": {
+          "G": "CLOSED_EMPTY",
+          "S": "GSSSGGGS"
+        }
+      },
+      "GSSSGSSG": {
+        "schedule": "GSSSGSSG",
+        "depth": 8,
+        "status": "CLOSED_EMPTY",
+        "max_branch_depth": 7
+      },
+      "GSSSGSS": {
+        "schedule": "GSSSGSS",
+        "depth": 7,
+        "parity": "odd",
+        "states": 372,
+        "min_half_len": 7,
+        "shortest_start_width": 15,
+        "shortest_end_width": 17,
+        "min_dfa_states": 325,
+        "status": "EXPANDED",
+        "children": {
+          "G": "CLOSED_EMPTY",
+          "S": "GSSSGSSS"
+        }
+      },
+      "GSSSGGGSG": {
+        "schedule": "GSSSGGGSG",
+        "depth": 9,
+        "status": "CLOSED_EMPTY",
+        "max_branch_depth": 8
+      },
+      "GSSSGGGS": {
+        "schedule": "GSSSGGGS",
+        "depth": 8,
+        "parity": "odd",
+        "states": 469,
+        "min_half_len": 14,
+        "shortest_start_width": 29,
+        "shortest_end_width": 33,
+        "status": "EXPANDED",
+        "children": {
+          "G": "CLOSED_EMPTY",
+          "S": "GSSSGGGSS"
+        }
+      },
+      "GSSSGGSG": {
+        "schedule": "GSSSGGSG",
+        "depth": 8,
+        "status": "CLOSED_EMPTY",
+        "max_branch_depth": 7
+      },
+      "GSSSGGS": {
+        "schedule": "GSSSGGS",
+        "depth": 7,
+        "parity": "even",
+        "states": 761,
+        "min_half_len": 15,
+        "shortest_start_width": 30,
+        "shortest_end_width": 33,
+        "status": "EXPANDED",
+        "children": {
+          "G": "CLOSED_EMPTY",
+          "S": "GSSSGGSS"
+        }
+      },
+      "GSSSGSSSG": {
+        "schedule": "GSSSGSSSG",
+        "depth": 9,
+        "status": "CLOSED_EMPTY",
+        "max_branch_depth": 8
+      },
+      "GSSSGSSSS": {
+        "schedule": "GSSSGSSSS",
+        "depth": 9,
+        "status": "CLOSED_EMPTY",
+        "max_branch_depth": 8
+      },
+      "GSSSGSSS": {
+        "schedule": "GSSSGSSS",
+        "depth": 8,
+        "parity": "odd",
+        "states": 1391,
+        "min_half_len": 7,
+        "shortest_start_width": 15,
+        "shortest_end_width": 17,
+        "status": "EXPANDED",
+        "children": {
+          "G": "CLOSED_EMPTY",
+          "S": "CLOSED_EMPTY"
+        }
+      },
+      "GSSSGGGSS": {
+        "schedule": "GSSSGGGSS",
+        "depth": 9,
+        "parity": "odd",
+        "states": 1779,
+        "min_half_len": 14,
+        "shortest_start_width": 29,
+        "shortest_end_width": 33,
+        "status": "EXPANDED",
+        "children": {
+          "G": "GSSSGGGSSG",
+          "S": "GSSSGGGSSS"
+        }
+      },
+      "GSSSGGGSSGG": {
+        "schedule": "GSSSGGGSSGG",
+        "depth": 11,
+        "status": "CLOSED_EMPTY",
+        "max_branch_depth": 10
+      },
+      "GSSSGGGSSG": {
+        "schedule": "GSSSGGGSSG",
+        "depth": 10,
+        "parity": "even",
+        "states": 2140,
+        "min_half_len": 20,
+        "shortest_start_width": 40,
+        "shortest_end_width": 45,
+        "status": "EXPANDED",
+        "children": {
+          "G": "CLOSED_EMPTY",
+          "S": "GSSSGGGSSGS"
+        }
+      },
+      "GSSSGGSS": {
+        "schedule": "GSSSGGSS",
+        "depth": 8,
+        "parity": "even",
+        "states": 2867,
+        "min_half_len": 15,
+        "shortest_start_width": 30,
+        "shortest_end_width": 33,
+        "status": "EXPANDED",
+        "children": {
+          "G": "GSSSGGSSG",
+          "S": "GSSSGGSSS"
+        }
+      },
+      "GSSSGGSSGG": {
+        "schedule": "GSSSGGSSGG",
+        "depth": 10,
+        "status": "CLOSED_EMPTY",
+        "max_branch_depth": 9
+      },
+      "GSSSGGSSG": {
+        "schedule": "GSSSGGSSG",
+        "depth": 9,
+        "parity": "odd",
+        "states": 2133,
+        "min_half_len": 14,
+        "shortest_start_width": 29,
+        "shortest_end_width": 33,
+        "status": "EXPANDED",
+        "children": {
+          "G": "CLOSED_EMPTY",
+          "S": "GSSSGGSSGS"
+        }
+      },
+      "GSSSGGGSSS": {
+        "schedule": "GSSSGGGSSS",
+        "depth": 10,
+        "parity": "odd",
+        "states": 6869,
+        "min_half_len": 14,
+        "shortest_start_width": 29,
+        "shortest_end_width": 33,
+        "status": "CLOSED_PREFIX",
+        "prefix_certificate": {
+          "L": 4,
+          "steps": 2,
+          "sizes": [
+            6,
+            4,
+            0
+          ],
+          "min_half_len": 14,
+          "all_widths_covered": true,
+          "width_threshold": 6,
+          "sample_prefixes": [
+            [
+              2,
+              5,
+              15,
+              12
+            ],
+            [
+              2,
+              5,
+              15,
+              13
+            ],
+            [
+              2,
+              5,
+              16,
+              15
+            ],
+            [
+              2,
+              5,
+              16,
+              16
+            ],
+            [
+              2,
+              6,
+              18,
+              2
+            ],
+            [
+              2,
+              6,
+              18,
+              3
+            ]
+          ]
+        },
+        "max_branch_depth": 11
+      },
+      "GSSSGGGSSGS": {
+        "schedule": "GSSSGGGSSGS",
+        "depth": 11,
+        "parity": "even",
+        "states": 7800,
+        "min_half_len": 30,
+        "shortest_start_width": 60,
+        "shortest_end_width": 65,
+        "status": "OPEN_CAP",
+        "cap_reason": "max_states_expand"
+      },
+      "GSSSGGSSGS": {
+        "schedule": "GSSSGGSSGS",
+        "depth": 10,
+        "parity": "odd",
+        "states": 7816,
+        "min_half_len": 14,
+        "shortest_start_width": 29,
+        "shortest_end_width": 33,
+        "status": "OPEN_CAP",
+        "cap_reason": "max_states_expand"
+      },
+      "GSSSGGSSS": {
+        "schedule": "GSSSGGSSS",
+        "depth": 9,
+        "parity": "even",
+        "states": 11092,
+        "min_half_len": 15,
+        "shortest_start_width": 30,
+        "shortest_end_width": 33,
+        "status": "CLOSED_PREFIX",
+        "prefix_certificate": {
+          "L": 4,
+          "steps": 1,
+          "sizes": [
+            4,
+            0
+          ],
+          "min_half_len": 15,
+          "all_widths_covered": true,
+          "width_threshold": 5,
+          "sample_prefixes": [
+            [
+              1,
+              4,
+              7,
+              17
+            ],
+            [
+              1,
+              4,
+              7,
+              18
+            ],
+            [
+              1,
+              4,
+              9,
+              0
+            ],
+            [
+              1,
+              4,
+              9,
+              1
+            ]
+          ]
+        },
+        "max_branch_depth": 9
+      }
+    }
+  },
+  "unrestricted": {
+    "enforce_non_f": false,
+    "max_depth": 16,
+    "max_nodes": 180,
+    "max_states_expand": 5000,
+    "elapsed_s": 8.026,
+    "expanded_nodes": 26,
+    "closed_empty": 19,
+    "closed_finite": 0,
+    "closed_prefix": 6,
+    "closed_equiv": 0,
+    "exact_cycles_found": [],
+    "open_frontier_count": 3,
+    "complete_coverage": false,
+    "deepest_witness": {
+      "seed": "741144322454257441112975157420523341221257210223219535031415314512555246523151040324531454104413414030424801312011641022132324024641479200044742443112331047",
+      "start_width": 156,
+      "end_width": 161,
+      "depth": 11,
+      "schedule": "GSSSGGSSGSG",
+      "earlier_F_steps": []
+    },
+    "open_frontier_summary": [
+      {
+        "schedule": "GGGSSS",
+        "depth": 6,
+        "states": 5216,
+        "min_half_len": 8,
+        "status": "OPEN_CAP",
+        "cap_reason": "max_states_expand"
+      },
+      {
+        "schedule": "GSSSGGGSSGS",
+        "depth": 11,
+        "states": 7800,
+        "min_half_len": 30,
+        "status": "OPEN_CAP",
+        "cap_reason": "max_states_expand"
+      },
+      {
+        "schedule": "GSSSGGSSGSS",
+        "depth": 11,
+        "states": 17470,
+        "min_half_len": 14,
+        "status": "OPEN_CAP",
+        "cap_reason": "max_states_expand"
+      }
+    ],
+    "nodes": {
+      "": {
+        "schedule": "",
+        "parity": "odd",
+        "states": 2,
+        "status": "EXPANDED",
+        "children": {
+          "S": "CLOSED_EMPTY",
+          "G": "G"
+        }
+      },
+      "G": {
+        "schedule": "G",
+        "depth": 1,
+        "parity": "even",
+        "states": 5,
+        "min_half_len": 1,
+        "shortest_start_width": 2,
+        "shortest_end_width": 3,
+        "min_dfa_states": 2,
+        "status": "EXPANDED",
+        "children": {
+          "G": "GG",
+          "S": "GS"
+        }
+      },
+      "GG": {
+        "schedule": "GG",
+        "depth": 2,
+        "parity": "odd",
+        "states": 13,
+        "min_half_len": 2,
+        "shortest_start_width": 5,
+        "shortest_end_width": 7,
+        "min_dfa_states": 12,
+        "status": "EXPANDED",
+        "children": {
+          "G": "GGG",
+          "S": "GGS"
+        }
+      },
+      "GGGG": {
+        "schedule": "GGGG",
+        "depth": 4,
+        "status": "CLOSED_EMPTY",
+        "max_branch_depth": 3
+      },
+      "GGG": {
+        "schedule": "GGG",
+        "depth": 3,
+        "parity": "even",
+        "states": 99,
+        "min_half_len": 8,
+        "shortest_start_width": 16,
+        "shortest_end_width": 19,
+        "min_dfa_states": 67,
+        "status": "EXPANDED",
+        "children": {
+          "G": "CLOSED_EMPTY",
+          "S": "GGGS"
+        }
+      },
+      "GGGSG": {
+        "schedule": "GGGSG",
+        "depth": 5,
+        "status": "CLOSED_EMPTY",
+        "max_branch_depth": 4
+      },
+      "GGGS": {
+        "schedule": "GGGS",
+        "depth": 4,
+        "parity": "even",
+        "states": 363,
+        "min_half_len": 8,
+        "shortest_start_width": 16,
+        "shortest_end_width": 19,
+        "min_dfa_states": 260,
+        "status": "EXPANDED",
+        "children": {
+          "G": "CLOSED_EMPTY",
+          "S": "GGGSS"
+        }
+      },
+      "GGGSS": {
+        "schedule": "GGGSS",
+        "depth": 5,
+        "parity": "even",
+        "states": 1361,
+        "min_half_len": 8,
+        "shortest_start_width": 16,
+        "shortest_end_width": 19,
+        "status": "EXPANDED",
+        "children": {
+          "G": "GGGSSG",
+          "S": "GGGSSS"
+        }
+      },
+      "GGGSSGG": {
+        "schedule": "GGGSSGG",
+        "depth": 7,
+        "status": "CLOSED_EMPTY",
+        "max_branch_depth": 6
+      },
+      "GGGSSG": {
+        "schedule": "GGGSSG",
+        "depth": 6,
+        "parity": "odd",
+        "states": 2036,
+        "min_half_len": 10,
+        "shortest_start_width": 21,
+        "shortest_end_width": 25,
+        "status": "EXPANDED",
+        "children": {
+          "G": "CLOSED_EMPTY",
+          "S": "GGGSSGS"
+        }
+      },
+      "GGGSSS": {
+        "schedule": "GGGSSS",
+        "depth": 6,
+        "parity": "even",
+        "states": 5216,
+        "min_half_len": 8,
+        "shortest_start_width": 16,
+        "shortest_end_width": 19,
+        "status": "OPEN_CAP",
+        "cap_reason": "max_states_expand"
+      },
+      "GGGSSGS": {
+        "schedule": "GGGSSGS",
+        "depth": 7,
+        "parity": "odd",
+        "states": 7547,
+        "min_half_len": 10,
+        "shortest_start_width": 21,
+        "shortest_end_width": 25,
+        "status": "CLOSED_PREFIX",
+        "prefix_certificate": {
+          "L": 5,
+          "steps": 5,
+          "sizes": [
+            28,
+            59,
+            55,
+            3,
+            2,
+            0
+          ],
+          "min_half_len": 10,
+          "all_widths_covered": true,
+          "width_threshold": 10,
+          "sample_prefixes": [
+            [
+              6,
+              13,
+              3,
+              0,
+              10
+            ],
+            [
+              6,
+              13,
+              3,
+              0,
+              15
+            ],
+            [
+              6,
+              13,
+              3,
+              5,
+              0
+            ],
+            [
+              6,
+              13,
+              3,
+              5,
+              4
+            ],
+            [
+              6,
+              13,
+              3,
+              5,
+              5
+            ],
+            [
+              6,
+              13,
+              7,
+              10,
+              10
+            ],
+            [
+              6,
+              13,
+              7,
+              10,
+              14
+            ],
+            [
+              6,
+              13,
+              7,
+              15,
+              0
+            ],
+            [
+              6,
+              13,
+              7,
+              15,
+              4
+            ],
+            [
+              6,
+              13,
+              7,
+              15,
+              9
+            ],
+            [
+              6,
+              14,
+              4,
+              7,
+              12
+            ],
+            [
+              6,
+              14,
+              4,
+              7,
+              16
+            ]
+          ]
+        },
+        "max_branch_depth": 11
+      },
+      "GGSG": {
+        "schedule": "GGSG",
+        "depth": 4,
+        "status": "CLOSED_EMPTY",
+        "max_branch_depth": 3
+      },
+      "GGS": {
+        "schedule": "GGS",
+        "depth": 3,
+        "parity": "odd",
+        "states": 45,
+        "min_half_len": 3,
+        "shortest_start_width": 7,
+        "shortest_end_width": 9,
+        "min_dfa_states": 42,
+        "status": "EXPANDED",
+        "children": {
+          "G": "CLOSED_EMPTY",
+          "S": "GGSS"
+        }
+      },
+      "GGSS": {
+        "schedule": "GGSS",
+        "depth": 4,
+        "parity": "odd",
+        "states": 164,
+        "min_half_len": 3,
+        "shortest_start_width": 7,
+        "shortest_end_width": 9,
+        "min_dfa_states": 159,
+        "status": "CLOSED_PREFIX",
+        "prefix_certificate": {
+          "L": 3,
+          "steps": 2,
+          "sizes": [
+            1,
+            1,
+            0
+          ],
+          "min_half_len": 3,
+          "all_widths_covered": true,
+          "width_threshold": 5,
+          "sample_prefixes": [
+            [
+              2,
+              7,
+              16
+            ]
+          ]
+        },
+        "max_branch_depth": 5
+      },
+      "GS": {
+        "schedule": "GS",
+        "depth": 2,
+        "parity": "even",
+        "states": 13,
+        "min_half_len": 1,
+        "shortest_start_width": 2,
+        "shortest_end_width": 3,
+        "min_dfa_states": 5,
+        "status": "EXPANDED",
+        "children": {
+          "G": "GSG",
+          "S": "GSS"
+        }
+      },
+      "GSGG": {
+        "schedule": "GSGG",
+        "depth": 4,
+        "status": "CLOSED_EMPTY",
+        "max_branch_depth": 3
+      },
+      "GSG": {
+        "schedule": "GSG",
+        "depth": 3,
+        "parity": "odd",
+        "states": 5,
+        "min_half_len": 0,
+        "shortest_start_width": 1,
+        "shortest_end_width": 3,
+        "min_dfa_states": 4,
+        "status": "EXPANDED",
+        "children": {
+          "G": "CLOSED_EMPTY",
+          "S": "GSGS"
+        }
+      },
+      "GSGSG": {
+        "schedule": "GSGSG",
+        "depth": 5,
+        "status": "CLOSED_EMPTY",
+        "max_branch_depth": 4
+      },
+      "GSGS": {
+        "schedule": "GSGS",
+        "depth": 4,
+        "parity": "odd",
+        "states": 14,
+        "min_half_len": 1,
+        "shortest_start_width": 3,
+        "shortest_end_width": 5,
+        "min_dfa_states": 12,
+        "status": "EXPANDED",
+        "children": {
+          "G": "CLOSED_EMPTY",
+          "S": "GSGSS"
+        }
+      },
+      "GSGSSG": {
+        "schedule": "GSGSSG",
+        "depth": 6,
+        "status": "CLOSED_EMPTY",
+        "max_branch_depth": 5
+      },
+      "GSGSS": {
+        "schedule": "GSGSS",
+        "depth": 5,
+        "parity": "odd",
+        "states": 50,
+        "min_half_len": 1,
+        "shortest_start_width": 3,
+        "shortest_end_width": 5,
+        "min_dfa_states": 46,
+        "status": "EXPANDED",
+        "children": {
+          "G": "CLOSED_EMPTY",
+          "S": "GSGSSS"
+        }
+      },
+      "GSGSSS": {
+        "schedule": "GSGSSS",
+        "depth": 6,
+        "parity": "odd",
+        "states": 179,
+        "min_half_len": 3,
+        "shortest_start_width": 7,
+        "shortest_end_width": 9,
+        "min_dfa_states": 167,
+        "status": "CLOSED_PREFIX",
+        "prefix_certificate": {
+          "L": 2,
+          "steps": 1,
+          "sizes": [
+            2,
+            0
+          ],
+          "min_half_len": 3,
+          "all_widths_covered": true,
+          "width_threshold": 3,
+          "sample_prefixes": [
+            [
+              1,
+              15
+            ],
+            [
+              1,
+              16
+            ]
+          ]
+        },
+        "max_branch_depth": 6
+      },
+      "GSSG": {
+        "schedule": "GSSG",
+        "depth": 4,
+        "status": "CLOSED_EMPTY",
+        "max_branch_depth": 3
+      },
+      "GSS": {
+        "schedule": "GSS",
+        "depth": 3,
+        "parity": "even",
+        "states": 39,
+        "min_half_len": 2,
+        "shortest_start_width": 4,
+        "shortest_end_width": 5,
+        "min_dfa_states": 17,
+        "status": "EXPANDED",
+        "children": {
+          "G": "CLOSED_EMPTY",
+          "S": "GSSS"
+        }
+      },
+      "GSSSS": {
+        "schedule": "GSSSS",
+        "depth": 5,
+        "status": "CLOSED_EMPTY",
+        "max_branch_depth": 4
+      },
+      "GSSS": {
+        "schedule": "GSSS",
+        "depth": 4,
+        "parity": "even",
+        "states": 135,
+        "min_half_len": 2,
+        "shortest_start_width": 4,
+        "shortest_end_width": 5,
+        "min_dfa_states": 65,
+        "status": "EXPANDED",
+        "children": {
+          "G": "GSSSG",
+          "S": "CLOSED_EMPTY"
+        }
+      },
+      "GSSSG": {
+        "schedule": "GSSSG",
+        "depth": 5,
+        "parity": "odd",
+        "states": 22,
+        "min_half_len": 1,
+        "shortest_start_width": 3,
+        "shortest_end_width": 5,
+        "min_dfa_states": 14,
+        "status": "EXPANDED",
+        "children": {
+          "G": "GSSSGG",
+          "S": "GSSSGS"
+        }
+      },
+      "GSSSGSG": {
+        "schedule": "GSSSGSG",
+        "depth": 7,
+        "status": "CLOSED_EMPTY",
+        "max_branch_depth": 6
+      },
+      "GSSSGS": {
+        "schedule": "GSSSGS",
+        "depth": 6,
+        "parity": "odd",
+        "states": 78,
+        "min_half_len": 3,
+        "shortest_start_width": 7,
+        "shortest_end_width": 9,
+        "min_dfa_states": 59,
+        "status": "EXPANDED",
+        "children": {
+          "G": "CLOSED_EMPTY",
+          "S": "GSSSGSS"
+        }
+      },
+      "GSSSGG": {
+        "schedule": "GSSSGG",
+        "depth": 6,
+        "parity": "even",
+        "states": 123,
+        "min_half_len": 15,
+        "shortest_start_width": 30,
+        "shortest_end_width": 33,
+        "min_dfa_states": 83,
+        "status": "EXPANDED",
+        "children": {
+          "G": "GSSSGGG",
+          "S": "GSSSGGS"
+        }
+      },
+      "GSSSGGGG": {
+        "schedule": "GSSSGGGG",
+        "depth": 8,
+        "status": "CLOSED_EMPTY",
+        "max_branch_depth": 7
+      },
+      "GSSSGGG": {
+        "schedule": "GSSSGGG",
+        "depth": 7,
+        "parity": "odd",
+        "states": 129,
+        "min_half_len": 14,
+        "shortest_start_width": 29,
+        "shortest_end_width": 33,
+        "min_dfa_states": 95,
+        "status": "EXPANDED",
+        "children": {
+          "G": "CLOSED_EMPTY",
+          "S": "GSSSGGGS"
+        }
+      },
+      "GSSSGSSG": {
+        "schedule": "GSSSGSSG",
+        "depth": 8,
+        "status": "CLOSED_EMPTY",
+        "max_branch_depth": 7
+      },
+      "GSSSGSS": {
+        "schedule": "GSSSGSS",
+        "depth": 7,
+        "parity": "odd",
+        "states": 263,
+        "min_half_len": 3,
+        "shortest_start_width": 7,
+        "shortest_end_width": 9,
+        "min_dfa_states": 228,
+        "status": "EXPANDED",
+        "children": {
+          "G": "CLOSED_EMPTY",
+          "S": "GSSSGSSS"
+        }
+      },
+      "GSSSGGSG": {
+        "schedule": "GSSSGGSG",
+        "depth": 8,
+        "status": "CLOSED_EMPTY",
+        "max_branch_depth": 7
+      },
+      "GSSSGGS": {
+        "schedule": "GSSSGGS",
+        "depth": 7,
+        "parity": "even",
+        "states": 432,
+        "min_half_len": 15,
+        "shortest_start_width": 30,
+        "shortest_end_width": 33,
+        "status": "EXPANDED",
+        "children": {
+          "G": "CLOSED_EMPTY",
+          "S": "GSSSGGSS"
+        }
+      },
+      "GSSSGGGSG": {
+        "schedule": "GSSSGGGSG",
+        "depth": 9,
+        "status": "CLOSED_EMPTY",
+        "max_branch_depth": 8
+      },
+      "GSSSGGGS": {
+        "schedule": "GSSSGGGS",
+        "depth": 8,
+        "parity": "odd",
+        "states": 469,
+        "min_half_len": 14,
+        "shortest_start_width": 29,
+        "shortest_end_width": 33,
+        "status": "EXPANDED",
+        "children": {
+          "G": "CLOSED_EMPTY",
+          "S": "GSSSGGGSS"
+        }
+      },
+      "GSSSGSSSG": {
+        "schedule": "GSSSGSSSG",
+        "depth": 9,
+        "status": "CLOSED_EMPTY",
+        "max_branch_depth": 8
+      },
+      "GSSSGSSSS": {
+        "schedule": "GSSSGSSSS",
+        "depth": 9,
+        "status": "CLOSED_EMPTY",
+        "max_branch_depth": 8
+      },
+      "GSSSGSSS": {
+        "schedule": "GSSSGSSS",
+        "depth": 8,
+        "parity": "odd",
+        "states": 967,
+        "min_half_len": 3,
+        "shortest_start_width": 7,
+        "shortest_end_width": 9,
+        "status": "EXPANDED",
+        "children": {
+          "G": "CLOSED_EMPTY",
+          "S": "CLOSED_EMPTY"
+        }
+      },
+      "GSSSGGSS": {
+        "schedule": "GSSSGGSS",
+        "depth": 8,
+        "parity": "even",
+        "states": 1613,
+        "min_half_len": 15,
+        "shortest_start_width": 30,
+        "shortest_end_width": 33,
+        "status": "EXPANDED",
+        "children": {
+          "G": "GSSSGGSSG",
+          "S": "GSSSGGSSS"
+        }
+      },
+      "GSSSGGSSGG": {
+        "schedule": "GSSSGGSSGG",
+        "depth": 10,
+        "status": "CLOSED_EMPTY",
+        "max_branch_depth": 9
+      },
+      "GSSSGGSSG": {
+        "schedule": "GSSSGGSSG",
+        "depth": 9,
+        "parity": "odd",
+        "states": 1322,
+        "min_half_len": 14,
+        "shortest_start_width": 29,
+        "shortest_end_width": 33,
+        "status": "EXPANDED",
+        "children": {
+          "G": "CLOSED_EMPTY",
+          "S": "GSSSGGSSGS"
+        }
+      },
+      "GSSSGGGSS": {
+        "schedule": "GSSSGGGSS",
+        "depth": 9,
+        "parity": "odd",
+        "states": 1779,
+        "min_half_len": 14,
+        "shortest_start_width": 29,
+        "shortest_end_width": 33,
+        "status": "EXPANDED",
+        "children": {
+          "G": "GSSSGGGSSG",
+          "S": "GSSSGGGSSS"
+        }
+      },
+      "GSSSGGGSSGG": {
+        "schedule": "GSSSGGGSSGG",
+        "depth": 11,
+        "status": "CLOSED_EMPTY",
+        "max_branch_depth": 10
+      },
+      "GSSSGGGSSG": {
+        "schedule": "GSSSGGGSSG",
+        "depth": 10,
+        "parity": "even",
+        "states": 2140,
+        "min_half_len": 20,
+        "shortest_start_width": 40,
+        "shortest_end_width": 45,
+        "status": "EXPANDED",
+        "children": {
+          "G": "CLOSED_EMPTY",
+          "S": "GSSSGGGSSGS"
+        }
+      },
+      "GSSSGGSSGS": {
+        "schedule": "GSSSGGSSGS",
+        "depth": 10,
+        "parity": "odd",
+        "states": 4867,
+        "min_half_len": 14,
+        "shortest_start_width": 29,
+        "shortest_end_width": 33,
+        "status": "EXPANDED",
+        "children": {
+          "G": "GSSSGGSSGSG",
+          "S": "GSSSGGSSGSS"
+        }
+      },
+      "GSSSGGSSGSG": {
+        "schedule": "GSSSGGSSGSG",
+        "depth": 11,
+        "parity": "even",
+        "states": 2370,
+        "min_half_len": 78,
+        "shortest_start_width": 156,
+        "shortest_end_width": 161,
+        "status": "CLOSED_PREFIX",
+        "prefix_certificate": {
+          "L": 6,
+          "steps": 4,
+          "sizes": [
+            32,
+            32,
+            22,
+            20,
+            0
+          ],
+          "min_half_len": 78,
+          "all_widths_covered": true,
+          "width_threshold": 10,
+          "sample_prefixes": [
+            [
+              14,
+              8,
+              1,
+              2,
+              7,
+              7
+            ],
+            [
+              14,
+              8,
+              1,
+              2,
+              7,
+              16
+            ],
+            [
+              14,
+              8,
+              1,
+              2,
+              16,
+              7
+            ],
+            [
+              14,
+              8,
+              1,
+              2,
+              16,
+              16
+            ],
+            [
+              14,
+              8,
+              1,
+              11,
+              7,
+              7
+            ],
+            [
+              14,
+              8,
+              1,
+              11,
+              7,
+              16
+            ],
+            [
+              14,
+              8,
+              1,
+              11,
+              16,
+              7
+            ],
+            [
+              14,
+              8,
+              1,
+              11,
+              16,
+              16
+            ],
+            [
+              14,
+              8,
+              10,
+              2,
+              7,
+              7
+            ],
+            [
+              14,
+              8,
+              10,
+              2,
+              7,
+              16
+            ],
+            [
+              14,
+              8,
+              10,
+              2,
+              16,
+              7
+            ],
+            [
+              14,
+              8,
+              10,
+              2,
+              16,
+              16
+            ]
+          ]
+        },
+        "max_branch_depth": 14
+      },
+      "GSSSGGSSS": {
+        "schedule": "GSSSGGSSS",
+        "depth": 9,
+        "parity": "even",
+        "states": 6191,
+        "min_half_len": 15,
+        "shortest_start_width": 30,
+        "shortest_end_width": 33,
+        "status": "CLOSED_PREFIX",
+        "prefix_certificate": {
+          "L": 4,
+          "steps": 1,
+          "sizes": [
+            4,
+            0
+          ],
+          "min_half_len": 15,
+          "all_widths_covered": true,
+          "width_threshold": 5,
+          "sample_prefixes": [
+            [
+              1,
+              4,
+              7,
+              17
+            ],
+            [
+              1,
+              4,
+              7,
+              18
+            ],
+            [
+              1,
+              4,
+              9,
+              0
+            ],
+            [
+              1,
+              4,
+              9,
+              1
+            ]
+          ]
+        },
+        "max_branch_depth": 9
+      },
+      "GSSSGGGSSS": {
+        "schedule": "GSSSGGGSSS",
+        "depth": 10,
+        "parity": "odd",
+        "states": 6869,
+        "min_half_len": 14,
+        "shortest_start_width": 29,
+        "shortest_end_width": 33,
+        "status": "CLOSED_PREFIX",
+        "prefix_certificate": {
+          "L": 4,
+          "steps": 2,
+          "sizes": [
+            6,
+            4,
+            0
+          ],
+          "min_half_len": 14,
+          "all_widths_covered": true,
+          "width_threshold": 6,
+          "sample_prefixes": [
+            [
+              2,
+              5,
+              15,
+              12
+            ],
+            [
+              2,
+              5,
+              15,
+              13
+            ],
+            [
+              2,
+              5,
+              16,
+              15
+            ],
+            [
+              2,
+              5,
+              16,
+              16
+            ],
+            [
+              2,
+              6,
+              18,
+              2
+            ],
+            [
+              2,
+              6,
+              18,
+              3
+            ]
+          ]
+        },
+        "max_branch_depth": 11
+      },
+      "GSSSGGGSSGS": {
+        "schedule": "GSSSGGGSSGS",
+        "depth": 11,
+        "parity": "even",
+        "states": 7800,
+        "min_half_len": 30,
+        "shortest_start_width": 60,
+        "shortest_end_width": 65,
+        "status": "OPEN_CAP",
+        "cap_reason": "max_states_expand"
+      },
+      "GSSSGGSSGSS": {
+        "schedule": "GSSSGGSSGSS",
+        "depth": 11,
+        "parity": "odd",
+        "states": 17470,
+        "min_half_len": 14,
+        "shortest_start_width": 29,
+        "shortest_end_width": 33,
+        "status": "OPEN_CAP",
+        "cap_reason": "max_states_expand"
+      }
+    }
+  }
+}

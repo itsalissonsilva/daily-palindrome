@@ -1,0 +1,35 @@
+{
+  "dead_f_only_L2_by_d": {
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [
+      "SSSS"
+    ],
+    "5": [],
+    "6": [
+      "GGSSSS",
+      "SGSSSS"
+    ],
+    "7": [],
+    "8": [
+      "GGSSGSSG",
+      "SGSGSSSS",
+      "SSSGGGSG",
+      "SSSGSGSG"
+    ]
+  },
+  "surv_L2_counts": {
+    "7": 51,
+    "8": 76
+  },
+  "depth_7_suspects": {
+    "F_even": [],
+    "F_odd": []
+  },
+  "depth_8_suspects": {
+    "F_even": [],
+    "F_odd": []
+  },
+  "elapsed_s": 10.79
+}

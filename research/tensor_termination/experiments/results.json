@@ -1,0 +1,439 @@
+{
+  "base_six": [
+    {
+      "degree": 6,
+      "entry_step": 24,
+      "family": "x",
+      "insertion_offsets": [
+        5,
+        5,
+        6,
+        6,
+        5,
+        5,
+        6,
+        6,
+        5,
+        5,
+        6,
+        6
+      ],
+      "period": 12,
+      "residue": 0,
+      "start_width": 110
+    },
+    {
+      "degree": 6,
+      "entry_step": 24,
+      "family": "x",
+      "insertion_offsets": [
+        5,
+        5,
+        6,
+        6,
+        5,
+        5,
+        6,
+        6,
+        5,
+        5,
+        6,
+        6
+      ],
+      "period": 12,
+      "residue": 1,
+      "start_width": 112
+    },
+    {
+      "degree": 6,
+      "entry_step": 24,
+      "family": "x",
+      "insertion_offsets": [
+        5,
+        5,
+        6,
+        6,
+        5,
+        5,
+        6,
+        6,
+        5,
+        5,
+        6,
+        6
+      ],
+      "period": 12,
+      "residue": 2,
+      "start_width": 114
+    },
+    {
+      "degree": 6,
+      "entry_step": 24,
+      "family": "y",
+      "insertion_offsets": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "period": 12,
+      "residue": 0,
+      "start_width": 108
+    },
+    {
+      "degree": 6,
+      "entry_step": 24,
+      "family": "y",
+      "insertion_offsets": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "period": 12,
+      "residue": 1,
+      "start_width": 110
+    },
+    {
+      "degree": 6,
+      "entry_step": 24,
+      "family": "y",
+      "insertion_offsets": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "period": 12,
+      "residue": 2,
+      "start_width": 112
+    }
+  ],
+  "controls": {
+    "binary_entry": [
+      "10110",
+      "100011",
+      "1010100",
+      "1101001",
+      "10110100"
+    ],
+    "binary_polynomials": [
+      [
+        "0",
+        "-12",
+        "192"
+      ],
+      [
+        "-3",
+        "36",
+        "192"
+      ],
+      [
+        "0",
+        "-24",
+        "384"
+      ],
+      [
+        "-3",
+        "24",
+        "384"
+      ]
+    ],
+    "odd_triple_polynomial": [
+      "0",
+      "3"
+    ]
+  },
+  "decimal": {
+    "entry_limit": 1024,
+    "last_index": 3072,
+    "last_width": 1298,
+    "latest_second_witness": 1050,
+    "phases_excluded_through": 1024,
+    "seed": 196,
+    "status": "unresolved"
+  },
+  "exact_cycle_checks": 3,
+  "guard_regressions": 9,
+  "longer_words": {
+    "checked_templates": 47716,
+    "first_passage_ranks": {
+      "2": 368,
+      "3": 607
+    },
+    "maps": 28900,
+    "max_finite_hit_in_sample": 39,
+    "max_word": 3,
+    "q": 4,
+    "statuses": {
+      "both": 7478,
+      "cycle": 3947,
+      "escape": 16500,
+      "universal": 975
+    },
+    "tested_starts_1_to_64": 1849600,
+    "universal_with_expansion": 960
+  },
+  "prefix_maps": [
+    {
+      "checked_templates": 2,
+      "first_passage_ranks": {
+        "2": 1
+      },
+      "maps": 3,
+      "max_finite_hit_in_sample": 6,
+      "max_word": 2,
+      "q": 2,
+      "statuses": {
+        "cycle": 1,
+        "escape": 1,
+        "universal": 1
+      },
+      "tested_starts_1_to_64": 192,
+      "universal_with_expansion": 0
+    },
+    {
+      "checked_templates": 45,
+      "first_passage_ranks": {
+        "2": 4,
+        "3": 3
+      },
+      "maps": 39,
+      "max_finite_hit_in_sample": 12,
+      "max_word": 2,
+      "q": 3,
+      "statuses": {
+        "both": 7,
+        "cycle": 13,
+        "escape": 12,
+        "universal": 7
+      },
+      "tested_starts_1_to_64": 2496,
+      "universal_with_expansion": 4
+    },
+    {
+      "checked_templates": 1970,
+      "first_passage_ranks": {
+        "2": 56,
+        "3": 77
+      },
+      "maps": 1323,
+      "max_finite_hit_in_sample": 21,
+      "max_word": 2,
+      "q": 4,
+      "statuses": {
+        "both": 382,
+        "cycle": 373,
+        "escape": 435,
+        "universal": 133
+      },
+      "tested_starts_1_to_64": 84672,
+      "universal_with_expansion": 118
+    }
+  ],
+  "profiles": {
+    "both": {
+      "coefficients": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          16,
+          2
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "low_first_rule_1": [
+        1,
+        0
+      ],
+      "paths": [
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          6,
+          18,
+          66,
+          258,
+          1026,
+          4098,
+          16386
+        ]
+      ]
+    },
+    "cycle": {
+      "coefficients": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          16,
+          7
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "low_first_rule_1": [
+        2,
+        1
+      ],
+      "paths": [
+        [
+          2,
+          7,
+          2,
+          7,
+          2,
+          7,
+          2
+        ],
+        [
+          6,
+          23,
+          6,
+          23,
+          6,
+          23,
+          6
+        ]
+      ]
+    },
+    "escape": {
+      "coefficients": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          16,
+          10
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "low_first_rule_1": [
+        1,
+        2
+      ],
+      "paths": [
+        [
+          2,
+          10,
+          42,
+          170,
+          682,
+          2730,
+          10922
+        ],
+        [
+          6,
+          26,
+          106,
+          426,
+          1706,
+          6826,
+          27306
+        ]
+      ]
+    },
+    "universal": {
+      "coefficients": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          16,
+          11
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "low_first_rule_1": [
+        2,
+        2
+      ],
+      "paths": [
+        [
+          2,
+          11,
+          3,
+          1
+        ],
+        [
+          6,
+          27,
+          7,
+          2,
+          11,
+          3,
+          1
+        ]
+      ]
+    }
+  },
+  "rewriting": {
+    "binary_inputs": 4096,
+    "mixed_edges": 7421,
+    "mixed_max_body_length": 5,
+    "mixed_words": 3906
+  }
+}

@@ -1,0 +1,615 @@
+[
+  {
+    "name": "L4_asym_P4",
+    "L": 4,
+    "P_base": 2,
+    "P_ret": 4,
+    "tile": [
+      1,
+      11,
+      17,
+      7
+    ],
+    "orientations": {
+      "fwd": {
+        "free6": "unsat",
+        "free8": null,
+        "phys": []
+      },
+      "rev": {
+        "free6": "unsat",
+        "free8": null,
+        "phys": []
+      }
+    }
+  },
+  {
+    "name": "L4_asym_P8",
+    "L": 4,
+    "P_base": 8,
+    "P_ret": 8,
+    "tile": [
+      1,
+      11,
+      17,
+      7
+    ],
+    "orientations": {
+      "fwd": {
+        "free6": "unsat",
+        "free8": null,
+        "phys": []
+      },
+      "rev": {
+        "free6": "unsat",
+        "free8": null,
+        "phys": []
+      }
+    }
+  },
+  {
+    "name": "L3_asym_P6_16_2",
+    "L": 3,
+    "P_base": 6,
+    "P_ret": 6,
+    "tile": [
+      16,
+      2,
+      18
+    ],
+    "orientations": {
+      "fwd": {
+        "free6": "unsat",
+        "free8": null,
+        "phys": []
+      },
+      "rev": {
+        "free6": "sat",
+        "free8": "sat",
+        "phys": [
+          {
+            "n": 1,
+            "all_unsat": true
+          },
+          {
+            "n": 2,
+            "all_unsat": true
+          },
+          {
+            "n": 3,
+            "all_unsat": true
+          },
+          {
+            "n": 4,
+            "all_unsat": true
+          },
+          {
+            "n": 5,
+            "all_unsat": true
+          },
+          {
+            "n": 6,
+            "all_unsat": true
+          },
+          {
+            "n": 7,
+            "all_unsat": true
+          },
+          {
+            "n": 8,
+            "all_unsat": true
+          },
+          {
+            "n": 9,
+            "all_unsat": true
+          },
+          {
+            "n": 10,
+            "all_unsat": true
+          },
+          {
+            "n": 11,
+            "all_unsat": true
+          },
+          {
+            "n": 12,
+            "all_unsat": true
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "L3_asym_P6_8_10",
+    "L": 3,
+    "P_base": 6,
+    "P_ret": 6,
+    "tile": [
+      8,
+      10,
+      4
+    ],
+    "orientations": {
+      "fwd": {
+        "free6": "unsat",
+        "free8": null,
+        "phys": []
+      },
+      "rev": {
+        "free6": "unsat",
+        "free8": null,
+        "phys": []
+      }
+    }
+  },
+  {
+    "name": "L3_asym_P6_12_6",
+    "L": 3,
+    "P_base": 6,
+    "P_ret": 6,
+    "tile": [
+      12,
+      6,
+      18
+    ],
+    "orientations": {
+      "fwd": {
+        "free6": "unsat",
+        "free8": null,
+        "phys": []
+      },
+      "rev": {
+        "free6": "unsat",
+        "free8": null,
+        "phys": []
+      }
+    }
+  },
+  {
+    "name": "L3_asym_P6_0_9",
+    "L": 3,
+    "P_base": 6,
+    "P_ret": 6,
+    "tile": [
+      0,
+      9,
+      18
+    ],
+    "orientations": {
+      "fwd": {
+        "free6": "sat",
+        "free8": "unsat",
+        "phys": []
+      },
+      "rev": {
+        "free6": "sat",
+        "free8": "unsat",
+        "phys": []
+      }
+    }
+  },
+  {
+    "name": "L3_asym_P3_14_6",
+    "L": 3,
+    "P_base": 3,
+    "P_ret": 3,
+    "tile": [
+      14,
+      6,
+      16
+    ],
+    "orientations": {
+      "fwd": {
+        "free6": "unsat",
+        "free8": null,
+        "phys": []
+      },
+      "rev": {
+        "free6": "unsat",
+        "free8": null,
+        "phys": []
+      }
+    }
+  },
+  {
+    "name": "L3_asym_P6_10_8",
+    "L": 3,
+    "P_base": 6,
+    "P_ret": 6,
+    "tile": [
+      10,
+      8,
+      14
+    ],
+    "orientations": {
+      "fwd": {
+        "free6": "unsat",
+        "free8": null,
+        "phys": []
+      },
+      "rev": {
+        "free6": "unsat",
+        "free8": null,
+        "phys": []
+      }
+    }
+  },
+  {
+    "name": "L3_asym_P3_12_8",
+    "L": 3,
+    "P_base": 3,
+    "P_ret": 3,
+    "tile": [
+      12,
+      8,
+      16
+    ],
+    "orientations": {
+      "fwd": {
+        "free6": "unsat",
+        "free8": null,
+        "phys": []
+      },
+      "rev": {
+        "free6": "unsat",
+        "free8": null,
+        "phys": []
+      }
+    }
+  },
+  {
+    "name": "L3_asym_P3_9_2",
+    "L": 3,
+    "P_base": 3,
+    "P_ret": 3,
+    "tile": [
+      9,
+      2,
+      16
+    ],
+    "orientations": {
+      "fwd": {
+        "free6": "unsat",
+        "free8": null,
+        "phys": []
+      },
+      "rev": {
+        "free6": "unsat",
+        "free8": null,
+        "phys": []
+      }
+    }
+  },
+  {
+    "name": "L3_asym_P3_9_6",
+    "L": 3,
+    "P_base": 3,
+    "P_ret": 3,
+    "tile": [
+      9,
+      6,
+      12
+    ],
+    "orientations": {
+      "fwd": {
+        "free6": "sat",
+        "free8": "sat",
+        "phys": [
+          {
+            "n": 1,
+            "all_unsat": true
+          },
+          {
+            "n": 2,
+            "all_unsat": true
+          },
+          {
+            "n": 3,
+            "all_unsat": true
+          },
+          {
+            "n": 4,
+            "all_unsat": true
+          },
+          {
+            "n": 5,
+            "all_unsat": true
+          },
+          {
+            "n": 6,
+            "all_unsat": true
+          },
+          {
+            "n": 7,
+            "all_unsat": true
+          },
+          {
+            "n": 8,
+            "all_unsat": true
+          },
+          {
+            "n": 9,
+            "all_unsat": true
+          },
+          {
+            "n": 10,
+            "all_unsat": true
+          },
+          {
+            "n": 11,
+            "all_unsat": true
+          },
+          {
+            "n": 12,
+            "all_unsat": true
+          }
+        ]
+      },
+      "rev": {
+        "free6": "sat",
+        "free8": "sat",
+        "phys": [
+          {
+            "n": 1,
+            "all_unsat": true
+          },
+          {
+            "n": 2,
+            "all_unsat": true
+          },
+          {
+            "n": 3,
+            "all_unsat": true
+          },
+          {
+            "n": 4,
+            "all_unsat": true
+          },
+          {
+            "n": 5,
+            "all_unsat": true
+          },
+          {
+            "n": 6,
+            "all_unsat": true
+          },
+          {
+            "n": 7,
+            "all_unsat": true
+          },
+          {
+            "n": 8,
+            "all_unsat": true
+          },
+          {
+            "n": 9,
+            "all_unsat": true
+          },
+          {
+            "n": 10,
+            "all_unsat": true
+          },
+          {
+            "n": 11,
+            "all_unsat": true
+          },
+          {
+            "n": 12,
+            "all_unsat": true
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "L5_asym_P10_15_5",
+    "L": 5,
+    "P_base": 10,
+    "P_ret": 10,
+    "tile": [
+      15,
+      5,
+      1,
+      7,
+      8
+    ],
+    "orientations": {
+      "fwd": {
+        "free6": "sat",
+        "free8": "sat",
+        "phys": [
+          {
+            "n": 1,
+            "all_unsat": true
+          },
+          {
+            "n": 2,
+            "all_unsat": true
+          },
+          {
+            "n": 3,
+            "all_unsat": true
+          },
+          {
+            "n": 4,
+            "all_unsat": true
+          },
+          {
+            "n": 5,
+            "all_unsat": true
+          },
+          {
+            "n": 6,
+            "all_unsat": true
+          },
+          {
+            "n": 7,
+            "all_unsat": true
+          },
+          {
+            "n": 8,
+            "all_unsat": true
+          },
+          {
+            "n": 9,
+            "all_unsat": false
+          }
+        ]
+      },
+      "rev": {
+        "free6": "sat",
+        "free8": "sat",
+        "phys": [
+          {
+            "n": 1,
+            "all_unsat": true
+          },
+          {
+            "n": 2,
+            "all_unsat": true
+          },
+          {
+            "n": 3,
+            "all_unsat": true
+          },
+          {
+            "n": 4,
+            "all_unsat": true
+          },
+          {
+            "n": 5,
+            "all_unsat": true
+          },
+          {
+            "n": 6,
+            "all_unsat": true
+          },
+          {
+            "n": 7,
+            "all_unsat": true
+          },
+          {
+            "n": 8,
+            "all_unsat": true
+          },
+          {
+            "n": 9,
+            "all_unsat": true
+          },
+          {
+            "n": 10,
+            "all_unsat": true
+          },
+          {
+            "n": 11,
+            "all_unsat": true
+          },
+          {
+            "n": 12,
+            "all_unsat": true
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "L5_asym_P5_9_1",
+    "L": 5,
+    "P_base": 5,
+    "P_ret": 5,
+    "tile": [
+      9,
+      1,
+      11,
+      10,
+      17
+    ],
+    "orientations": {
+      "fwd": {
+        "free6": "unsat",
+        "free8": null,
+        "phys": []
+      },
+      "rev": {
+        "free6": "unsat",
+        "free8": null,
+        "phys": []
+      }
+    }
+  },
+  {
+    "name": "L5_asym_P5_7_8",
+    "L": 5,
+    "P_base": 5,
+    "P_ret": 5,
+    "tile": [
+      7,
+      8,
+      1,
+      9,
+      17
+    ],
+    "orientations": {
+      "fwd": {
+        "free6": "unsat",
+        "free8": null,
+        "phys": []
+      },
+      "rev": {
+        "free6": "unsat",
+        "free8": null,
+        "phys": []
+      }
+    }
+  },
+  {
+    "name": "L5_asym_P5_4_16",
+    "L": 5,
+    "P_base": 5,
+    "P_ret": 5,
+    "tile": [
+      4,
+      16,
+      9,
+      2,
+      14
+    ],
+    "orientations": {
+      "fwd": {
+        "free6": "sat",
+        "free8": "unsat",
+        "phys": []
+      },
+      "rev": {
+        "free6": "sat",
+        "free8": "unsat",
+        "phys": []
+      }
+    }
+  },
+  {
+    "name": "L5_asym_P10_11_9",
+    "L": 5,
+    "P_base": 10,
+    "P_ret": 10,
+    "tile": [
+      11,
+      9,
+      7,
+      15,
+      3
+    ],
+    "orientations": {
+      "fwd": {
+        "free6": "sat",
+        "free8": "unsat",
+        "phys": []
+      },
+      "rev": {
+        "free6": "sat",
+        "free8": "unsat",
+        "phys": []
+      }
+    }
+  }
+]

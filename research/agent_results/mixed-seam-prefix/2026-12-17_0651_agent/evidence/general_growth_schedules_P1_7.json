@@ -1,0 +1,177 @@
+[
+  {
+    "period": 2,
+    "schedule": "GS",
+    "growths": 1,
+    "rate": 0.5,
+    "outer_cycle": [
+      17,
+      8
+    ],
+    "col0_nonpal_steps": "2..2/2",
+    "K2_nodes": [
+      7,
+      5
+    ],
+    "K3_nodes": [
+      4,
+      4
+    ],
+    "K3_edges": [
+      4,
+      4
+    ]
+  },
+  {
+    "period": 4,
+    "schedule": "GSSS",
+    "growths": 1,
+    "rate": 0.25,
+    "outer_cycle": [
+      10,
+      1,
+      2,
+      5
+    ],
+    "col0_nonpal_steps": "2..2/4",
+    "K2_nodes": [
+      4,
+      2,
+      2,
+      3
+    ],
+    "K3_nodes": [
+      25,
+      10,
+      11,
+      16
+    ],
+    "K3_edges": [
+      27,
+      12,
+      17,
+      26
+    ]
+  },
+  {
+    "period": 5,
+    "schedule": "GGSSS",
+    "growths": 2,
+    "rate": 0.4,
+    "outer_cycle": [
+      9,
+      10,
+      1,
+      2,
+      4
+    ],
+    "col0_nonpal_steps": "3..3/5",
+    "K2_nodes": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "K3_nodes": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "K3_edges": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "period": 7,
+    "schedule": "GGGSSSS",
+    "growths": 3,
+    "rate": 0.4286,
+    "outer_cycle": [
+      18,
+      9,
+      10,
+      1,
+      2,
+      4,
+      9
+    ],
+    "col0_nonpal_steps": "4..4/7",
+    "K2_nodes": [
+      4,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3
+    ],
+    "K3_nodes": [
+      10,
+      4,
+      5,
+      4,
+      5,
+      7,
+      7
+    ],
+    "K3_edges": [
+      10,
+      5,
+      5,
+      5,
+      7,
+      7,
+      10
+    ]
+  },
+  {
+    "period": 7,
+    "schedule": "GSGSGSS",
+    "growths": 3,
+    "rate": 0.4286,
+    "outer_cycle": [
+      16,
+      7,
+      15,
+      6,
+      13,
+      4,
+      8
+    ],
+    "col0_nonpal_steps": "5..5/7",
+    "K2_nodes": [
+      4,
+      4,
+      5,
+      3,
+      2,
+      2,
+      4
+    ],
+    "K3_nodes": [
+      6,
+      5,
+      6,
+      6,
+      4,
+      4,
+      5
+    ],
+    "K3_edges": [
+      6,
+      6,
+      6,
+      6,
+      5,
+      5,
+      6
+    ]
+  }
+]

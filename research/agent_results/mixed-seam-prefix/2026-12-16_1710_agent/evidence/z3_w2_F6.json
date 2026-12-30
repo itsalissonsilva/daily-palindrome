@@ -1,0 +1,233 @@
+[
+  {
+    "wave": "w2_C11",
+    "F": 6,
+    "n": 2,
+    "status": "unsat",
+    "sec": 0.46
+  },
+  {
+    "wave": "w2_C11",
+    "F": 6,
+    "n": 3,
+    "status": "unsat",
+    "sec": 0.78
+  },
+  {
+    "wave": "w2_C11",
+    "F": 6,
+    "n": 4,
+    "status": "unsat",
+    "sec": 1.01
+  },
+  {
+    "wave": "w2_C11",
+    "F": 6,
+    "n": 5,
+    "status": "unsat",
+    "sec": 1.49
+  },
+  {
+    "wave": "w2_C11",
+    "F": 6,
+    "n": 6,
+    "status": "unsat",
+    "sec": 2.16
+  },
+  {
+    "wave": "w2_C11",
+    "F": 6,
+    "n": 7,
+    "status": "unsat",
+    "sec": 2.8
+  },
+  {
+    "wave": "w2_C11",
+    "F": 6,
+    "n": 8,
+    "status": "unsat",
+    "sec": 5.78
+  },
+  {
+    "wave": "w2_C11",
+    "F": 6,
+    "n": 9,
+    "status": "unknown",
+    "sec": 10.69
+  },
+  {
+    "wave": "w2_C11",
+    "F": 6,
+    "n": 10,
+    "status": "unknown",
+    "sec": 10.59
+  },
+  {
+    "wave": "w2_C11",
+    "F": 6,
+    "n": 11,
+    "status": "unknown",
+    "sec": 11.03
+  },
+  {
+    "wave": "w2_C11",
+    "F": 6,
+    "n": 12,
+    "status": "unknown",
+    "sec": 10.65
+  },
+  {
+    "wave": "w2_C33",
+    "F": 6,
+    "n": 2,
+    "status": "unsat",
+    "sec": 0.63
+  },
+  {
+    "wave": "w2_C33",
+    "F": 6,
+    "n": 3,
+    "status": "unsat",
+    "sec": 0.87
+  },
+  {
+    "wave": "w2_C33",
+    "F": 6,
+    "n": 4,
+    "status": "unsat",
+    "sec": 1.1
+  },
+  {
+    "wave": "w2_C33",
+    "F": 6,
+    "n": 5,
+    "status": "unsat",
+    "sec": 1.55
+  },
+  {
+    "wave": "w2_C33",
+    "F": 6,
+    "n": 6,
+    "status": "unsat",
+    "sec": 3.43
+  },
+  {
+    "wave": "w2_C33",
+    "F": 6,
+    "n": 7,
+    "status": "unsat",
+    "sec": 3.54
+  },
+  {
+    "wave": "w2_C33",
+    "F": 6,
+    "n": 8,
+    "status": "unsat",
+    "sec": 10.14
+  },
+  {
+    "wave": "w2_C33",
+    "F": 6,
+    "n": 9,
+    "status": "unknown",
+    "sec": 10.72
+  },
+  {
+    "wave": "w2_C33",
+    "F": 6,
+    "n": 10,
+    "status": "unknown",
+    "sec": 12.08
+  },
+  {
+    "wave": "w2_C33",
+    "F": 6,
+    "n": 11,
+    "status": "unknown",
+    "sec": 10.81
+  },
+  {
+    "wave": "w2_C33",
+    "F": 6,
+    "n": 12,
+    "status": "unknown",
+    "sec": 10.64
+  },
+  {
+    "wave": "w2_C1515",
+    "F": 6,
+    "n": 2,
+    "status": "unsat",
+    "sec": 0.97
+  },
+  {
+    "wave": "w2_C1515",
+    "F": 6,
+    "n": 3,
+    "status": "unsat",
+    "sec": 1.22
+  },
+  {
+    "wave": "w2_C1515",
+    "F": 6,
+    "n": 4,
+    "status": "unsat",
+    "sec": 1.94
+  },
+  {
+    "wave": "w2_C1515",
+    "F": 6,
+    "n": 5,
+    "status": "unsat",
+    "sec": 5.78
+  },
+  {
+    "wave": "w2_C1515",
+    "F": 6,
+    "n": 6,
+    "status": "unsat",
+    "sec": 9.34
+  },
+  {
+    "wave": "w2_C1515",
+    "F": 6,
+    "n": 7,
+    "status": "unknown",
+    "sec": 10.91
+  },
+  {
+    "wave": "w2_C1515",
+    "F": 6,
+    "n": 8,
+    "status": "unknown",
+    "sec": 10.84
+  },
+  {
+    "wave": "w2_C1515",
+    "F": 6,
+    "n": 9,
+    "status": "unknown",
+    "sec": 11.5
+  },
+  {
+    "wave": "w2_C1515",
+    "F": 6,
+    "n": 10,
+    "status": "unknown",
+    "sec": 11.01
+  },
+  {
+    "wave": "w2_C1515",
+    "F": 6,
+    "n": 11,
+    "status": "unknown",
+    "sec": 11.2
+  },
+  {
+    "wave": "w2_C1515",
+    "F": 6,
+    "n": 12,
+    "status": "unknown",
+    "sec": 11.16
+  }
+]

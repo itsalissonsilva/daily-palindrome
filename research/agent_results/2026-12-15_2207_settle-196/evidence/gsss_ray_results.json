@@ -1,0 +1,178 @@
+{
+  "depth19_witness": {
+    "seed": "1371022590715603094629378628253903054170942101620",
+    "start_width": 49,
+    "end_width": 55,
+    "depth": 19,
+    "schedule": "GGGSSSSGSSSGSSSGSSS",
+    "earlier_F_steps": []
+  },
+  "ray_bounded": {
+    "35": {
+      "last_live": "GGGSSSSGSSSGSSSGSSS",
+      "has_cycle": false,
+      "trace": [
+        {
+          "d": 9,
+          "sched": "GGGSSSSGS",
+          "states": 3688,
+          "min_hl": 23,
+          "start_w": 47,
+          "end_w": 51,
+          "earlier_F": [],
+          "seed": "31125571717190576456985458964456408070717442002"
+        },
+        {
+          "d": 10,
+          "sched": "GGGSSSSGSS",
+          "states": 12757,
+          "min_hl": 23,
+          "start_w": 47,
+          "end_w": 51,
+          "earlier_F": [],
+          "seed": "15515590904096218867283327275870269030808440551"
+        },
+        {
+          "d": 11,
+          "sched": "GGGSSSSGSSS",
+          "states": 41009,
+          "min_hl": 23,
+          "start_w": 47,
+          "end_w": 51,
+          "earlier_F": [],
+          "seed": "13305595908092124899349493388831119080949440220"
+        },
+        {
+          "d": 12,
+          "sched": "GGGSSSSGSSSG",
+          "states": 800,
+          "min_hl": 25,
+          "start_w": 50,
+          "end_w": 55,
+          "earlier_F": [],
+          "seed": "52111853252553435124144321234041042434514124700025"
+        },
+        {
+          "d": 13,
+          "sched": "GGGSSSSGSSSGS",
+          "states": 2743,
+          "min_hl": 25,
+          "start_w": 50,
+          "end_w": 55,
+          "earlier_F": [],
+          "seed": "31055426621822467017022687612070076412702562355012"
+        },
+        {
+          "d": 14,
+          "sched": "GGGSSSSGSSSGSS",
+          "states": 9113,
+          "min_hl": 25,
+          "start_w": 50,
+          "end_w": 55,
+          "earlier_F": [],
+          "seed": "16115441058885986583321843802237457958874003451151"
+        },
+        {
+          "d": 15,
+          "sched": "GGGSSSSGSSSGSSS",
+          "states": 29600,
+          "min_hl": 25,
+          "start_w": 50,
+          "end_w": 55,
+          "earlier_F": [],
+          "seed": "13608275113455402812468610585311720454421056170520"
+        },
+        {
+          "d": 16,
+          "sched": "GGGSSSSGSSSGSSSG",
+          "states": 418,
+          "min_hl": 24,
+          "start_w": 49,
+          "end_w": 55,
+          "earlier_F": [],
+          "seed": "5341140032239534544220229110123344348321200310325"
+        },
+        {
+          "d": 17,
+          "sched": "GGGSSSSGSSSGSSSGS",
+          "states": 1376,
+          "min_hl": 24,
+          "start_w": 49,
+          "end_w": 55,
+          "earlier_F": [],
+          "seed": "3175075586174272577165864574506641624605844605612"
+        },
+        {
+          "d": 18,
+          "sched": "GGGSSSSGSSSGSSSGSS",
+          "states": 4731,
+          "min_hl": 24,
+          "start_w": 49,
+          "end_w": 55,
+          "earlier_F": [],
+          "seed": "1633035593087681288157647367518820856802944302351"
+        },
+        {
+          "d": 19,
+          "sched": "GGGSSSSGSSSGSSSGSSS",
+          "states": 15309,
+          "min_hl": 24,
+          "start_w": 49,
+          "end_w": 55,
+          "earlier_F": [],
+          "seed": "1371022590702752109426447446139001562060942101620"
+        },
+        {
+          "d": 20,
+          "sched": "GGGSSSSGSSSGSSSGSSSG",
+          "status": "EMPTY"
+        }
+      ]
+    },
+    "50": {
+      "last_live": "GGGSSSSGSS",
+      "has_cycle": true,
+      "trace": [
+        {
+          "d": 9,
+          "sched": "GGGSSSSGS",
+          "states": 55295,
+          "min_hl": 23,
+          "start_w": 47,
+          "end_w": 51,
+          "earlier_F": [],
+          "seed": "31125571717190576456985458964456408070717442002"
+        },
+        {
+          "d": 10,
+          "sched": "GGGSSSSGSS",
+          "states": 201736,
+          "min_hl": 23,
+          "start_w": 47,
+          "end_w": 51,
+          "earlier_F": [],
+          "seed": "15515590904096218867283327275870269030808440551"
+        }
+      ]
+    },
+    "75": {
+      "last_live": "GGGSSSSGS",
+      "has_cycle": true,
+      "trace": [
+        {
+          "d": 9,
+          "sched": "GGGSSSSGS",
+          "states": 164119,
+          "min_hl": 23,
+          "start_w": 47,
+          "end_w": 51,
+          "earlier_F": [],
+          "seed": "31125571717190576456985458964456408070717442002"
+        }
+      ]
+    }
+  },
+  "d19_diag": {
+    "d19_hl32_states": 6332
+  }
+}

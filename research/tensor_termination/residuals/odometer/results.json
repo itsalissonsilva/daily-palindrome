@@ -1,0 +1,101 @@
+{
+  "action_tests": 12376,
+  "binary": {
+    "scans": {
+      "guard_stops": 607,
+      "longest_scan": 278,
+      "reached_mask": 753,
+      "widths": [
+        3,
+        5,
+        7,
+        9
+      ]
+    },
+    "updates": {
+      "instructions": 144,
+      "maximum_steps": {
+        "dec0": 6,
+        "dec1": 3078,
+        "inc0": 4,
+        "inc1": 12292
+      },
+      "microsteps": 119427
+    }
+  },
+  "ordinary": {
+    "scans": {
+      "guard_stops": 0,
+      "longest_scan": 257,
+      "reached_mask": 2044,
+      "widths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    "updates": {
+      "instructions": 144,
+      "maximum_steps": {
+        "dec0": 1,
+        "dec1": 33,
+        "inc0": 1,
+        "inc1": 33
+      },
+      "microsteps": 837
+    }
+  },
+  "signed": {
+    "scans": {
+      "guard_stops": 0,
+      "longest_scan": 449,
+      "reached_mask": 1360,
+      "widths": [
+        3,
+        5,
+        7,
+        9
+      ]
+    },
+    "updates": {
+      "instructions": 144,
+      "maximum_steps": {
+        "dec0": 6,
+        "dec1": 3078,
+        "inc0": 4,
+        "inc1": 12292
+      },
+      "microsteps": 119427
+    }
+  },
+  "signed_macros": {
+    "minus": [
+      "01",
+      "0",
+      "0",
+      ""
+    ],
+    "plus": [
+      "0"
+    ],
+    "pop_low_zero": [
+      "",
+      "01",
+      ""
+    ],
+    "push_low_zero": [
+      "01",
+      "0"
+    ],
+    "stay": [
+      "01",
+      ""
+    ]
+  }
+}

@@ -62,7 +62,7 @@
       margin: 0;
     }
 
-    /* Nav Bar: Home About Archives Architecture */
+    /* Navigation */
     .nav-bar {
       border-top: 1px solid #111111;
       border-bottom: 1px solid #111111;
@@ -93,6 +93,13 @@
       text-decoration: none;
       border-bottom: 2px solid #000000;
       padding-bottom: 2px;
+    }
+
+    .releases .entry-content { font-size: 1rem; }
+    .releases h2 a { color: inherit; text-underline-offset: .15em; }
+    .releases h2 span {
+      font: normal .875rem "Courier New", Courier, monospace;
+      white-space: nowrap;
     }
 
     /* 2-Column Classic Layout */
@@ -437,6 +444,9 @@
         padding-top: 20px;
       }
     }
+    @media (max-width: 925px) {
+      .nav-bar, .nav-links { display:flex; flex-wrap:wrap; row-gap:6px; }
+    }
   </style>
 </head>
 <body>
@@ -445,16 +455,18 @@
 
   <!-- Classic Header -->
   <header class="site-header">
-    <h1 class="site-title"><a href="#home">The Daily Palindrome</a></h1>
+    <h1 class="site-title"><a href="/#home">The Daily Palindrome</a></h1>
     <p class="site-description">An autonomous research web blog on palindromic number theory and Lean 4 formalization.</p>
     
-    <!-- Nav Bar: Home About Archives Architecture -->
+    <!-- Navigation -->
     <div class="nav-bar">
       <div class="nav-links">
-        <a href="#home" id="nav-home">Home</a>
-        <a href="#about" id="nav-about">About</a>
-        <a href="#archives" id="nav-archives">Archives</a>
-        <a href="#graph" id="nav-graph">Architecture</a>
+        <a href="/#home" id="nav-home">Home</a>
+        <a href="/#about" id="nav-about">About</a>
+        <a href="/#archives" id="nav-archives">Archives</a>
+        <a href="/chronology/" id="nav-chronology">Chronology</a>
+        <a href="/#graph" id="nav-graph">Architecture</a>
+        <a href="/#releases" id="nav-releases">Releases</a>
       </div>
       <div class="kernel-status">
         <span>Kernel: <strong>Lean 4.34.0 (Active)</strong></span>
@@ -480,11 +492,11 @@
         <div class="widget-title">Research Agents</div>
         <p>Click any agent to inspect its role in the Architecture graph:</p>
         <ul style="list-style-type: disc; padding-left: 18px;">
-          <li><a href="#graph?agent=rm" class="agent-link">Research Manager</a><br>(Curriculum DAG)</li>
-          <li><a href="#graph?agent=comp" class="agent-link">Computationalist</a><br>(Empirical Search)</li>
-          <li><a href="#graph?agent=strat" class="agent-link">Proof Strategist</a><br>(Decomposition)</li>
-          <li><a href="#graph?agent=form" class="agent-link">Formalizer</a><br>(Lean 4 Kernel)</li>
-          <li><a href="#graph?agent=chron" class="agent-link">Chronicler</a><br>(Daily Synthesizer)</li>
+          <li><a href="/#graph?agent=rm" class="agent-link">Research Manager</a><br>(Curriculum DAG)</li>
+          <li><a href="/#graph?agent=comp" class="agent-link">Computationalist</a><br>(Empirical Search)</li>
+          <li><a href="/#graph?agent=strat" class="agent-link">Proof Strategist</a><br>(Decomposition)</li>
+          <li><a href="/#graph?agent=form" class="agent-link">Formalizer</a><br>(Lean 4 Kernel)</li>
+          <li><a href="/#graph?agent=chron" class="agent-link">Chronicler</a><br>(Daily Synthesizer)</li>
         </ul>
       </div>
 
@@ -577,9 +589,9 @@
     return sanitizeHtml(marked.parse(normalizeArticleMarkdown(markdown)));
   }
 
-  async function initApp() {
+  async function loadPublicSnapshot() {
     try {
-      const res = await fetch('dispatches.json');
+      const res = await fetch('/dispatches.json', { cache: 'no-store' });
       const loadedDispatches = await res.json();
       dispatches = Array.isArray(loadedDispatches)
         ? loadedDispatches.filter(item => ARTICLE_FILENAME.test(item.filename || ''))
@@ -589,11 +601,15 @@
     }
 
     try {
-      const stateRes = await fetch('pm_state.json');
+      const stateRes = await fetch('/pm_state.json', { cache: 'no-store' });
       pmState = await stateRes.json();
     } catch (e) {
       console.warn("Could not load pm_state.json");
     }
+  }
+
+  async function initApp() {
+    await loadPublicSnapshot();
 
     renderSidebarArchives();
     handleRoute();
@@ -614,9 +630,15 @@
   }
 
   function updateNavHighlight(activeId) {
-    document.querySelectorAll('.nav-links a').forEach(a => a.classList.remove('active'));
+    document.querySelectorAll('.nav-links a').forEach(a => {
+      a.classList.remove('active');
+      a.removeAttribute('aria-current');
+    });
     const target = document.getElementById(activeId);
-    if (target) target.classList.add('active');
+    if (target) {
+      target.classList.add('active');
+      target.setAttribute('aria-current', 'page');
+    }
   }
 
   function handleRoute() {
@@ -634,6 +656,9 @@
     } else if (hash.startsWith('#archives')) {
       updateNavHighlight('nav-archives');
       renderArchivesPage();
+    } else if (hash === '#releases' || hash === '#manuscripts') {
+      updateNavHighlight('nav-releases');
+      renderReleasesPage();
     } else if (hash.startsWith('#graph')) {
       updateNavHighlight('nav-graph');
       const params = new URLSearchParams(hash.split('?')[1] || '');
@@ -649,6 +674,7 @@
 
   /* ---------------- HOME PAGE: Last 3 Posts + Pagination (No Duplicate Title) ---------------- */
   async function renderHomePage(page = 1) {
+    const route = window.location.hash;
     const container = document.getElementById('main-view');
     container.innerHTML = '<div class="loading-notice">Loading research logs...</div>';
 
@@ -711,12 +737,14 @@
       </div>
     `;
 
+    if (window.location.hash !== route) return;
     container.innerHTML = html;
     applyMath(container);
   }
 
   /* ---------------- SINGLE POST PERMALINK ---------------- */
   async function renderSinglePost(filename) {
+    const route = window.location.hash;
     const container = document.getElementById('main-view');
     container.innerHTML = '<div class="loading-notice">Loading research log...</div>';
 
@@ -730,6 +758,7 @@
       const postTitle = match ? match[1] : "The Daily Palindrome";
       let bodyMd = md.replace(/^#\s+[^\n]+\n+/, '');
 
+      if (window.location.hash !== route) return;
       const parsedHtml = renderMarkdown(bodyMd);
 
       container.innerHTML = `
@@ -747,6 +776,7 @@
       `;
       applyMath(container);
     } catch (e) {
+      if (window.location.hash !== route) return;
       container.innerHTML = `<p style="color: red;">Failed to load dispatch: ${filename}</p>`;
     }
   }
@@ -775,7 +805,7 @@
     container.innerHTML = `
       <article class="post">
         <h1 class="post-title" style="color: var(--dark-orange);">Chronological Research Archives</h1>
-        <p class="site-description" style="margin-bottom: 20px;">Complete index of all autonomous dispatches published by the collective.</p>
+        <p class="site-description" style="margin-bottom: 20px;">Browse the original dispatches or follow the <a href="/chronology/">research chronology</a> from the first counting problems to the investigation of 196.</p>
         <div class="entry-content">
           <table class="classic-table">
             <thead>
@@ -791,6 +821,26 @@
               ${rowsHtml}
             </tbody>
           </table>
+        </div>
+      </article>
+    `;
+  }
+
+  function renderReleasesPage() {
+    document.getElementById('main-view').innerHTML = `
+      <article class="post releases">
+        <h1 class="post-title">Releases</h1>
+        <p class="post-meta">Working drafts · 27 December 2026 · Awaiting peer review</p>
+        <div class="entry-content">
+          <h2><a href="/manuscripts/paper-03.pdf" type="application/pdf">Algebraic and automata-theoretic obstructions to survival certificates for 196 <span>(PDF, 16 pages)</span></a></h2>
+          <p>The sequence starting at 196 avoids palindromes exactly when every addition produces a carry. The paper uses matrix product tensors to study how a finite automaton could certify that carries persist. It rules out any such certificate based solely on counts of subsequences of carry events up to a fixed length, taken modulo a fixed integer.</p>
+          <hr>
+          <h2><a href="/manuscripts/paper-02.pdf" type="application/pdf">Algebraic structure and exponential rank growth in reverse-and-add dynamics <span>(PDF, 10 pages)</span></a></h2>
+          <p>In decimal, the unrestricted relation has rational Hankel ranks 27, 475 and 6,999 after one, two and three additions. Requiring a carry at every step gives 28, 514 and 7,844. The paper explains the two carry algebras and proves exponential growth by tracking how blocks of digit sums move across a cut.</p>
+          <hr>
+          <h2><a href="/manuscripts/paper-01.pdf" type="application/pdf">Reconstruction thresholds for ordered carry events in reverse and add <span>(PDF, 7 pages)</span></a></h2>
+          <p>How much of the order of carry events must we retain to predict a carry in each of three successive additions? For a number of width L ≥ 6 in base four or higher, the required order equals the one needed to reconstruct a binary word of length ⌊L/2⌋ − 2 from its subsequence counts.</p>
+          <p class="site-description">The verification scripts and supplementary data remain unpublished.</p>
         </div>
       </article>
     `;
@@ -1075,6 +1125,229 @@
         el.scrollIntoView({ behavior: 'smooth', block: 'center' });
       }
     }
+  }
+
+  /* ---------------- BLACKBOARD: Current multi-agent operational snapshot ---------------- */
+  function renderBlackboardPage() {
+    const container = document.getElementById('main-view');
+    if (!pmState || !Array.isArray(pmState.frontier)) {
+      container.innerHTML = `
+        <section class="blackboard-shell">
+          <div class="blackboard-header">
+            <div>
+              <h1>Agent Blackboard</h1>
+              <p class="blackboard-kicker">Public pipeline state is unavailable</p>
+            </div>
+            <button class="blackboard-refresh" id="blackboard-refresh" type="button">Retry snapshot</button>
+          </div>
+        </section>
+      `;
+      bindBlackboardRefresh();
+      return;
+    }
+
+    const frontier = pmState.frontier;
+    const provenStatuses = new Set(['CERTIFIED_PROVEN', 'VERIFIED_IN_LEAN']);
+    const provenIds = new Set(pmState.proven_knowledge_base || []);
+    const activeItem = frontier.find(item => item.status === 'IN_PROGRESS');
+    const readyItem = frontier.find(item =>
+      item.status === 'QUEUED' &&
+      (item.dependencies || []).every(dependency => provenIds.has(dependency))
+    );
+    const queuedItems = frontier.filter(item => item.status === 'QUEUED');
+    const stoppedItems = frontier.filter(item =>
+      !provenStatuses.has(item.status) && !['QUEUED', 'IN_PROGRESS'].includes(item.status)
+    );
+    const cycles = Array.isArray(pmState.daily_cycles) ? pmState.daily_cycles : [];
+    const lastCycle = cycles.length ? cycles[cycles.length - 1] : null;
+    const lastCertifiedId = lastCycle?.certified_items?.[0] || (pmState.proven_knowledge_base || []).at(-1);
+    const lastItem = frontier.find(item => item.id === lastCertifiedId) || null;
+    const latestVolume = dispatches.find(item => item.kind === 'volume') || null;
+    const focusItem = activeItem || readyItem || lastItem;
+    const focusLabel = focusItem ? `${focusItem.id} — ${focusItem.title}` : 'No frontier item selected';
+    const declaration = lastItem
+      ? `Continuum.${lastItem.lemma_name || lastItem.declaration_name || ''}`
+      : 'No exact declaration recorded';
+    const certificateId = lastItem?.last_telemetry?.certificate_id || '';
+    const latestPublication = latestVolume?.filename || lastCycle?.article || 'No volume recorded';
+    const currentCycle = Number(pmState.current_cycle || 1);
+    const pipelineState = activeItem ? 'Cycle open' : readyItem ? 'Ready' : 'Planning';
+
+    const agents = [
+      {
+        id: 'rm',
+        sequence: '01',
+        name: 'Research Manager',
+        role: 'Curriculum DAG & priority engine',
+        state: activeItem ? 'ACTIVE' : readyItem ? 'READY' : 'PLANNING',
+        doing: activeItem
+          ? `Coordinating the open cycle for ${activeItem.id}.`
+          : readyItem
+            ? `Preparing ${readyItem.id} for the next gated cycle.`
+            : 'Reviewing the roadmap for the next dependency-backed question.',
+        input: `${provenIds.size} certified items; ${queuedItems.length} queued; ${stoppedItems.length} stopped.`,
+        output: focusLabel,
+        evidence: activeItem ? 'Persistent state marks one item in progress.' : 'Derived from the public curriculum state.'
+      },
+      {
+        id: 'comp',
+        sequence: '02',
+        name: 'Computationalist',
+        role: 'Empirical scanner & counterexample gate',
+        state: activeItem ? 'CYCLE OPEN' : readyItem ? 'QUEUED' : 'STANDBY',
+        doing: activeItem
+          ? `The public snapshot shows ${activeItem.id} inside an open cycle; sub-stage timing is not exposed.`
+          : readyItem
+            ? `Waiting to scan ${readyItem.id} before proof planning.`
+            : 'No empirical scan is currently queued.',
+        input: focusItem?.empirical_task?.type || 'No empirical task selected',
+        output: lastCycle
+          ? `${lastCycle.empirical_tests || 0} empirical test${lastCycle.empirical_tests === 1 ? '' : 's'} recorded in cycle ${lastCycle.cycle}.`
+          : 'No completed empirical cycle recorded.',
+        evidence: 'Public cycle summaries expose test counts; detailed telemetry remains internal.'
+      },
+      {
+        id: 'strat',
+        sequence: '03',
+        name: 'Proof Strategist',
+        role: 'Exact proof planner',
+        state: activeItem ? 'CYCLE OPEN' : readyItem ? 'WAITING' : 'STANDBY',
+        doing: activeItem
+          ? `Preparing or checking the exact proof target for ${activeItem.id}.`
+          : readyItem
+            ? `Waiting for ${readyItem.id} to survive its empirical gate.`
+            : 'No proof decomposition is currently queued.',
+        input: focusItem ? `${focusItem.module} / ${focusItem.lemma_name || focusItem.declaration_name}` : 'No target selected',
+        output: lastItem ? `Latest completed target: ${declaration}.` : 'No completed proof target recorded.',
+        evidence: 'Module and declaration names come from the public curriculum mapping.'
+      },
+      {
+        id: 'form',
+        sequence: '04',
+        name: 'Formalizer',
+        role: 'Lean 4 theorem verifier',
+        state: activeItem ? 'CYCLE OPEN' : readyItem ? 'WAITING' : certificateId ? 'CERTIFIED' : 'STANDBY',
+        doing: activeItem
+          ? `The open cycle will require a package build and exact-declaration check for ${activeItem.id}.`
+          : readyItem
+            ? `Waiting for the proof plan for ${readyItem.id}.`
+            : 'Kernel idle after the latest accepted certificate.',
+        input: lastItem ? declaration : 'No declaration selected',
+        output: lastItem ? `${lastItem.id} is ${lastItem.status}.` : 'No certificate recorded.',
+        evidence: certificateId ? `Certificate ${certificateId.slice(0, 16)}…` : 'No certificate ID available.'
+      },
+      {
+        id: 'chron',
+        sequence: '05',
+        name: 'Scientific Chronicler',
+        role: 'Publication & public index',
+        state: activeItem ? 'WAITING' : latestVolume ? 'PUBLISHED' : 'STANDBY',
+        doing: activeItem
+          ? `Waiting for cycle ${currentCycle} to reach a recorded outcome.`
+          : latestVolume
+            ? `Latest public artifact: ${latestVolume.label} from ${latestVolume.date}.`
+            : 'No publication is available.',
+        input: lastCycle ? `Cycle ${lastCycle.cycle} outcome` : 'No cycle outcome',
+        output: latestPublication,
+        evidence: latestVolume ? `${latestVolume.status}; ${latestVolume.verified_lemmas || 0} verified declaration(s).` : 'No dispatch metadata available.'
+      }
+    ];
+
+    if (!agents.some(agent => agent.id === blackboardSelectedAgent)) {
+      blackboardSelectedAgent = 'rm';
+    }
+    const selected = agents.find(agent => agent.id === blackboardSelectedAgent);
+    const agentButtons = agents.map(agent => `
+      <button
+        class="blackboard-agent ${agent.id === selected.id ? 'selected' : ''}"
+        type="button"
+        data-agent-id="${agent.id}"
+        data-testid="blackboard-agent-${agent.id}"
+        aria-pressed="${agent.id === selected.id ? 'true' : 'false'}"
+      >
+        <span class="agent-sequence">${agent.sequence}</span>
+        <span class="agent-name">${escapeHtml(agent.name)}</span>
+        <span class="agent-state">${escapeHtml(agent.state)}</span>
+      </button>
+    `).join('');
+
+    const ledgerItems = dispatches.slice(0, 5).map(item => `
+      <li>
+        <span class="ledger-label">${escapeHtml(item.label || item.date)} · ${escapeHtml(item.status || item.kind)}</span>
+        <a class="ledger-title" href="/#post/${encodeURIComponent(item.filename)}">${escapeHtml(item.title)}</a>
+      </li>
+    `).join('') || '<li>No public dispatches recorded.</li>';
+
+    container.innerHTML = `
+      <section class="blackboard-shell" aria-labelledby="blackboard-title">
+        <div class="blackboard-header">
+          <div>
+            <p class="blackboard-eyebrow">Operational snapshot</p>
+            <h1 id="blackboard-title">Agent Blackboard</h1>
+            <p class="blackboard-kicker">Select a node to inspect its current assignment and latest public evidence.</p>
+          </div>
+          <button class="blackboard-refresh" id="blackboard-refresh" data-testid="blackboard-refresh" type="button">Refresh snapshot</button>
+        </div>
+
+        <div class="blackboard-metrics" aria-label="Pipeline summary">
+          <div class="blackboard-metric"><span class="blackboard-metric-label">Cycle</span><strong>#${String(currentCycle).padStart(2, '0')}</strong></div>
+          <div class="blackboard-metric"><span class="blackboard-metric-label">Certified</span><strong>${provenIds.size}</strong></div>
+          <div class="blackboard-metric"><span class="blackboard-metric-label">Queued</span><strong>${queuedItems.length}</strong></div>
+          <div class="blackboard-metric"><span class="blackboard-metric-label">Pipeline</span><strong>${escapeHtml(pipelineState)}</strong></div>
+        </div>
+
+        <div class="blackboard-stage">
+          <span class="blackboard-eyebrow">Research flow</span>
+          <div class="agent-flow" role="group" aria-label="Research agent pipeline">
+            ${agentButtons}
+          </div>
+        </div>
+
+        <div class="blackboard-grid">
+          <section class="agent-inspector" data-testid="blackboard-inspector" aria-live="polite">
+            <span class="blackboard-eyebrow">Agent ${selected.sequence} / ${escapeHtml(selected.state)}</span>
+            <h2>${escapeHtml(selected.name)}</h2>
+            <dl>
+              <dt>Role</dt><dd>${escapeHtml(selected.role)}</dd>
+              <dt>Now</dt><dd>${escapeHtml(selected.doing)}</dd>
+              <dt>Input</dt><dd>${escapeHtml(selected.input)}</dd>
+              <dt>Output</dt><dd>${escapeHtml(selected.output)}</dd>
+              <dt>Evidence</dt><dd>${escapeHtml(selected.evidence)}</dd>
+            </dl>
+          </section>
+          <aside class="blackboard-ledger" aria-label="Recent public cycle ledger">
+            <span class="blackboard-eyebrow">Recent ledger</span>
+            <h2>Last five dispatches</h2>
+            <ol>${ledgerItems}</ol>
+          </aside>
+        </div>
+
+        <p class="blackboard-footnote">Snapshot refreshed ${escapeHtml(new Date().toLocaleString())}. Activity is derived from public curriculum and dispatch state; private logs are not exposed.</p>
+      </section>
+    `;
+
+    container.querySelectorAll('[data-agent-id]').forEach(button => {
+      button.addEventListener('click', () => {
+        blackboardSelectedAgent = button.dataset.agentId;
+        const url = new URL(window.location.href);
+        url.searchParams.set('agent', blackboardSelectedAgent);
+        window.history.replaceState({}, '', url);
+        renderBlackboardPage();
+      });
+    });
+    bindBlackboardRefresh();
+  }
+
+  function bindBlackboardRefresh() {
+    const refreshButton = document.getElementById('blackboard-refresh');
+    if (!refreshButton) return;
+    refreshButton.addEventListener('click', async () => {
+      refreshButton.disabled = true;
+      refreshButton.textContent = 'Refreshing…';
+      await loadPublicSnapshot();
+      renderSidebarArchives();
+      renderBlackboardPage();
+    });
   }
 
   function applyMath(container) {

@@ -1,0 +1,337 @@
+{
+  "nProved": 0,
+  "total": 15,
+  "elapsed_sec": 422.46,
+  "results": [
+    {
+      "name": "w3_C0_14_0",
+      "L": 8,
+      "P": 48,
+      "distinctPins": 2,
+      "allCertified": false,
+      "pinCerts": [
+        {
+          "pin": 0,
+          "cert": null,
+          "hits": 0,
+          "lastEdges": "21:136828"
+        },
+        {
+          "pin": 1,
+          "cert": null,
+          "hits": 0,
+          "lastEdges": "22:136828"
+        }
+      ],
+      "sec": 19.04
+    },
+    {
+      "name": "w2_C33",
+      "L": 6,
+      "P": 12,
+      "distinctPins": 1,
+      "allCertified": false,
+      "pinCerts": [
+        {
+          "pin": 0,
+          "cert": null,
+          "hits": 0,
+          "lastEdges": "17:156993"
+        }
+      ],
+      "sec": 7.93
+    },
+    {
+      "name": "w6_L14_0_p56",
+      "L": 14,
+      "P": 56,
+      "distinctPins": 2,
+      "allCertified": false,
+      "pinCerts": [
+        {
+          "pin": 0,
+          "cert": null,
+          "hits": 0,
+          "lastEdges": "16:204212"
+        },
+        {
+          "pin": 1,
+          "cert": null,
+          "hits": 0,
+          "lastEdges": "16:204228"
+        }
+      ],
+      "sec": 31.48
+    },
+    {
+      "name": "w6_L14_2_p70",
+      "L": 14,
+      "P": 70,
+      "distinctPins": 2,
+      "allCertified": false,
+      "pinCerts": [
+        {
+          "pin": 0,
+          "cert": null,
+          "hits": 0,
+          "lastEdges": "15:202353"
+        },
+        {
+          "pin": 1,
+          "cert": null,
+          "hits": 0,
+          "lastEdges": "15:202343"
+        }
+      ],
+      "sec": 44.13
+    },
+    {
+      "name": "w6_L14_3_p84",
+      "L": 14,
+      "P": 84,
+      "distinctPins": 1,
+      "allCertified": false,
+      "pinCerts": [
+        {
+          "pin": 0,
+          "cert": null,
+          "hits": 0,
+          "lastEdges": "17:158296"
+        }
+      ],
+      "sec": 21.61
+    },
+    {
+      "name": "w6_L14_4_p147",
+      "L": 14,
+      "P": 147,
+      "distinctPins": 2,
+      "allCertified": false,
+      "pinCerts": [
+        {
+          "pin": 0,
+          "cert": null,
+          "hits": 0,
+          "lastEdges": "13:150086"
+        },
+        {
+          "pin": 1,
+          "cert": null,
+          "hits": 0,
+          "lastEdges": "13:150118"
+        }
+      ],
+      "sec": 33.06
+    },
+    {
+      "name": "L12_birth_1_p87",
+      "L": 12,
+      "P": 87,
+      "distinctPins": 4,
+      "allCertified": false,
+      "pinCerts": [
+        {
+          "pin": 0,
+          "cert": null,
+          "hits": 0,
+          "lastEdges": "13:139559"
+        },
+        {
+          "pin": 1,
+          "cert": null,
+          "hits": 0,
+          "lastEdges": "14:195734"
+        },
+        {
+          "pin": 2,
+          "cert": null,
+          "hits": 0,
+          "lastEdges": "13:139536"
+        },
+        {
+          "pin": 3,
+          "cert": null,
+          "hits": 0,
+          "lastEdges": "14:195718"
+        }
+      ],
+      "sec": 56.32
+    },
+    {
+      "name": "L8_birth_1_p48",
+      "L": 8,
+      "P": 48,
+      "distinctPins": 4,
+      "allCertified": false,
+      "pinCerts": [
+        {
+          "pin": 0,
+          "cert": null,
+          "hits": 0,
+          "lastEdges": "15:141999"
+        },
+        {
+          "pin": 1,
+          "cert": null,
+          "hits": 0,
+          "lastEdges": "16:147899"
+        },
+        {
+          "pin": 2,
+          "cert": null,
+          "hits": 0,
+          "lastEdges": "17:170435"
+        },
+        {
+          "pin": 3,
+          "cert": null,
+          "hits": 0,
+          "lastEdges": "18:194712"
+        }
+      ],
+      "sec": 72.17
+    },
+    {
+      "name": "L8_birth_2_p48",
+      "L": 8,
+      "P": 48,
+      "distinctPins": 4,
+      "allCertified": false,
+      "pinCerts": [
+        {
+          "pin": 0,
+          "cert": null,
+          "hits": 0,
+          "lastEdges": "18:194712"
+        },
+        {
+          "pin": 1,
+          "cert": null,
+          "hits": 0,
+          "lastEdges": "15:142023"
+        },
+        {
+          "pin": 2,
+          "cert": null,
+          "hits": 0,
+          "lastEdges": "16:147921"
+        },
+        {
+          "pin": 3,
+          "cert": null,
+          "hits": 0,
+          "lastEdges": "17:170457"
+        }
+      ],
+      "sec": 49.29
+    },
+    {
+      "name": "L8_birth_14_p48",
+      "L": 8,
+      "P": 48,
+      "distinctPins": 1,
+      "allCertified": false,
+      "pinCerts": [
+        {
+          "pin": 0,
+          "cert": null,
+          "hits": 0,
+          "lastEdges": "11:199660"
+        }
+      ],
+      "sec": 10.01
+    },
+    {
+      "name": "L8_birth_15_p48",
+      "L": 8,
+      "P": 48,
+      "distinctPins": 1,
+      "allCertified": false,
+      "pinCerts": [
+        {
+          "pin": 0,
+          "cert": null,
+          "hits": 0,
+          "lastEdges": "11:199643"
+        }
+      ],
+      "sec": 11.21
+    },
+    {
+      "name": "L8_birth_18_p48",
+      "L": 8,
+      "P": 48,
+      "distinctPins": 2,
+      "allCertified": false,
+      "pinCerts": [
+        {
+          "pin": 0,
+          "cert": null,
+          "hits": 0,
+          "lastEdges": "13:208376"
+        },
+        {
+          "pin": 1,
+          "cert": null,
+          "hits": 0,
+          "lastEdges": "12:152041"
+        }
+      ],
+      "sec": 20.4
+    },
+    {
+      "name": "L8_birth_19_p48",
+      "L": 8,
+      "P": 48,
+      "distinctPins": 1,
+      "allCertified": false,
+      "pinCerts": [
+        {
+          "pin": 0,
+          "cert": null,
+          "hits": 0,
+          "lastEdges": "14:178794"
+        }
+      ],
+      "sec": 12.21
+    },
+    {
+      "name": "L8_birth_22_p48",
+      "L": 8,
+      "P": 48,
+      "distinctPins": 1,
+      "allCertified": false,
+      "pinCerts": [
+        {
+          "pin": 0,
+          "cert": null,
+          "hits": 0,
+          "lastEdges": "14:178830"
+        }
+      ],
+      "sec": 14.66
+    },
+    {
+      "name": "L8_birth_23_p48",
+      "L": 8,
+      "P": 48,
+      "distinctPins": 2,
+      "allCertified": false,
+      "pinCerts": [
+        {
+          "pin": 0,
+          "cert": null,
+          "hits": 0,
+          "lastEdges": "13:208405"
+        },
+        {
+          "pin": 1,
+          "cert": null,
+          "hits": 0,
+          "lastEdges": "12:152044"
+        }
+      ],
+      "sec": 18.85
+    }
+  ]
+}

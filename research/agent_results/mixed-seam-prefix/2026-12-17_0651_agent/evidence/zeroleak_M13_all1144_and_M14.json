@@ -1,0 +1,40 @@
+[
+  {
+    "batch_id": "zl20cyc_4w_close_M12_wo1_tsh3_only_t37_sh0",
+    "family": "w5_I0",
+    "M": 12,
+    "wo": 1,
+    "t_sh": 3,
+    "mode": "only_t37",
+    "n_exterior_states": 20,
+    "n_shards": 4,
+    "status": "unsat",
+    "wall_sec": 174.25,
+    "shards": [
+      {
+        "shard": "0_0",
+        "n_states": 5,
+        "status": "unsat",
+        "sec": 81.92
+      },
+      {
+        "shard": "0_1",
+        "n_states": 5,
+        "status": "unsat",
+        "sec": 74.58
+      },
+      {
+        "shard": "0_2",
+        "n_states": 5,
+        "status": "unsat",
+        "sec": 80.51
+      },
+      {
+        "shard": "0_3",
+        "n_states": 5,
+        "status": "unsat",
+        "sec": 86.01
+      }
+    ]
+  }
+]

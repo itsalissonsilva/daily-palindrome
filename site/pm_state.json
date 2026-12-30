@@ -1,34 +1,18 @@
 {
-  "project_name": "Research Collective",
-  "schema_version": 1,
-  "theme": "Palindromic Number Theory",
-  "current_cycle": 11,
+  "current_cycle": 94,
   "frontier": [
     {
       "id": "DEF-001",
       "title": "Digit and Palindrome Axiomatic Foundations",
-      "tier": 0,
       "status": "CERTIFIED_PROVEN",
-      "type": "definition",
       "module": "Common",
       "declaration_name": "IsPalindrome",
-      "dependencies": [],
-      "last_telemetry": {
-        "file": "Continuum\\Common.lean",
-        "status": "CERTIFIED_PROVEN",
-        "return_code": 0,
-        "raw_sorry_count": 0,
-        "compiler_output": "",
-        "verified": true
-      },
-      "retry_count": 0
+      "dependencies": []
     },
     {
       "id": "LEMMA-000",
       "title": "Single-digit numbers are palindromes in any valid base",
-      "tier": 1,
       "status": "CERTIFIED_PROVEN",
-      "type": "lemma",
       "module": "Common",
       "lemma_name": "single_digit_is_palindrome",
       "dependencies": [
@@ -36,153 +20,77 @@
       ],
       "empirical_task": {
         "type": "single_digit_check"
-      },
-      "last_telemetry": {
-        "file": "Continuum\\Common.lean",
-        "status": "CERTIFIED_PROVEN",
-        "return_code": 0,
-        "raw_sorry_count": 0,
-        "compiler_output": "",
-        "verified": true
-      },
-      "retry_count": 0
+      }
     },
     {
       "id": "LEMMA-001",
       "title": "Two-digit palindromes in base 10 are divisible by 11",
-      "tier": 1,
       "status": "CERTIFIED_PROVEN",
-      "type": "lemma",
       "module": "ParityDivisibility",
       "lemma_name": "two_digit_palindrome_div_11",
       "dependencies": [
         "DEF-001"
       ],
       "empirical_task": {
-        "type": "even_length_divisibility",
-        "base": 10,
-        "max_half_digits": 1
-      },
-      "last_telemetry": {
-        "file": "Continuum\\ParityDivisibility.lean",
-        "status": "CERTIFIED_PROVEN",
-        "return_code": 0,
-        "raw_sorry_count": 0,
-        "compiler_output": "",
-        "verified": true
-      },
-      "retry_count": 0
+        "type": "even_length_divisibility"
+      }
     },
     {
       "id": "LEMMA-002",
       "title": "Four-digit palindromes in base 10 are divisible by 11",
-      "tier": 1,
       "status": "CERTIFIED_PROVEN",
-      "type": "lemma",
       "module": "ParityDivisibility",
       "lemma_name": "four_digit_palindrome_div_11",
       "dependencies": [
         "DEF-001"
       ],
       "empirical_task": {
-        "type": "even_length_divisibility",
-        "base": 10,
-        "max_half_digits": 2
-      },
-      "last_telemetry": {
-        "file": "Continuum\\ParityDivisibility.lean",
-        "status": "CERTIFIED_PROVEN",
-        "return_code": 0,
-        "raw_sorry_count": 0,
-        "compiler_output": "",
-        "verified": true
-      },
-      "retry_count": 0
+        "type": "even_length_divisibility"
+      }
     },
     {
       "id": "LEMMA-003",
       "title": "Six-digit palindromes in base 10 are divisible by 11",
-      "tier": 1,
       "status": "CERTIFIED_PROVEN",
-      "type": "lemma",
       "module": "ParityDivisibility",
       "lemma_name": "six_digit_palindrome_div_11",
       "dependencies": [
         "DEF-001"
       ],
       "empirical_task": {
-        "type": "even_length_divisibility",
-        "base": 10,
-        "max_half_digits": 3
-      },
-      "last_telemetry": {
-        "file": "Continuum\\ParityDivisibility.lean",
-        "status": "CERTIFIED_PROVEN",
-        "return_code": 0,
-        "raw_sorry_count": 0,
-        "compiler_output": "",
-        "verified": true
-      },
-      "retry_count": 0
+        "type": "even_length_divisibility"
+      }
     },
     {
       "id": "LEMMA-004",
       "title": "General base-b two-digit palindromes are divisible by (b + 1)",
-      "tier": 1,
       "status": "CERTIFIED_PROVEN",
-      "type": "lemma",
       "module": "ParityDivisibility",
       "lemma_name": "base_b_two_digit_div",
       "dependencies": [
         "DEF-001"
       ],
       "empirical_task": {
-        "type": "even_length_divisibility",
-        "base": 2,
-        "max_half_digits": 1
-      },
-      "last_telemetry": {
-        "file": "Continuum\\ParityDivisibility.lean",
-        "status": "CERTIFIED_PROVEN",
-        "return_code": 0,
-        "raw_sorry_count": 0,
-        "compiler_output": "",
-        "verified": true
-      },
-      "retry_count": 0
+        "type": "even_length_divisibility"
+      }
     },
     {
       "id": "THM-001",
       "title": "11 is the unique two-digit palindromic prime in base 10",
-      "tier": 1,
       "status": "CERTIFIED_PROVEN",
-      "type": "theorem",
       "module": "ParityDivisibility",
       "lemma_name": "two_digit_prime_is_11",
       "dependencies": [
         "LEMMA-001"
       ],
       "empirical_task": {
-        "type": "even_length_palindromic_primes",
-        "base": 10,
-        "max_half_digits": 1
-      },
-      "last_telemetry": {
-        "file": "Continuum\\ParityDivisibility.lean",
-        "status": "CERTIFIED_PROVEN",
-        "return_code": 0,
-        "raw_sorry_count": 0,
-        "compiler_output": "",
-        "verified": true
-      },
-      "retry_count": 0
+        "type": "even_length_palindromic_primes"
+      }
     },
     {
       "id": "CONJ-002",
       "title": "Carrieless square identity for (10^k + 1)^2",
-      "tier": 2,
       "status": "CERTIFIED_PROVEN",
-      "type": "lemma",
       "module": "Powers",
       "lemma_name": "carrieless_square_identity",
       "dependencies": [
@@ -190,37 +98,16 @@
         "LEMMA-001"
       ],
       "empirical_task": {
-        "type": "carrieless_square_check",
-        "base": 10,
-        "max_exponent": 8
+        "type": "carrieless_square_check"
       },
       "last_telemetry": {
-        "file": "Continuum\\Powers.lean",
-        "status": "CERTIFIED_PROVEN",
-        "return_code": 0,
-        "verified": true,
-        "target_module": "Powers",
-        "target_declaration": "carrieless_square_identity",
-        "qualified_declaration": "Continuum.carrieless_square_identity",
-        "source_sha256": "853d0597a78c543e44a487221916a60a8b0405c878dc483fea381677e368d06e",
-        "lean_toolchain": "leanprover/lean4:v4.34.0",
-        "axiom_report": "Continuum.carrieless_square_identity (k : Nat) : (10 ^ k + 1) ^ 2 = 10 ^ (2 * k) + 2 * 10 ^ k + 1\n'Continuum.carrieless_square_identity' depends on axioms: [propext, Quot.sound]",
-        "axioms": [
-          "propext",
-          "Quot.sound"
-        ],
-        "unexpected_axioms": [],
-        "uses_sorry_axiom": false,
         "certificate_id": "6bc831c90e5560acfaceecd5422971f07e81c9b47243e69156662cc6d3f65bba"
-      },
-      "retry_count": 0
+      }
     },
     {
       "id": "CONJ-003",
       "title": "Single-digit numbers are sums of three base-b palindromes",
-      "tier": 3,
       "status": "CERTIFIED_PROVEN",
-      "type": "lemma",
       "module": "Additive",
       "lemma_name": "single_digit_sum_three_palindromes",
       "dependencies": [
@@ -230,136 +117,2142 @@
         "type": "single_digit_three_palindrome_sum"
       },
       "last_telemetry": {
-        "file": "Continuum\\Additive.lean",
-        "status": "CERTIFIED_PROVEN",
-        "return_code": 0,
-        "verified": true,
-        "target_module": "Additive",
-        "target_declaration": "single_digit_sum_three_palindromes",
-        "qualified_declaration": "Continuum.single_digit_sum_three_palindromes",
-        "source_sha256": "13f04d1a2a4f7e98f8c700a9db62ee56c59e11cbacf4c11b7ea602a0d0d1351f",
-        "lean_toolchain": "leanprover/lean4:v4.34.0",
-        "axiom_report": "Continuum.single_digit_sum_three_palindromes (base n : Nat) (hbase : base \u00e2\u2030\u00a5 2) (hn_pos : n > 0) (hn_lt : n < base) :\n  \u00e2\u02c6\u0192 x y z, Continuum.IsPalindrome base x \u00e2\u02c6\u00a7 Continuum.IsPalindrome base y \u00e2\u02c6\u00a7 Continuum.IsPalindrome base z \u00e2\u02c6\u00a7 n = x + y + z\n'Continuum.single_digit_sum_three_palindromes' depends on axioms: [propext, Quot.sound]",
-        "axioms": [
-          "propext",
-          "Quot.sound"
-        ],
-        "unexpected_axioms": [],
-        "uses_sorry_axiom": false,
         "certificate_id": "da7e8dd63d7a4a74495f978057d61f799f6f36a97f34cbe58322aaa521e11f86"
-      },
-      "retry_count": 0
+      }
     },
     {
       "id": "ENUM-001",
       "title": "The two-digit palindrome constructor is injective in every valid base",
-      "tier": 4,
       "status": "CERTIFIED_PROVEN",
-      "type": "lemma",
       "module": "Enumeration",
       "lemma_name": "two_digit_palindrome_constructor_injective",
       "dependencies": [
         "LEMMA-004"
       ],
       "empirical_task": {
-        "type": "two_digit_constructor_injective",
-        "min_base": 2,
-        "max_base": 16
+        "type": "two_digit_constructor_injective"
       },
-      "retry_count": 0,
       "last_telemetry": {
-        "file": "Continuum\\Enumeration.lean",
-        "status": "CERTIFIED_PROVEN",
-        "return_code": 0,
-        "verified": true,
-        "target_module": "Enumeration",
-        "target_declaration": "two_digit_palindrome_constructor_injective",
-        "qualified_declaration": "Continuum.two_digit_palindrome_constructor_injective",
-        "source_sha256": "6d884ad86663b7bca199d6ebca8247ef2d171478153eabe1dd78745ab1bbf8ac",
-        "lean_toolchain": "leanprover/lean4:v4.34.0",
-        "axiom_report": "Continuum.two_digit_palindrome_constructor_injective (base : Nat) (hbase : base \u00e2\u2030\u00a5 2) :\n  Function.Injective fun digit => base * digit + digit\n'Continuum.two_digit_palindrome_constructor_injective' depends on axioms: [propext, Quot.sound]",
-        "axioms": [
-          "propext",
-          "Quot.sound"
-        ],
-        "unexpected_axioms": [],
-        "uses_sorry_axiom": false,
         "certificate_id": "a6efe3b8744d6bb5443827d32019461b6c4e648010cacf81037db02575a3683c"
       }
     },
     {
       "id": "ENUM-002",
       "title": "The canonical two-digit palindrome construction yields b - 1 distinct values",
-      "tier": 5,
       "status": "CERTIFIED_PROVEN",
-      "type": "lemma",
       "module": "Enumeration",
       "lemma_name": "two_digit_palindrome_count",
       "dependencies": [
         "ENUM-001"
       ],
       "empirical_task": {
-        "type": "two_digit_palindrome_count",
-        "min_base": 2,
-        "max_base": 16
+        "type": "two_digit_palindrome_count"
       },
-      "retry_count": 0,
       "last_telemetry": {
-        "file": "Continuum\\Enumeration.lean",
-        "status": "CERTIFIED_PROVEN",
-        "return_code": 0,
-        "verified": true,
-        "target_module": "Enumeration",
-        "target_declaration": "two_digit_palindrome_count",
-        "qualified_declaration": "Continuum.two_digit_palindrome_count",
-        "source_sha256": "c1c7f23b3408b72abeee869853216da8a96d8992e72fa9422ff94fe87f5d33bf",
-        "lean_toolchain": "leanprover/lean4:v4.34.0",
-        "axiom_report": "Continuum.two_digit_palindrome_count (base : Nat) (hbase : base \u00e2\u2030\u00a5 2) :\n  (Continuum.twoDigitPalindromeValues base).length = base - 1 \u00e2\u02c6\u00a7 (Continuum.twoDigitPalindromeValues base).Nodup\n'Continuum.two_digit_palindrome_count' depends on axioms: [propext, Classical.choice, Quot.sound]",
-        "axioms": [
-          "propext",
-          "Classical.choice",
-          "Quot.sound"
-        ],
-        "unexpected_axioms": [],
-        "uses_sorry_axiom": false,
         "certificate_id": "9c0833e37b6fbae47f47f3e5475d4137862bab297b488eca6c47232712764e9e"
       }
     },
     {
       "id": "ENUM-003",
       "title": "The three-digit palindrome constructor uniquely determines both digits",
-      "tier": 6,
       "status": "CERTIFIED_PROVEN",
-      "type": "lemma",
       "module": "Enumeration",
       "lemma_name": "three_digit_palindrome_constructor_injective",
       "dependencies": [
         "ENUM-002"
       ],
       "empirical_task": {
-        "type": "three_digit_constructor_injective",
-        "min_base": 2,
-        "max_base": 16
+        "type": "three_digit_constructor_injective"
       },
-      "retry_count": 0,
       "last_telemetry": {
-        "file": "Continuum\\Enumeration.lean",
-        "status": "CERTIFIED_PROVEN",
-        "return_code": 0,
-        "verified": true,
-        "target_module": "Enumeration",
-        "target_declaration": "three_digit_palindrome_constructor_injective",
-        "qualified_declaration": "Continuum.three_digit_palindrome_constructor_injective",
-        "source_sha256": "fe6ec49fbac1dfea55968f4e1ebe9969446a85b03c63a9cad836fbd58376ceff",
-        "lean_toolchain": "leanprover/lean4:v4.34.0",
-        "axiom_report": "Continuum.three_digit_palindrome_constructor_injective (base : Nat) (hbase : base \u2265 2)\n  {leading\u2081 middle\u2081 leading\u2082 middle\u2082 : Nat} (hleading\u2081 : leading\u2081 < base) (hleading\u2082 : leading\u2082 < base)\n  (hvalue :\n    Continuum.threeDigitPalindromeValue base leading\u2081 middle\u2081 =\n      Continuum.threeDigitPalindromeValue base leading\u2082 middle\u2082) :\n  leading\u2081 = leading\u2082 \u2227 middle\u2081 = middle\u2082\n'Continuum.three_digit_palindrome_constructor_injective' depends on axioms: [propext, Quot.sound]",
-        "axioms": [
-          "propext",
-          "Quot.sound"
-        ],
-        "unexpected_axioms": [],
-        "uses_sorry_axiom": false,
         "certificate_id": "bdd819e4db7c9df6acc9b928ed1db085721698959c78475e7eda29c9ccd353a9"
+      }
+    },
+    {
+      "id": "ENUM-004",
+      "title": "Fixing the leading digit makes the three-digit constructor injective in the middle digit",
+      "status": "CERTIFIED_PROVEN",
+      "module": "Enumeration",
+      "lemma_name": "three_digit_middle_constructor_injective",
+      "dependencies": [
+        "ENUM-003"
+      ],
+      "empirical_task": {
+        "type": "three_digit_middle_constructor_injective"
+      },
+      "last_telemetry": {
+        "certificate_id": "a6ed4c4587d387817477968fb99bbc7bb16532098e3dcb3b703956b7875b4b3b"
+      }
+    },
+    {
+      "id": "ENUM-005",
+      "title": "Fixing the middle digit makes the three-digit constructor injective in the leading digit",
+      "status": "CERTIFIED_PROVEN",
+      "module": "Enumeration",
+      "lemma_name": "three_digit_leading_constructor_injective",
+      "dependencies": [
+        "ENUM-004"
+      ],
+      "empirical_task": {
+        "type": "three_digit_leading_constructor_injective"
+      },
+      "last_telemetry": {
+        "certificate_id": "fdc81d4d29a8eed3b5933b9ab29efafe8f4b7f4d3b5f8a728af77340ee7f4aad"
+      }
+    },
+    {
+      "id": "ENUM-006",
+      "title": "Each fixed valid leading digit yields b distinct three-digit palindromes",
+      "status": "CERTIFIED_PROVEN",
+      "module": "Enumeration",
+      "lemma_name": "three_digit_fixed_leading_count",
+      "dependencies": [
+        "ENUM-004",
+        "ENUM-005"
+      ],
+      "empirical_task": {
+        "type": "three_digit_fixed_leading_count"
+      },
+      "last_telemetry": {
+        "certificate_id": "408929f936602d0f3e483ef76517a60a21e16e2c5259aba3ce5ddda847902ff0"
+      }
+    },
+    {
+      "id": "ENUM-007",
+      "title": "All three-digit palindromes have b(b - 1) distinct canonical values",
+      "status": "CERTIFIED_PROVEN",
+      "module": "Enumeration",
+      "lemma_name": "three_digit_palindrome_count",
+      "dependencies": [
+        "ENUM-006"
+      ],
+      "empirical_task": {
+        "type": "three_digit_palindrome_count"
+      },
+      "last_telemetry": {
+        "certificate_id": "c8996839db6fbc2e46abdc9cf669c5d7df2036280fc5e3d4ee0cab6cba113cae"
+      }
+    },
+    {
+      "id": "ENUM-008",
+      "title": "The four-digit palindrome constructor uniquely determines both digits",
+      "status": "CERTIFIED_PROVEN",
+      "module": "Enumeration",
+      "lemma_name": "four_digit_palindrome_constructor_injective",
+      "dependencies": [
+        "ENUM-007"
+      ],
+      "empirical_task": {
+        "type": "four_digit_constructor_injective"
+      },
+      "last_telemetry": {
+        "certificate_id": "bb800eb05d7df57df86e27987e29e08b7b8560d7378fec3fac5ee2ada8659510"
+      }
+    },
+    {
+      "id": "ENUM-009",
+      "title": "Each fixed valid leading digit yields b distinct four-digit palindromes",
+      "status": "CERTIFIED_PROVEN",
+      "module": "Enumeration",
+      "lemma_name": "four_digit_fixed_leading_count",
+      "dependencies": [
+        "ENUM-008"
+      ],
+      "empirical_task": {
+        "type": "four_digit_fixed_leading_count"
+      },
+      "last_telemetry": {
+        "certificate_id": "95aa9357a14e67571536df36502fecb43544631ea62264ef78d83c957ecdc7d3"
+      }
+    },
+    {
+      "id": "ENUM-010",
+      "title": "All four-digit palindromes have b(b - 1) distinct canonical values",
+      "status": "CERTIFIED_PROVEN",
+      "module": "Enumeration",
+      "lemma_name": "four_digit_palindrome_count",
+      "dependencies": [
+        "ENUM-009"
+      ],
+      "empirical_task": {
+        "type": "four_digit_palindrome_count"
+      },
+      "last_telemetry": {
+        "certificate_id": "bee5287dc04ea8349f82a7dad2460651143c178ba3c000072c13d1f8e834c294"
+      }
+    },
+    {
+      "id": "ENUM-011",
+      "title": "The five-digit palindrome constructor uniquely determines its digits",
+      "status": "CERTIFIED_PROVEN",
+      "module": "Enumeration",
+      "lemma_name": "five_digit_palindrome_constructor_injective",
+      "dependencies": [
+        "ENUM-010"
+      ],
+      "empirical_task": {
+        "type": "five_digit_constructor_injective"
+      },
+      "last_telemetry": {
+        "certificate_id": "d2d4366904bf80162d738010550c668a5ba6d948fbc477d932ddf7ea8932d5b4"
+      }
+    },
+    {
+      "id": "ENUM-012",
+      "title": "Each fixed valid outer digit pair yields b distinct five-digit palindromes",
+      "status": "CERTIFIED_PROVEN",
+      "module": "Enumeration",
+      "lemma_name": "five_digit_fixed_outer_count",
+      "dependencies": [
+        "ENUM-011"
+      ],
+      "empirical_task": {
+        "type": "five_digit_fixed_outer_count"
+      },
+      "last_telemetry": {
+        "certificate_id": "75c2a3441ebaf2ede42d009e9611e6e21aaee13f2df72dd2c99b12bd937aba2d"
+      }
+    },
+    {
+      "id": "ENUM-013",
+      "title": "Each fixed valid leading digit yields b squared distinct five-digit palindromes",
+      "status": "CERTIFIED_PROVEN",
+      "module": "Enumeration",
+      "lemma_name": "five_digit_fixed_leading_count",
+      "dependencies": [
+        "ENUM-012"
+      ],
+      "empirical_task": {
+        "type": "five_digit_fixed_leading_count"
+      },
+      "last_telemetry": {
+        "certificate_id": "da3cec9f29c9729948e374ee8c62529618d1de8ac5e4404d1d7490c4892724da"
+      }
+    },
+    {
+      "id": "ENUM-014",
+      "title": "All five-digit palindromes have b squared times (b - 1) distinct canonical values",
+      "status": "CERTIFIED_PROVEN",
+      "module": "Enumeration",
+      "lemma_name": "five_digit_palindrome_count",
+      "dependencies": [
+        "ENUM-013"
+      ],
+      "empirical_task": {
+        "type": "five_digit_palindrome_count"
+      },
+      "last_telemetry": {
+        "certificate_id": "ae1aa3b4ff6b9978c8271f939ae310b5757fef262a02029e412d6a006861e002"
+      }
+    },
+    {
+      "id": "ENUM-015",
+      "title": "The six-digit palindrome constructor uniquely determines its three digits",
+      "status": "CERTIFIED_PROVEN",
+      "module": "Enumeration",
+      "lemma_name": "six_digit_palindrome_constructor_injective",
+      "dependencies": [
+        "ENUM-014"
+      ],
+      "empirical_task": {
+        "type": "six_digit_constructor_injective"
+      },
+      "last_telemetry": {
+        "certificate_id": "4700e974ecadff3a4ca32cae12c34af0de05f02c0d838916a0690865a30f3750"
+      }
+    },
+    {
+      "id": "ENUM-016",
+      "title": "Each fixed valid leading and inner digit pair yields b distinct six-digit palindromes",
+      "status": "CERTIFIED_PROVEN",
+      "module": "Enumeration",
+      "lemma_name": "six_digit_fixed_outer_count",
+      "dependencies": [
+        "ENUM-015"
+      ],
+      "empirical_task": {
+        "type": "six_digit_fixed_outer_count"
+      },
+      "last_telemetry": {
+        "certificate_id": "1dca223206e4fe53a1255db873946d40fb1b6f0d8e140e47dc52627d5357a43e"
+      }
+    },
+    {
+      "id": "ENUM-017",
+      "title": "Each fixed valid leading digit yields b squared distinct six-digit palindromes",
+      "status": "CERTIFIED_PROVEN",
+      "module": "Enumeration",
+      "lemma_name": "six_digit_fixed_leading_count",
+      "dependencies": [
+        "ENUM-016"
+      ],
+      "empirical_task": {
+        "type": "six_digit_fixed_leading_count"
+      },
+      "last_telemetry": {
+        "certificate_id": "b962c0248b51fd8a279d3f292d9a654e68ac6147bb6ccfa80858340e70392755"
+      }
+    },
+    {
+      "id": "ENUM-018",
+      "title": "All six-digit palindromes have b squared times (b - 1) distinct canonical values",
+      "status": "CERTIFIED_PROVEN",
+      "module": "Enumeration",
+      "lemma_name": "six_digit_palindrome_count",
+      "dependencies": [
+        "ENUM-017"
+      ],
+      "empirical_task": {
+        "type": "six_digit_palindrome_count"
+      },
+      "last_telemetry": {
+        "certificate_id": "204d44bc8031cf9a28433a9cd691587612153ef7dc349e5a34b794e6eab1648b"
+      }
+    },
+    {
+      "id": "ENUM-019",
+      "title": "There are exactly 900 distinct canonical six-digit decimal palindromes",
+      "status": "CERTIFIED_PROVEN",
+      "module": "Enumeration",
+      "lemma_name": "six_digit_decimal_palindrome_count",
+      "dependencies": [
+        "ENUM-018"
+      ],
+      "empirical_task": {
+        "type": "six_digit_decimal_palindrome_count"
+      },
+      "last_telemetry": {
+        "certificate_id": "74a144e9e36e8f81c81cfa94922675fc64b20bb61a82904bb12d6fc38b9e3d48"
+      }
+    },
+    {
+      "id": "ENUM-020",
+      "title": "All 900 canonical six-digit decimal palindromes are divisible by 11",
+      "status": "CERTIFIED_PROVEN",
+      "module": "Enumeration",
+      "lemma_name": "six_digit_decimal_palindrome_divisible_count",
+      "dependencies": [
+        "ENUM-019",
+        "LEMMA-003"
+      ],
+      "empirical_task": {
+        "type": "six_digit_decimal_palindrome_divisible_count"
+      },
+      "last_telemetry": {
+        "certificate_id": "d50b489fe41c1776619f1feb3894acd6e45dd63963eeefcb396935b01fcfbc1f"
+      }
+    },
+    {
+      "id": "ENUM-021",
+      "title": "There are exactly 90 distinct canonical four-digit decimal palindromes",
+      "status": "CERTIFIED_PROVEN",
+      "module": "Enumeration",
+      "lemma_name": "four_digit_decimal_palindrome_count",
+      "dependencies": [
+        "ENUM-010"
+      ],
+      "empirical_task": {
+        "type": "four_digit_decimal_palindrome_count"
+      },
+      "last_telemetry": {
+        "certificate_id": "91e45838ffc60c309ffbea5b42dc884ef0026ed30162743a0571e5c66dcd420a"
+      }
+    },
+    {
+      "id": "ENUM-022",
+      "title": "All 90 canonical four-digit decimal palindromes are divisible by 11",
+      "status": "CERTIFIED_PROVEN",
+      "module": "Enumeration",
+      "lemma_name": "four_digit_decimal_palindrome_divisible_count",
+      "dependencies": [
+        "ENUM-021",
+        "LEMMA-002"
+      ],
+      "empirical_task": {
+        "type": "four_digit_decimal_palindrome_divisible_count"
+      },
+      "last_telemetry": {
+        "certificate_id": "4bdcbc9ce0db03f4f5ca93e1e006db5b1e392fac9cac1f18ad3b87cf2c588403"
+      }
+    },
+    {
+      "id": "ENUM-023",
+      "title": "There are exactly nine distinct canonical two-digit decimal palindromes",
+      "status": "CERTIFIED_PROVEN",
+      "module": "Enumeration",
+      "lemma_name": "two_digit_decimal_palindrome_count",
+      "dependencies": [
+        "ENUM-002"
+      ],
+      "empirical_task": {
+        "type": "two_digit_decimal_palindrome_count"
+      },
+      "last_telemetry": {
+        "certificate_id": "8365cf342f5a96825b2e0b0d245ea36b2acdebe24c6b9169b7d806b871cb561d"
+      }
+    },
+    {
+      "id": "ENUM-024",
+      "title": "All nine canonical two-digit decimal palindromes are divisible by 11",
+      "status": "CERTIFIED_PROVEN",
+      "module": "Enumeration",
+      "lemma_name": "two_digit_decimal_palindrome_divisible_count",
+      "dependencies": [
+        "ENUM-023",
+        "LEMMA-001"
+      ],
+      "empirical_task": {
+        "type": "two_digit_decimal_palindrome_divisible_count"
+      },
+      "last_telemetry": {
+        "certificate_id": "0cac0ee4f9388248ff438d9ca74d8de9e8f2f6bef4284e2950a80e1724fbae85"
+      }
+    },
+    {
+      "id": "ENUM-025",
+      "title": "There are exactly 90 distinct canonical three-digit decimal palindromes",
+      "status": "CERTIFIED_PROVEN",
+      "module": "Enumeration",
+      "lemma_name": "three_digit_decimal_palindrome_count",
+      "dependencies": [
+        "ENUM-007"
+      ],
+      "empirical_task": {
+        "type": "three_digit_decimal_palindrome_count"
+      },
+      "last_telemetry": {
+        "certificate_id": "e4d8c538a2fab53ecd2c5da8e66bdaf8d75621a39ae3a02b8732e65b5c4ad938"
+      }
+    },
+    {
+      "id": "ENUM-026",
+      "title": "There are exactly 900 distinct canonical five-digit decimal palindromes",
+      "status": "CERTIFIED_PROVEN",
+      "module": "Enumeration",
+      "lemma_name": "five_digit_decimal_palindrome_count",
+      "dependencies": [
+        "ENUM-025",
+        "ENUM-014"
+      ],
+      "empirical_task": {
+        "type": "five_digit_decimal_palindrome_count"
+      },
+      "last_telemetry": {
+        "certificate_id": "a26ace6e04548b80ef769c4f1af444be0d38109014f2719e4d3fd06728866459"
+      }
+    },
+    {
+      "id": "ENUM-027",
+      "title": "Each nonzero decimal leading digit yields exactly 100 distinct five-digit palindromes",
+      "status": "CERTIFIED_PROVEN",
+      "module": "Enumeration",
+      "lemma_name": "five_digit_decimal_fixed_leading_count",
+      "dependencies": [
+        "ENUM-013",
+        "ENUM-026"
+      ],
+      "empirical_task": {
+        "type": "five_digit_decimal_fixed_leading_count"
+      },
+      "last_telemetry": {
+        "certificate_id": "28e869c0ef40c4588679d0bd7820b4b17c8b41f8f4a85855f1a7a59f6480c09f"
+      }
+    },
+    {
+      "id": "ENUM-028",
+      "title": "Each nonzero decimal leading digit yields exactly 100 distinct six-digit palindromes",
+      "status": "CERTIFIED_PROVEN",
+      "module": "Enumeration",
+      "lemma_name": "six_digit_decimal_fixed_leading_count",
+      "dependencies": [
+        "ENUM-027",
+        "ENUM-017"
+      ],
+      "empirical_task": {
+        "type": "six_digit_decimal_fixed_leading_count"
+      },
+      "last_telemetry": {
+        "certificate_id": "a8334ee24fe54e2cb3f646a88db354f858ac2bc86dc3f2c0609cf72eb358fb48"
+      }
+    },
+    {
+      "id": "ENUM-029",
+      "title": "Each nonzero decimal leading digit yields exactly ten distinct three-digit palindromes",
+      "status": "CERTIFIED_PROVEN",
+      "module": "Enumeration",
+      "lemma_name": "three_digit_decimal_fixed_leading_count",
+      "dependencies": [
+        "ENUM-006",
+        "ENUM-025"
+      ],
+      "empirical_task": {
+        "type": "three_digit_decimal_fixed_leading_count"
+      },
+      "last_telemetry": {
+        "certificate_id": "830246aef5a1b17bed87672cd8565c8218ebc217bba599e43f326512a425992b"
+      }
+    },
+    {
+      "id": "ENUM-030",
+      "title": "Each nonzero decimal leading digit yields exactly ten distinct four-digit palindromes",
+      "status": "CERTIFIED_PROVEN",
+      "module": "Enumeration",
+      "lemma_name": "four_digit_decimal_fixed_leading_count",
+      "dependencies": [
+        "ENUM-029",
+        "ENUM-009"
+      ],
+      "empirical_task": {
+        "type": "four_digit_decimal_fixed_leading_count"
+      },
+      "last_telemetry": {
+        "certificate_id": "9dcd1dfdf2be1829103d1d11773c4fa40cb2991a13a5cabba182c9a542ac369b"
+      }
+    },
+    {
+      "id": "ENUM-031",
+      "title": "Each nonzero decimal leading digit yields exactly one two-digit palindrome",
+      "status": "CERTIFIED_PROVEN",
+      "module": "Enumeration",
+      "lemma_name": "two_digit_decimal_fixed_leading_count",
+      "dependencies": [
+        "ENUM-023",
+        "ENUM-030"
+      ],
+      "empirical_task": {
+        "type": "two_digit_decimal_fixed_leading_count"
+      },
+      "last_telemetry": {
+        "certificate_id": "de83477191f9a6d179edc5138fb817699ff8654449626b3a665b8df631607a74"
+      }
+    },
+    {
+      "id": "ENUM-032",
+      "title": "Each decimal middle digit yields exactly nine distinct three-digit palindromes",
+      "status": "CERTIFIED_PROVEN",
+      "module": "Enumeration",
+      "lemma_name": "three_digit_decimal_fixed_middle_count",
+      "dependencies": [
+        "ENUM-031",
+        "ENUM-005",
+        "ENUM-025"
+      ],
+      "empirical_task": {
+        "type": "three_digit_decimal_fixed_middle_count"
+      },
+      "last_telemetry": {
+        "certificate_id": "cf4aa909d26d02b8d7130e3b3593f46e499f44fc9b600366b84d376d19ae9ce8"
+      }
+    },
+    {
+      "id": "ENUM-033",
+      "title": "Each decimal inner digit yields exactly nine distinct four-digit palindromes",
+      "status": "CERTIFIED_PROVEN",
+      "module": "Enumeration",
+      "lemma_name": "four_digit_decimal_fixed_inner_count",
+      "dependencies": [
+        "ENUM-032",
+        "ENUM-008",
+        "ENUM-021"
+      ],
+      "empirical_task": {
+        "type": "four_digit_decimal_fixed_inner_count"
+      },
+      "last_telemetry": {
+        "certificate_id": "7b6597134d336c219c6c0c30a6f74924fbc5fd5b7ccc6043cbd1f18d4ec21d77"
+      }
+    },
+    {
+      "id": "ENUM-034",
+      "title": "Each fixed decimal inner and middle digit pair yields exactly nine distinct five-digit palindromes",
+      "status": "CERTIFIED_PROVEN",
+      "module": "Enumeration",
+      "lemma_name": "five_digit_decimal_fixed_inner_middle_count",
+      "dependencies": [
+        "ENUM-033",
+        "ENUM-011",
+        "ENUM-026"
+      ],
+      "empirical_task": {
+        "type": "five_digit_decimal_fixed_inner_middle_count"
+      },
+      "last_telemetry": {
+        "certificate_id": "b8afd40e4f303ef3302b206cfeff6bfed3fd17107c96b5e9c82e8e27bc1703cd"
+      }
+    },
+    {
+      "id": "ENUM-035",
+      "title": "Each fixed decimal inner and middle digit pair yields exactly nine distinct six-digit palindromes",
+      "status": "CERTIFIED_PROVEN",
+      "module": "Enumeration",
+      "lemma_name": "six_digit_decimal_fixed_inner_middle_count",
+      "dependencies": [
+        "ENUM-034",
+        "ENUM-015",
+        "ENUM-028"
+      ],
+      "empirical_task": {
+        "type": "six_digit_decimal_fixed_inner_middle_count"
+      },
+      "last_telemetry": {
+        "certificate_id": "3e0599bb4fc646804f3c9e8491ea2ec8796b395bee3facf2e30e8ff22666bb8c"
+      }
+    },
+    {
+      "id": "ENUM-036",
+      "title": "Each fixed nonzero decimal leading and inner digit pair yields exactly ten distinct five-digit palindromes",
+      "status": "CERTIFIED_PROVEN",
+      "module": "Enumeration",
+      "lemma_name": "five_digit_decimal_fixed_outer_count",
+      "dependencies": [
+        "ENUM-012",
+        "ENUM-027",
+        "ENUM-035"
+      ],
+      "empirical_task": {
+        "type": "five_digit_decimal_fixed_outer_count"
+      },
+      "last_telemetry": {
+        "certificate_id": "159e465b832b9a9167e2728de0aaa1c62d84dba9339dc6cf6bd0e6b69c73e921"
+      }
+    },
+    {
+      "id": "ENUM-037",
+      "title": "Each fixed nonzero decimal leading and inner digit pair yields exactly ten distinct six-digit palindromes",
+      "status": "CERTIFIED_PROVEN",
+      "module": "Enumeration",
+      "lemma_name": "six_digit_decimal_fixed_outer_count",
+      "dependencies": [
+        "ENUM-036",
+        "ENUM-016",
+        "ENUM-035"
+      ],
+      "empirical_task": {
+        "type": "six_digit_decimal_fixed_outer_count"
+      },
+      "last_telemetry": {
+        "certificate_id": "0801adfd55770d891cde1fbf21504dfa290da1720508279ba343a3097feb03ec"
+      }
+    },
+    {
+      "id": "ENUM-038",
+      "title": "Each fixed nonzero leading and middle decimal digit pair determines one three-digit palindrome",
+      "status": "CERTIFIED_PROVEN",
+      "module": "Enumeration",
+      "lemma_name": "three_digit_decimal_fixed_digits_count",
+      "dependencies": [
+        "ENUM-029",
+        "ENUM-032"
+      ],
+      "empirical_task": {
+        "type": "three_digit_decimal_fixed_digits_count"
+      },
+      "last_telemetry": {
+        "certificate_id": "c34b41902e93b329fbc0a598dac0c3e341ef6d270ef42cc9d4c69a1292c209e6"
+      }
+    },
+    {
+      "id": "ENUM-039",
+      "title": "Each fixed nonzero leading and inner decimal digit pair determines one four-digit palindrome",
+      "status": "CERTIFIED_PROVEN",
+      "module": "Enumeration",
+      "lemma_name": "four_digit_decimal_fixed_digits_count",
+      "dependencies": [
+        "ENUM-038",
+        "ENUM-030",
+        "ENUM-033"
+      ],
+      "empirical_task": {
+        "type": "four_digit_decimal_fixed_digits_count"
+      },
+      "last_telemetry": {
+        "certificate_id": "482d6ef538eecb3b909a9f573d59695e205247790364863abc30fc9a05e6d631"
+      }
+    },
+    {
+      "id": "ENUM-040",
+      "title": "Each fixed nonzero leading, inner, and middle decimal digit triple determines one five-digit palindrome",
+      "status": "CERTIFIED_PROVEN",
+      "module": "Enumeration",
+      "lemma_name": "five_digit_decimal_fixed_digits_count",
+      "dependencies": [
+        "ENUM-039",
+        "ENUM-034",
+        "ENUM-036"
+      ],
+      "empirical_task": {
+        "type": "five_digit_decimal_fixed_digits_count"
+      },
+      "last_telemetry": {
+        "certificate_id": "e4c8363807fd63c57a2e4805f1488cc970bc87fead97554ed88a8a9f4732c5da"
+      }
+    },
+    {
+      "id": "ENUM-041",
+      "title": "Each fixed nonzero leading, inner, and middle decimal digit triple determines one six-digit palindrome",
+      "status": "CERTIFIED_PROVEN",
+      "module": "Enumeration",
+      "lemma_name": "six_digit_decimal_fixed_digits_count",
+      "dependencies": [
+        "ENUM-040",
+        "ENUM-035",
+        "ENUM-037"
+      ],
+      "empirical_task": {
+        "type": "six_digit_decimal_fixed_digits_count"
+      },
+      "last_telemetry": {
+        "certificate_id": "5e69e1af8cd5c173e3def3eef29ac98e8bee272d92fbedb0f1d94f93fbfb722f"
+      }
+    },
+    {
+      "id": "ENUM-042",
+      "title": "Each fixed middle digit in base b yields b - 1 distinct three-digit palindromes",
+      "status": "CERTIFIED_PROVEN",
+      "module": "Enumeration",
+      "lemma_name": "three_digit_fixed_middle_count",
+      "dependencies": [
+        "ENUM-005",
+        "ENUM-032",
+        "ENUM-041"
+      ],
+      "empirical_task": {
+        "type": "three_digit_fixed_middle_count"
+      },
+      "last_telemetry": {
+        "certificate_id": "fc4eba94580b79732b3c5a2e1ab42bfcbbedb841428417c1926478a817f7eeaf"
+      }
+    },
+    {
+      "id": "ENUM-043",
+      "title": "Each fixed inner digit in base b yields b - 1 distinct four-digit palindromes",
+      "status": "CERTIFIED_PROVEN",
+      "module": "Enumeration",
+      "lemma_name": "four_digit_fixed_inner_count",
+      "dependencies": [
+        "ENUM-042",
+        "ENUM-008",
+        "ENUM-033"
+      ],
+      "empirical_task": {
+        "type": "four_digit_fixed_inner_count"
+      },
+      "last_telemetry": {
+        "certificate_id": "5a25f2c2fb53076d7e9f6dad5c4ff84fdbf88d50c3ab68ccab6b411bb9a155b7"
+      }
+    },
+    {
+      "id": "ENUM-044",
+      "title": "Each fixed valid leading and middle digit pair in base b determines one three-digit palindrome",
+      "status": "CERTIFIED_PROVEN",
+      "module": "Enumeration",
+      "lemma_name": "three_digit_fixed_digits_count",
+      "dependencies": [
+        "ENUM-042",
+        "ENUM-038"
+      ],
+      "empirical_task": {
+        "type": "three_digit_fixed_digits_count"
+      },
+      "last_telemetry": {
+        "certificate_id": "40cd07cecfda5a38397e2c835c80df5cc6f19fe218605fdecc7db7f8a95982c8"
+      }
+    },
+    {
+      "id": "ENUM-045",
+      "title": "Each fixed valid leading and inner digit pair in base b determines one four-digit palindrome",
+      "status": "CERTIFIED_PROVEN",
+      "module": "Enumeration",
+      "lemma_name": "four_digit_fixed_digits_count",
+      "dependencies": [
+        "ENUM-044",
+        "ENUM-043",
+        "ENUM-039"
+      ],
+      "empirical_task": {
+        "type": "four_digit_fixed_digits_count"
+      },
+      "last_telemetry": {
+        "certificate_id": "ff6c39cb15d6738a3a9ce1c1d4827c66f586f4930570fab69006555614c9510b"
+      }
+    },
+    {
+      "id": "ENUM-046",
+      "title": "Each fixed valid leading, inner, and middle digit triple in base b determines one five-digit palindrome",
+      "status": "CERTIFIED_PROVEN",
+      "module": "Enumeration",
+      "lemma_name": "five_digit_fixed_digits_count",
+      "dependencies": [
+        "ENUM-045",
+        "ENUM-040",
+        "ENUM-034"
+      ],
+      "empirical_task": {
+        "type": "five_digit_fixed_digits_count"
+      },
+      "last_telemetry": {
+        "certificate_id": "12a2630af54347b066245742893de5774fb5ee684976b5dcdca220aca9ca8ca4"
+      }
+    },
+    {
+      "id": "ENUM-047",
+      "title": "Each fixed valid leading, inner, and middle digit triple in base b determines one six-digit palindrome",
+      "status": "CERTIFIED_PROVEN",
+      "module": "Enumeration",
+      "lemma_name": "six_digit_fixed_digits_count",
+      "dependencies": [
+        "ENUM-046",
+        "ENUM-041",
+        "ENUM-035"
+      ],
+      "empirical_task": {
+        "type": "six_digit_fixed_digits_count"
+      },
+      "last_telemetry": {
+        "certificate_id": "3dd838027b263aa0fa1db3aec4fedd8fefe01ed7911f4bfd7573e312284007c9"
+      }
+    },
+    {
+      "id": "ENUM-048",
+      "title": "Each valid leading digit in base b determines one two-digit palindrome",
+      "status": "CERTIFIED_PROVEN",
+      "module": "Enumeration",
+      "lemma_name": "two_digit_fixed_leading_count",
+      "dependencies": [
+        "ENUM-001",
+        "ENUM-031"
+      ],
+      "empirical_task": {
+        "type": "two_digit_fixed_leading_count"
+      },
+      "last_telemetry": {
+        "certificate_id": "b10c6e7ea0ed6c5f96d0e7111c99b3d2c2bc8642beaecbb1c985d0a24430ad2a"
+      }
+    },
+    {
+      "id": "ENUM-049",
+      "title": "Each fixed inner and middle digit pair in base b yields b - 1 distinct five-digit palindromes",
+      "status": "CERTIFIED_PROVEN",
+      "module": "Enumeration",
+      "lemma_name": "five_digit_fixed_inner_middle_count",
+      "dependencies": [
+        "ENUM-048",
+        "ENUM-034",
+        "ENUM-011"
+      ],
+      "empirical_task": {
+        "type": "five_digit_fixed_inner_middle_count"
+      },
+      "last_telemetry": {
+        "certificate_id": "900b84f4d0d6c5282d214b9e055cb738eea6048ac8f31e6fcccb8cd35492c1d8"
+      }
+    },
+    {
+      "id": "ENUM-050",
+      "title": "Each fixed inner and middle digit pair in base b yields b - 1 distinct six-digit palindromes",
+      "status": "CERTIFIED_PROVEN",
+      "module": "Enumeration",
+      "lemma_name": "six_digit_fixed_inner_middle_count",
+      "dependencies": [
+        "ENUM-049",
+        "ENUM-047",
+        "ENUM-015"
+      ],
+      "empirical_task": {
+        "type": "six_digit_fixed_inner_middle_count"
+      },
+      "last_telemetry": {
+        "certificate_id": "8c8de07a0a82855ac77096de6537d7d814a055247962d0705a4217f1d9188365"
+      }
+    },
+    {
+      "id": "ENUM-051",
+      "title": "Each fixed inner digit in base b yields b(b - 1) distinct six-digit palindromes",
+      "status": "CERTIFIED_PROVEN",
+      "module": "Enumeration",
+      "lemma_name": "six_digit_fixed_inner_count",
+      "dependencies": [
+        "ENUM-050",
+        "ENUM-028"
+      ],
+      "empirical_task": {
+        "type": "six_digit_fixed_inner_count"
+      },
+      "last_telemetry": {
+        "certificate_id": "d4919f15d28cd9a58b4fac18cf4d9bda8bac91efdc87c1a6a5eb7f985fdcbf95"
+      }
+    },
+    {
+      "id": "ENUM-052",
+      "title": "Each fixed inner digit in base b yields b(b - 1) distinct five-digit palindromes",
+      "status": "CERTIFIED_PROVEN",
+      "module": "Enumeration",
+      "lemma_name": "five_digit_fixed_inner_count",
+      "dependencies": [
+        "ENUM-049",
+        "ENUM-051"
+      ],
+      "empirical_task": {
+        "type": "five_digit_fixed_inner_count"
+      },
+      "last_telemetry": {
+        "certificate_id": "0243a9c4e2c5e9dbc4fabfe2b4a83dc155aa17e101b23dd9181f7f80baa46593"
+      }
+    },
+    {
+      "id": "ENUM-053",
+      "title": "Each fixed middle digit in base b yields b(b - 1) distinct five-digit palindromes",
+      "status": "CERTIFIED_PROVEN",
+      "module": "Enumeration",
+      "lemma_name": "five_digit_fixed_middle_count",
+      "dependencies": [
+        "ENUM-052",
+        "ENUM-046"
+      ],
+      "empirical_task": {
+        "type": "five_digit_fixed_middle_count"
+      },
+      "last_telemetry": {
+        "certificate_id": "f0fadd605f1101f08fb9f7484b31b38e3736eedcfc12b09f7eea6f8c34fa0528"
+      }
+    },
+    {
+      "id": "ENUM-054",
+      "title": "Each fixed middle digit in base b yields b(b - 1) distinct six-digit palindromes",
+      "status": "CERTIFIED_PROVEN",
+      "module": "Enumeration",
+      "lemma_name": "six_digit_fixed_middle_count",
+      "dependencies": [
+        "ENUM-053",
+        "ENUM-050"
+      ],
+      "empirical_task": {
+        "type": "six_digit_fixed_middle_count"
+      },
+      "last_telemetry": {
+        "certificate_id": "d67080569df47225c924943096efbb2d0363586a5bff7341e3996517ebd9efb1"
+      }
+    },
+    {
+      "id": "ENUM-055",
+      "title": "Each decimal middle digit yields exactly 90 five-digit palindromes",
+      "status": "CERTIFIED_PROVEN",
+      "module": "Enumeration",
+      "lemma_name": "five_digit_decimal_fixed_middle_count",
+      "dependencies": [
+        "ENUM-053",
+        "ENUM-026"
+      ],
+      "empirical_task": {
+        "type": "five_digit_decimal_fixed_middle_count"
+      },
+      "last_telemetry": {
+        "certificate_id": "1dfb8b9b8d539d0fea818cfa6c8fa3ffac887b0080fbf1466eeb728480328dad"
+      }
+    },
+    {
+      "id": "ENUM-056",
+      "title": "Each decimal middle digit yields exactly 90 six-digit palindromes",
+      "status": "CERTIFIED_PROVEN",
+      "module": "Enumeration",
+      "lemma_name": "six_digit_decimal_fixed_middle_count",
+      "dependencies": [
+        "ENUM-055",
+        "ENUM-054",
+        "ENUM-019"
+      ],
+      "empirical_task": {
+        "type": "six_digit_decimal_fixed_middle_count"
+      },
+      "last_telemetry": {
+        "certificate_id": "04adfc666904ccb4968811b983506f149dc8fe81ccb67f9ab2af9dc8c8dc860a"
+      }
+    },
+    {
+      "id": "ENUM-057",
+      "title": "Each decimal inner digit yields exactly 90 five-digit palindromes",
+      "status": "CERTIFIED_PROVEN",
+      "module": "Enumeration",
+      "lemma_name": "five_digit_decimal_fixed_inner_count",
+      "dependencies": [
+        "ENUM-052",
+        "ENUM-056"
+      ],
+      "empirical_task": {
+        "type": "five_digit_decimal_fixed_inner_count"
+      },
+      "last_telemetry": {
+        "certificate_id": "285b764dc11b3474fa249a5f9ba25d9dd2a1f19b278876e689ae00b2e30c48ae"
+      }
+    },
+    {
+      "id": "ENUM-058",
+      "title": "Each decimal inner digit yields exactly 90 six-digit palindromes",
+      "status": "CERTIFIED_PROVEN",
+      "module": "Enumeration",
+      "lemma_name": "six_digit_decimal_fixed_inner_count",
+      "dependencies": [
+        "ENUM-051",
+        "ENUM-057"
+      ],
+      "empirical_task": {
+        "type": "six_digit_decimal_fixed_inner_count"
+      },
+      "last_telemetry": {
+        "certificate_id": "cfc3fd3cec91c002c005cb888f50ded33d6dc19a70c5fa3f527ec45b789dc744"
+      }
+    },
+    {
+      "id": "ENUM-059",
+      "title": "Each fixed leading and middle digit gives b distinct five-digit palindromes",
+      "status": "CERTIFIED_PROVEN",
+      "module": "Enumeration",
+      "lemma_name": "five_digit_fixed_leading_middle_count",
+      "dependencies": [
+        "ENUM-058",
+        "ENUM-011"
+      ],
+      "empirical_task": {
+        "type": "five_digit_fixed_leading_middle_count"
+      },
+      "last_telemetry": {
+        "certificate_id": "5edca0a39befc75a3020053bd4a3a52ed0ff4f45314397ad4fc1d327ff542b2c"
+      }
+    },
+    {
+      "id": "ENUM-060",
+      "title": "Each fixed decimal leading and middle digit gives ten five-digit palindromes",
+      "status": "CERTIFIED_PROVEN",
+      "module": "Enumeration",
+      "lemma_name": "five_digit_decimal_fixed_leading_middle_count",
+      "dependencies": [
+        "ENUM-059"
+      ],
+      "empirical_task": {
+        "type": "five_digit_decimal_fixed_leading_middle_count"
+      },
+      "last_telemetry": {
+        "certificate_id": "6f71413aa6be1b19c624151e84b5a7023e4976d6cbcaa50e8c731ae0bbe6df14"
+      }
+    },
+    {
+      "id": "ENUM-061",
+      "title": "Each fixed leading and middle digit gives b distinct six-digit palindromes",
+      "status": "CERTIFIED_PROVEN",
+      "module": "Enumeration",
+      "lemma_name": "six_digit_fixed_leading_middle_count",
+      "dependencies": [
+        "ENUM-060",
+        "ENUM-015"
+      ],
+      "empirical_task": {
+        "type": "six_digit_fixed_leading_middle_count"
+      },
+      "last_telemetry": {
+        "certificate_id": "56e340e9c1b46b07d1c95d95de67064de0fcffc3a9c8c5cadd6900b01be504d1"
+      }
+    },
+    {
+      "id": "ENUM-062",
+      "title": "Each fixed decimal leading and middle digit gives ten six-digit palindromes",
+      "status": "CERTIFIED_PROVEN",
+      "module": "Enumeration",
+      "lemma_name": "six_digit_decimal_fixed_leading_middle_count",
+      "dependencies": [
+        "ENUM-061"
+      ],
+      "empirical_task": {
+        "type": "six_digit_decimal_fixed_leading_middle_count"
+      },
+      "last_telemetry": {
+        "certificate_id": "492fe0306c0e40b4b48a6dcc5609e6b81eedfa27a5eb2db8bb517e86ad48a56b"
+      }
+    },
+    {
+      "id": "ENUM-063",
+      "title": "Each valid four-digit prefix determines one seven-digit palindrome in base b",
+      "status": "CERTIFIED_PROVEN",
+      "module": "Enumeration",
+      "lemma_name": "seven_digit_fixed_digits_count",
+      "dependencies": [
+        "ENUM-062",
+        "ENUM-047"
+      ],
+      "empirical_task": {
+        "type": "seven_digit_fixed_digits_count"
+      },
+      "last_telemetry": {
+        "certificate_id": "134e6ee8ea9e6f468068a761988d6ed72565e928d14de8b7d66aeafb1ca896e9"
+      }
+    },
+    {
+      "id": "ENUM-064",
+      "title": "Each valid four-digit decimal prefix determines one seven-digit palindrome",
+      "status": "CERTIFIED_PROVEN",
+      "module": "Enumeration",
+      "lemma_name": "seven_digit_decimal_fixed_digits_count",
+      "dependencies": [
+        "ENUM-063"
+      ],
+      "empirical_task": {
+        "type": "seven_digit_decimal_fixed_digits_count"
+      },
+      "last_telemetry": {
+        "certificate_id": "85f5e7886fb9e509544b56f932445cb3bd2157200179c5d905e2b05cbc584495"
+      }
+    },
+    {
+      "id": "ENUM-065",
+      "title": "The last digit of a seven-digit palindrome equals its leading digit in base b",
+      "status": "CERTIFIED_PROVEN",
+      "module": "Enumeration",
+      "lemma_name": "seven_digit_last_digit",
+      "dependencies": [
+        "ENUM-063"
+      ],
+      "empirical_task": {
+        "type": "seven_digit_last_digit"
+      },
+      "last_telemetry": {
+        "certificate_id": "8849536f7eeb2260b402411fc9b677983c901beef9e603a9214c13fd978255eb"
+      }
+    },
+    {
+      "id": "ENUM-066",
+      "title": "The last decimal digit of a seven-digit palindrome equals its leading digit",
+      "status": "CERTIFIED_PROVEN",
+      "module": "Enumeration",
+      "lemma_name": "seven_digit_decimal_last_digit",
+      "dependencies": [
+        "ENUM-065"
+      ],
+      "empirical_task": {
+        "type": "seven_digit_decimal_last_digit"
+      },
+      "last_telemetry": {
+        "certificate_id": "d7ef47e962d47af6c54496a8f205fe29850e05b0e3b6771a7695eeabb4986dfc"
+      }
+    },
+    {
+      "id": "ENUM-067",
+      "title": "The last digit of a seven-digit palindrome is nonzero in every valid base",
+      "status": "CERTIFIED_PROVEN",
+      "module": "Enumeration",
+      "lemma_name": "seven_digit_last_digit_nonzero",
+      "dependencies": [
+        "ENUM-065"
+      ],
+      "empirical_task": {
+        "type": "seven_digit_last_digit_nonzero"
+      },
+      "last_telemetry": {
+        "certificate_id": "cb5106f7dbb13e8cfdf1bfe006bbea46eebe13029546b3869e715e558730da3a"
+      }
+    },
+    {
+      "id": "ENUM-068",
+      "title": "The last decimal digit of a seven-digit palindrome is nonzero",
+      "status": "CERTIFIED_PROVEN",
+      "module": "Enumeration",
+      "lemma_name": "seven_digit_decimal_last_digit_nonzero",
+      "dependencies": [
+        "ENUM-067"
+      ],
+      "empirical_task": {
+        "type": "seven_digit_decimal_last_digit_nonzero"
+      },
+      "last_telemetry": {
+        "certificate_id": "b9f8b1f0ab5b44d1d21c428d75bd23b063b52b2e015ef5766ce3847d9de5b8f9"
+      }
+    },
+    {
+      "id": "ENUM-069",
+      "title": "Every valid seven-digit palindrome has positive value in base b",
+      "status": "CERTIFIED_PROVEN",
+      "module": "Enumeration",
+      "lemma_name": "seven_digit_value_positive",
+      "dependencies": [
+        "ENUM-067"
+      ],
+      "empirical_task": {
+        "type": "seven_digit_value_positive"
+      },
+      "last_telemetry": {
+        "certificate_id": "908db5c27c79c692da3def9fa3da354c65f1c1672c459a4893d69470f6f142d2"
+      }
+    },
+    {
+      "id": "ENUM-070",
+      "title": "Every valid seven-digit decimal palindrome has positive value",
+      "status": "CERTIFIED_PROVEN",
+      "module": "Enumeration",
+      "lemma_name": "seven_digit_decimal_value_positive",
+      "dependencies": [
+        "ENUM-069"
+      ],
+      "empirical_task": {
+        "type": "seven_digit_decimal_value_positive"
+      },
+      "last_telemetry": {
+        "certificate_id": "574ff728cc79007093007d3b2fe89280332369aa296e905226463293715f6abb"
+      }
+    },
+    {
+      "id": "ENUM-071",
+      "title": "Every valid seven-digit palindrome is at least its base",
+      "status": "CERTIFIED_PROVEN",
+      "module": "Enumeration",
+      "lemma_name": "seven_digit_value_at_least_base",
+      "dependencies": [
+        "ENUM-069"
+      ],
+      "empirical_task": {
+        "type": "seven_digit_value_at_least_base"
+      },
+      "last_telemetry": {
+        "certificate_id": "fdaff90848b06b4f4c05288d3d53616c5e4ca7627a416077167bf9a8451780c4"
+      }
+    },
+    {
+      "id": "ENUM-072",
+      "title": "Every valid seven-digit decimal palindrome is at least ten",
+      "status": "CERTIFIED_PROVEN",
+      "module": "Enumeration",
+      "lemma_name": "seven_digit_decimal_value_at_least_ten",
+      "dependencies": [
+        "ENUM-071"
+      ],
+      "empirical_task": {
+        "type": "seven_digit_decimal_value_at_least_ten"
+      },
+      "last_telemetry": {
+        "certificate_id": "0a340dfb0c9b157678facac4ecd72a40733df67c1a04db0c2aa00f53804bf98a"
+      }
+    },
+    {
+      "id": "ENUM-073",
+      "title": "Every valid seven-digit palindrome exceeds its base",
+      "status": "CERTIFIED_PROVEN",
+      "module": "Enumeration",
+      "lemma_name": "seven_digit_value_exceeds_base",
+      "dependencies": [
+        "ENUM-071",
+        "ENUM-067"
+      ],
+      "empirical_task": {
+        "type": "seven_digit_value_exceeds_base"
+      },
+      "last_telemetry": {
+        "certificate_id": "88e9b1996a9c6367e0eb92d70f021b8ac73850297a384d94214f8a06fe279205"
+      }
+    },
+    {
+      "id": "ENUM-074",
+      "title": "Every valid seven-digit decimal palindrome exceeds ten",
+      "status": "CERTIFIED_PROVEN",
+      "module": "Enumeration",
+      "lemma_name": "seven_digit_decimal_value_exceeds_ten",
+      "dependencies": [
+        "ENUM-073"
+      ],
+      "empirical_task": {
+        "type": "seven_digit_decimal_value_exceeds_ten"
+      },
+      "last_telemetry": {
+        "certificate_id": "2b54d884f920701d5558b83039b55f22616bb0efcf9baeb503f5502dd008a755"
+      }
+    },
+    {
+      "id": "ENUM-075",
+      "title": "Every valid seven-digit palindrome is at least its base squared",
+      "status": "CERTIFIED_PROVEN",
+      "module": "Enumeration",
+      "lemma_name": "seven_digit_value_at_least_base_squared",
+      "dependencies": [
+        "ENUM-073"
+      ],
+      "empirical_task": {
+        "type": "seven_digit_value_at_least_base_squared"
+      },
+      "last_telemetry": {
+        "certificate_id": "64c551b23bb40afac1b0cb99cb3a30b8680a1bc893e860cb987f4041b3fdca6c"
+      }
+    },
+    {
+      "id": "ENUM-076",
+      "title": "Every valid seven-digit decimal palindrome is at least one hundred",
+      "status": "CERTIFIED_PROVEN",
+      "module": "Enumeration",
+      "lemma_name": "seven_digit_decimal_value_at_least_hundred",
+      "dependencies": [
+        "ENUM-075"
+      ],
+      "empirical_task": {
+        "type": "seven_digit_decimal_value_at_least_hundred"
+      },
+      "last_telemetry": {
+        "certificate_id": "c0e82e1346a57ee45bd65695f20f49cc7987cffd5040de6fb0fa710d89c5db61"
+      }
+    },
+    {
+      "id": "LYC-001",
+      "title": "All decimal seeds 1 through 195 reach a palindrome in 1 to 24 additions, with 89 first hitting at 24",
+      "status": "CERTIFIED_PROVEN",
+      "module": "ReverseAdd",
+      "lemma_name": "decimal_hits_below_196",
+      "dependencies": [
+        "DEF-001"
+      ],
+      "empirical_task": {
+        "type": "decimal_first_hits_below_196"
+      },
+      "last_telemetry": {
+        "certificate_id": "8ff2ca448fd564d7e4a20c75708ddadb795c452434a0431864e5c5df9174cd32"
+      }
+    },
+    {
+      "id": "LYC-002",
+      "title": "Mirrored decimal column sums with carries compute reverse-and-add, including overflow",
+      "status": "CERTIFIED_PROVEN",
+      "module": "Columns",
+      "lemma_name": "decimal_mirror_add_correct",
+      "dependencies": [
+        "LYC-001"
+      ],
+      "empirical_task": {
+        "type": "decimal_mirror_add_correct"
+      },
+      "last_telemetry": {
+        "certificate_id": "a38c4337c91037bddeac98bfb5e775a4aef9d8997bf333898b573ba9546e2879"
+      }
+    },
+    {
+      "id": "LYC-003",
+      "title": "A decimal reverse-and-add hit occurs exactly when all mirror sums are below ten or all belong to {0, 11}",
+      "status": "CERTIFIED_PROVEN",
+      "module": "Criterion",
+      "lemma_name": "decimal_palindrome_criterion",
+      "dependencies": [
+        "LYC-002"
+      ],
+      "empirical_task": {
+        "type": "decimal_palindrome_criterion"
+      },
+      "last_telemetry": {
+        "certificate_id": "1da54d0a6857c60b6dcef606fceb6be7b204205e6937f5aa39338c9e5815d226"
+      }
+    },
+    {
+      "id": "LYC-004",
+      "title": "The 196 orbit has fixed residue constraints, but two four-digit windows with length and residue modulo 99 cannot certify avoidance",
+      "status": "CERTIFIED_PROVEN",
+      "module": "Residues",
+      "lemma_name": "decimal_window_limits",
+      "dependencies": [
+        "LYC-003"
+      ],
+      "empirical_task": {
+        "type": "decimal_window_limits"
+      },
+      "last_telemetry": {
+        "certificate_id": "7918ef2ae6a9b65256aa4191910476b6daf732afdd47015f948fb102bba041ed"
+      }
+    },
+    {
+      "id": "LYC-005",
+      "title": "Every decimal step admits a consistent hidden column and the correct output width",
+      "status": "CERTIFIED_PROVEN",
+      "module": "Edges",
+      "lemma_name": "decimal_backward_edge",
+      "dependencies": [
+        "LYC-004"
+      ],
+      "empirical_task": {
+        "type": "decimal_backward_edge"
+      },
+      "last_telemetry": {
+        "certificate_id": "628b3a9623cd953e76d383ea18f5cf125c9639d18845c320b9d512b555c31c68"
+      }
+    },
+    {
+      "id": "LYC-006",
+      "title": "One more mirrored column rules out specific entry and cycle fragments in the 112 witness",
+      "status": "CERTIFIED_PROVEN",
+      "module": "Witnesses",
+      "lemma_name": "decimal_112_obstruction",
+      "dependencies": [
+        "LYC-005"
+      ],
+      "empirical_task": {
+        "type": "decimal_112_obstruction"
+      },
+      "last_telemetry": {
+        "certificate_id": "412e6b79d54af8a39ae27150d2a9464566b4bd74d1102c12aea4153dff111e59"
+      }
+    },
+    {
+      "id": "LYC-007",
+      "title": "Nine path fragments are impossible and the 196 orbit excludes 36 palindrome prefixes of the form 11de",
+      "status": "CERTIFIED_PROVEN",
+      "module": "Witnesses",
+      "lemma_name": "decimal_family_obstruction",
+      "dependencies": [
+        "LYC-006"
+      ],
+      "empirical_task": {
+        "type": "decimal_family_obstruction"
+      },
+      "last_telemetry": {
+        "certificate_id": "c1af02b15649ad983b951651ce4a02160cb4005946e54c4a146b07b5e15b6283"
+      }
+    },
+    {
+      "id": "LYC-008",
+      "title": "Bound the ancestry of palindromes beginning with 1121 and check the short 196 orbit",
+      "status": "QUEUED_DEFERRED",
+      "module": "PrefixRanks",
+      "lemma_name": "decimal_1121_rank",
+      "dependencies": [
+        "LYC-007"
+      ],
+      "empirical_task": {
+        "type": "decimal_1121_rank"
+      }
+    },
+    {
+      "id": "LYC-009",
+      "title": "A conditional reduction for 196: persistent mirror energy above nine times the mass would exclude every palindrome",
+      "status": "CERTIFIED_PROVEN",
+      "module": "Energy",
+      "lemma_name": "decimal_energy_reduction",
+      "dependencies": [
+        "LYC-003"
+      ],
+      "empirical_task": {
+        "type": "decimal_energy_reduction"
+      },
+      "last_telemetry": {
+        "certificate_id": "2ccc97f32c02b634b42eb721b536a5984de19cfadc57379bafb90dead70bc85a"
+      }
+    },
+    {
+      "id": "LYC-010",
+      "title": "Bound successor energy from local digit sums for both possible widths",
+      "status": "QUEUED_DEFERRED",
+      "module": "EnergyTransfer",
+      "lemma_name": "decimal_energy_transfer",
+      "dependencies": [
+        "LYC-009"
+      ],
+      "empirical_task": {
+        "type": "decimal_energy_transfer"
+      }
+    },
+    {
+      "id": "LYC-011",
+      "title": "Three-column statistics cannot sustain an inductive energy proof at step 401",
+      "status": "QUEUED",
+      "module": "EnergyHistory",
+      "lemma_name": "decimal_energy_history_obstruction",
+      "dependencies": [
+        "LYC-010"
+      ],
+      "empirical_task": {
+        "type": "decimal_energy_history_obstruction"
+      }
+    },
+    {
+      "id": "LYC-012",
+      "title": "Three energy comparisons have no positive reverse-and-add predecessor",
+      "status": "QUEUED",
+      "module": "EnergyInverse",
+      "lemma_name": "decimal_energy_inverse",
+      "dependencies": [
+        "LYC-011"
+      ],
+      "empirical_task": {
+        "type": "decimal_energy_inverse"
+      }
+    },
+    {
+      "id": "LYC-013",
+      "title": "A linked chain with the correct residue phase loses both the local guarantee and then positive energy",
+      "status": "QUEUED",
+      "module": "EnergyBarrier",
+      "lemma_name": "decimal_energy_guard_loss",
+      "dependencies": [
+        "LYC-012"
+      ],
+      "empirical_task": {
+        "type": "decimal_energy_guard_loss"
+      }
+    },
+    {
+      "id": "LYC-014",
+      "title": "A sufficient exterior condition for persistence uses both possible incoming carries",
+      "status": "QUEUED",
+      "module": "EnergyBarrier",
+      "lemma_name": "decimal_energy_exterior",
+      "dependencies": [
+        "LYC-013"
+      ],
+      "empirical_task": {
+        "type": "decimal_energy_exterior"
+      }
+    },
+    {
+      "id": "LYC-015",
+      "title": "The width of a 196 tail state bounds its iteration from both sides",
+      "status": "QUEUED",
+      "module": "EnergyAge",
+      "lemma_name": "decimal_energy_age",
+      "dependencies": [
+        "LYC-014"
+      ],
+      "empirical_task": {
+        "type": "decimal_energy_age"
+      }
+    },
+    {
+      "id": "LYC-016",
+      "title": "Conditional persistence from backward credit certificates covering successive time intervals",
+      "status": "QUEUED",
+      "module": "CreditSearch",
+      "lemma_name": "decimal_backward_blocks",
+      "dependencies": [
+        "LYC-015"
+      ],
+      "empirical_task": {
+        "type": "decimal_backward_blocks"
+      }
+    },
+    {
+      "id": "LYC-017",
+      "title": "A first energy loss must survive every earlier exterior exclusion and obey the width and residue constraints",
+      "status": "QUEUED",
+      "module": "EnergyLoss",
+      "lemma_name": "decimal_first_energy_loss",
+      "dependencies": [
+        "LYC-016"
+      ],
+      "empirical_task": {
+        "type": "decimal_first_energy_loss"
+      }
+    },
+    {
+      "id": "LYC-018",
+      "title": "Matching two anchor observations and their energies still permits a later negative gap",
+      "status": "QUEUED",
+      "module": "EnergySplice",
+      "lemma_name": "decimal_splice_obstruction",
+      "dependencies": [
+        "LYC-017"
+      ],
+      "empirical_task": {
+        "type": "decimal_splice_obstruction"
+      }
+    },
+    {
+      "id": "LYC-019",
+      "title": "Two folded anchor comparisons have no ancestry of the required depths",
+      "status": "QUEUED",
+      "module": "FoldExamples",
+      "lemma_name": "decimal_shared_inverse",
+      "dependencies": [
+        "LYC-018"
+      ],
+      "empirical_task": {
+        "type": "decimal_shared_inverse"
+      }
+    },
+    {
+      "id": "LYC-020",
+      "title": "Every first loss admits a linked inverse history with positive credit and admissible ages",
+      "status": "QUEUED",
+      "module": "PriorCredit",
+      "lemma_name": "decimal_credit_ancestry",
+      "dependencies": [
+        "LYC-019"
+      ],
+      "empirical_task": {
+        "type": "decimal_credit_ancestry"
+      }
+    },
+    {
+      "id": "LYC-021",
+      "title": "An explicit bound on missed exterior probes implies persistence and excludes a palindrome for 196",
+      "status": "QUEUED",
+      "module": "SparseRenewal",
+      "lemma_name": "decimal_renewal_test",
+      "dependencies": [
+        "LYC-020"
+      ],
+      "empirical_task": {
+        "type": "decimal_renewal_test"
+      }
+    },
+    {
+      "id": "LYC-022",
+      "title": "A later exterior inherits every remaining offset of a successful probe",
+      "status": "QUEUED",
+      "module": "Inheritance",
+      "lemma_name": "decimal_batch_inheritance",
+      "dependencies": [
+        "LYC-021"
+      ],
+      "empirical_task": {
+        "type": "decimal_batch_inheritance"
+      }
+    },
+    {
+      "id": "LYC-023",
+      "title": "A first loss forces a quadratic sum of signed credit deficits",
+      "status": "QUEUED",
+      "module": "Deficit",
+      "lemma_name": "decimal_quadratic_deficit",
+      "dependencies": [
+        "LYC-022"
+      ],
+      "empirical_task": {
+        "type": "decimal_quadratic_deficit"
+      }
+    },
+    {
+      "id": "LYC-024",
+      "title": "Exact inverse reachability from step 261 has a unique folded endpoint at every depth",
+      "status": "QUEUED",
+      "module": "Rooted",
+      "lemma_name": "decimal_anchor_exact",
+      "dependencies": [
+        "LYC-023"
+      ],
+      "empirical_task": {
+        "type": "decimal_anchor_exact"
+      }
+    },
+    {
+      "id": "LYC-025",
+      "title": "Two uniform estimates on retained columns and credit would bound failures and exclude hits from 196",
+      "status": "QUEUED",
+      "module": "SplitBound",
+      "lemma_name": "decimal_failure_reduction",
+      "dependencies": [
+        "LYC-024"
+      ],
+      "empirical_task": {
+        "type": "decimal_failure_reduction"
+      }
+    },
+    {
+      "id": "LYC-026",
+      "title": "The last non-nine sum determines the exact length of the shared projection",
+      "status": "QUEUED",
+      "module": "CarryReset",
+      "lemma_name": "decimal_carry_reset",
+      "dependencies": [
+        "LYC-025"
+      ],
+      "empirical_task": {
+        "type": "decimal_carry_reset"
+      }
+    },
+    {
+      "id": "LYC-027",
+      "title": "The retention estimate is equivalent to a bound on accumulated trailing nines",
+      "status": "QUEUED",
+      "module": "Trail",
+      "lemma_name": "decimal_retention_iff",
+      "dependencies": [
+        "LYC-026"
+      ],
+      "empirical_task": {
+        "type": "decimal_retention_iff"
+      }
+    },
+    {
+      "id": "LYC-028",
+      "title": "A residue and carry score suffices for the exterior credit margin",
+      "status": "QUEUED",
+      "module": "Residual",
+      "lemma_name": "decimal_exterior_margin",
+      "dependencies": [
+        "LYC-027"
+      ],
+      "empirical_task": {
+        "type": "decimal_exterior_margin"
+      }
+    },
+    {
+      "id": "LYC-029",
+      "title": "A bound on the union of exceptional starting intervals would imply persistence",
+      "status": "QUEUED",
+      "module": "Windows",
+      "lemma_name": "decimal_exception_union",
+      "dependencies": [
+        "LYC-028"
+      ],
+      "empirical_task": {
+        "type": "decimal_exception_union"
+      }
+    },
+    {
+      "id": "LYC-030",
+      "title": "A single exterior credit inequality from step 2000 would imply no palindrome for 196",
+      "status": "QUEUED",
+      "module": "CreditTail",
+      "lemma_name": "decimal_single_credit_tail",
+      "dependencies": [
+        "LYC-029"
+      ],
+      "empirical_task": {
+        "type": "decimal_single_credit_tail"
+      }
+    },
+    {
+      "id": "LYC-031",
+      "title": "Emitted digit credit and carry switches bound every exterior",
+      "status": "QUEUED",
+      "module": "SwitchCredit",
+      "lemma_name": "decimal_switch_floor",
+      "dependencies": [
+        "LYC-030"
+      ],
+      "empirical_task": {
+        "type": "decimal_switch_floor"
+      }
+    },
+    {
+      "id": "LYC-032",
+      "title": "The omitted residue classes exactly decide a shortfall of the reduced score",
+      "status": "QUEUED",
+      "module": "Compensation",
+      "lemma_name": "decimal_residue_rescue",
+      "dependencies": [
+        "LYC-031"
+      ],
+      "empirical_task": {
+        "type": "decimal_residue_rescue"
+      }
+    },
+    {
+      "id": "LYC-033",
+      "title": "The two-step exterior balance includes the squared differences of paired digits",
+      "status": "QUEUED",
+      "module": "Pairing",
+      "lemma_name": "decimal_two_step_transfer",
+      "dependencies": [
+        "LYC-032"
+      ],
+      "empirical_task": {
+        "type": "decimal_two_step_transfer"
+      }
+    },
+    {
+      "id": "LYC-034",
+      "title": "A funded prefix within the path budget clears every shorter delay",
+      "status": "QUEUED",
+      "module": "Adaptive",
+      "lemma_name": "decimal_adaptive_window",
+      "dependencies": [
+        "LYC-033"
+      ],
+      "empirical_task": {
+        "type": "decimal_adaptive_window"
+      }
+    },
+    {
+      "id": "LYC-035",
+      "title": "A digit inequality or an adaptive window at every late endpoint would imply persistence",
+      "status": "QUEUED",
+      "module": "ExteriorDecision",
+      "lemma_name": "decimal_exterior_decision",
+      "dependencies": [
+        "LYC-034"
+      ],
+      "empirical_task": {
+        "type": "decimal_exterior_decision"
+      }
+    },
+    {
+      "id": "LYC-036",
+      "title": "Three simultaneous inverse layers forbid a specific fifteen-column outer word",
+      "status": "QUEUED",
+      "module": "Strip",
+      "lemma_name": "decimal_three_layer_exclusion",
+      "dependencies": [
+        "LYC-035"
+      ],
+      "empirical_task": {
+        "type": "decimal_three_layer_exclusion"
+      }
+    },
+    {
+      "id": "LYC-037",
+      "title": "The excluded outer word occurs one column inward in three growth histories",
+      "status": "QUEUED",
+      "module": "Placement",
+      "lemma_name": "decimal_interior_examples",
+      "dependencies": [
+        "LYC-036"
+      ],
+      "empirical_task": {
+        "type": "decimal_interior_examples"
+      }
+    },
+    {
+      "id": "LYC-038",
+      "title": "Two carry resets per step preserve separated exterior and central columns",
+      "status": "QUEUED",
+      "module": "Bands",
+      "lemma_name": "decimal_shared_bands",
+      "dependencies": [
+        "LYC-037"
+      ],
+      "empirical_task": {
+        "type": "decimal_shared_bands"
+      }
+    },
+    {
+      "id": "LYC-039",
+      "title": "Exterior and central credit suffice for every compatible completion",
+      "status": "QUEUED",
+      "module": "InsideCredit",
+      "lemma_name": "decimal_inner_payment",
+      "dependencies": [
+        "LYC-038"
+      ],
+      "empirical_task": {
+        "type": "decimal_inner_payment"
+      }
+    },
+    {
+      "id": "LYC-040",
+      "title": "Covering weak exteriors by two separated parts of earlier rows would imply persistence",
+      "status": "QUEUED",
+      "module": "SharedTail",
+      "lemma_name": "decimal_shared_tail",
+      "dependencies": [
+        "LYC-039"
+      ],
+      "empirical_task": {
+        "type": "decimal_shared_tail"
+      }
+    },
+    {
+      "id": "LYC-041",
+      "title": "Uniform energy through 115 additions from the masked anchor",
+      "status": "QUEUED",
+      "module": "BoxWindow",
+      "lemma_name": "decimal_box_window",
+      "dependencies": [
+        "LYC-040"
+      ],
+      "empirical_task": {
+        "type": "decimal_box_window"
+      }
+    },
+    {
+      "id": "LYC-042",
+      "title": "Credit transfer for arbitrary missing columns",
+      "status": "QUEUED",
+      "module": "ManyBands",
+      "lemma_name": "decimal_arbitrary_mask",
+      "dependencies": [
+        "LYC-041"
+      ],
+      "empirical_task": {
+        "type": "decimal_arbitrary_mask"
+      }
+    },
+    {
+      "id": "LYC-043",
+      "title": "Shared ancestry exclusion at arbitrary depth",
+      "status": "QUEUED",
+      "module": "Layered",
+      "lemma_name": "decimal_layered_exclusion",
+      "dependencies": [
+        "LYC-042"
+      ],
+      "empirical_task": {
+        "type": "decimal_layered_exclusion"
+      }
+    },
+    {
+      "id": "LYC-044",
+      "title": "Eventual failure of independent interval propagation",
+      "status": "QUEUED",
+      "module": "NoHull",
+      "lemma_name": "decimal_no_hull_renewal",
+      "dependencies": [
+        "LYC-043"
+      ],
+      "empirical_task": {
+        "type": "decimal_no_hull_renewal"
+      }
+    },
+    {
+      "id": "LYC-045",
+      "title": "Conditional renewal by replaying shared ancestry",
+      "status": "QUEUED",
+      "module": "BoxRenewal",
+      "lemma_name": "decimal_renewal_cover",
+      "dependencies": [
+        "LYC-044"
+      ],
+      "empirical_task": {
+        "type": "decimal_renewal_cover"
+      }
+    },
+    {
+      "id": "LYC-046",
+      "title": "Why even the complete carry trace can hide a palindrome two steps away",
+      "status": "CERTIFIED_PROVEN",
+      "module": "CarryAlias",
+      "lemma_name": "decimal_carry_alias",
+      "dependencies": [
+        "LYC-003"
+      ],
+      "empirical_task": {
+        "type": "decimal_carry_alias"
+      },
+      "last_telemetry": {
+        "certificate_id": "1f9b96f1918d4569421073d217e355547031c69335875e37da533d8542102624"
+      }
+    },
+    {
+      "id": "LYC-047",
+      "title": "One true predecessor excludes an entire family of two-step palindrome candidates",
+      "status": "CERTIFIED_PROVEN",
+      "module": "CarrySeparation",
+      "lemma_name": "decimal_carry_separation",
+      "dependencies": [
+        "LYC-046"
+      ],
+      "empirical_task": {
+        "type": "decimal_carry_separation"
+      },
+      "last_telemetry": {
+        "certificate_id": "66833e1c77083c375628cad9d1e78286ad6a65931068649293e399bfba326dd2"
+      }
+    },
+    {
+      "id": "LYC-048",
+      "title": "Two substitutions defeat the complete carry signature at step 2000",
+      "status": "CERTIFIED_PROVEN",
+      "module": "AliasChain",
+      "lemma_name": "decimal_alias_chain",
+      "dependencies": [
+        "LYC-047"
+      ],
+      "empirical_task": {
+        "type": "decimal_alias_chain"
+      },
+      "last_telemetry": {
+        "certificate_id": "32fe5db00cefe52e2a35d01e893179e4a089f16a1b9743f965de8f6fb2e47080"
+      }
+    },
+    {
+      "id": "LYC-049",
+      "title": "Even six exact pair-sum markers fail to preserve a carry",
+      "status": "CERTIFIED_PROVEN",
+      "module": "AliasChain",
+      "lemma_name": "decimal_marked_chain",
+      "dependencies": [
+        "LYC-048"
+      ],
+      "empirical_task": {
+        "type": "decimal_marked_chain"
+      },
+      "last_telemetry": {
+        "certificate_id": "ce370b0b7311154642dd1bcd9e48d6f9ae683077f6b4849bd4930285ad67a14d"
+      }
+    },
+    {
+      "id": "LYC-050",
+      "title": "No single three-state folded-word classifier can certify any positive decimal orbit",
+      "status": "CERTIFIED_PROVEN",
+      "module": "AllSeedThree",
+      "lemma_name": "decimal_three_state_all_seeds",
+      "dependencies": [
+        "LYC-049"
+      ],
+      "empirical_task": {
+        "type": "decimal_three_state_all_seeds"
+      },
+      "last_telemetry": {
+        "certificate_id": "fa96b51ff4ba410713d44ccf2606eb240930f69707e9ebc65aef4c70b0fa0ba1"
+      }
+    },
+    {
+      "id": "LYC-051",
+      "title": "Twelve symbols encode each new digit pair after a width increase",
+      "status": "CERTIFIED_PROVEN",
+      "module": "GrowthCode",
+      "lemma_name": "decimal_growth_code",
+      "dependencies": [
+        "LYC-050"
+      ],
+      "empirical_task": {
+        "type": "decimal_growth_code"
+      },
+      "last_telemetry": {
+        "certificate_id": "336c09e3781df5297e96e8ac158407cf2376d695729757a794b25cd39e5181c2"
+      }
+    },
+    {
+      "id": "LYC-052",
+      "title": "Carry-free growth forces nonnegative alternating remainders across the entire row",
+      "status": "QUEUED",
+      "module": "GrowthCode",
+      "lemma_name": "decimal_free_growth",
+      "dependencies": [
+        "LYC-051"
+      ],
+      "empirical_task": {
+        "type": "decimal_free_growth"
+      }
+    },
+    {
+      "id": "LYC-053",
+      "title": "A first failure for 196 would require a history of at least twice its width plus 348 steps",
+      "status": "QUEUED",
+      "module": "FirstDepth",
+      "lemma_name": "decimal_depth_cut",
+      "dependencies": [
+        "LYC-052"
+      ],
+      "empirical_task": {
+        "type": "decimal_depth_cut"
+      }
+    },
+    {
+      "id": "LYC-054",
+      "title": "A sharp depth bound for an infinite family of first-failure histories",
+      "status": "QUEUED",
+      "module": "DepthFamily",
+      "lemma_name": "decimal_depth_family",
+      "dependencies": [
+        "LYC-053"
+      ],
+      "empirical_task": {
+        "type": "decimal_depth_family"
+      }
+    },
+    {
+      "id": "LYC-055",
+      "title": "Every parent of the flat carry-free row has only sums one and ten",
+      "status": "QUEUED",
+      "module": "FlatParent",
+      "lemma_name": "decimal_flat_parent",
+      "dependencies": [
+        "LYC-054"
+      ],
+      "empirical_task": {
+        "type": "decimal_flat_parent"
+      }
+    },
+    {
+      "id": "LYC-056",
+      "title": "A sharp four-step depth bound for every even-width flat target",
+      "status": "QUEUED",
+      "module": "EvenFlat",
+      "lemma_name": "decimal_even_flat_depth",
+      "dependencies": [
+        "LYC-055"
+      ],
+      "empirical_task": {
+        "type": "decimal_even_flat_depth"
+      }
+    },
+    {
+      "id": "LYC-057",
+      "title": "Separated blocks must agree on the time of the last width increase",
+      "status": "QUEUED",
+      "module": "CommonTiming",
+      "lemma_name": "decimal_common_timing",
+      "dependencies": [
+        "LYC-056"
+      ],
+      "empirical_task": {
+        "type": "decimal_common_timing"
+      }
+    },
+    {
+      "id": "LYC-058",
+      "title": "Reading a decimal addition backward gives a cost of 99 per carry at its place value",
+      "status": "QUEUED",
+      "module": "ReverseCost",
+      "lemma_name": "decimal_reverse_cost",
+      "dependencies": [
+        "LYC-057"
+      ],
+      "empirical_task": {
+        "type": "decimal_reverse_cost"
+      }
+    },
+    {
+      "id": "LYC-059",
+      "title": "Two endpoint integers detect every carry-free input in up to four unchanged-width additions",
+      "status": "QUEUED",
+      "module": "EndpointTest",
+      "lemma_name": "decimal_endpoint_test",
+      "dependencies": [
+        "LYC-058"
+      ],
+      "empirical_task": {
+        "type": "decimal_endpoint_test"
+      }
+    },
+    {
+      "id": "LYC-060",
+      "title": "Every pre-growth checkpoint returns at the next width in one to five additions",
+      "status": "QUEUED",
+      "module": "WidthReturn",
+      "lemma_name": "decimal_width_return",
+      "dependencies": [
+        "LYC-059"
+      ],
+      "empirical_task": {
+        "type": "decimal_width_return"
+      }
+    },
+    {
+      "id": "LYC-061",
+      "title": "Adjacent checkpoints of 196 determine the elapsed time and the exact carry test",
+      "status": "QUEUED",
+      "module": "WidthClock",
+      "lemma_name": "decimal_width_clock",
+      "dependencies": [
+        "LYC-060"
+      ],
+      "empirical_task": {
+        "type": "decimal_width_clock"
+      }
+    },
+    {
+      "id": "LYC-062",
+      "title": "A conditional width-induction criterion for palindrome avoidance from 196",
+      "status": "QUEUED",
+      "module": "WidthReturn",
+      "lemma_name": "decimal_width_induction",
+      "dependencies": [
+        "LYC-061"
+      ],
+      "empirical_task": {
+        "type": "decimal_width_induction"
+      }
+    },
+    {
+      "id": "LYC-063",
+      "title": "Every seven successive widths starting at seven or above include a width without a positive-time palindrome",
+      "status": "QUEUED",
+      "module": "WidthGap",
+      "lemma_name": "decimal_palindrome_width_gap",
+      "dependencies": [
+        "LYC-062"
+      ],
+      "empirical_task": {
+        "type": "decimal_palindrome_width_gap"
       }
     }
   ],
@@ -375,14 +2268,98 @@
     "CONJ-003",
     "ENUM-001",
     "ENUM-002",
-    "ENUM-003"
+    "ENUM-003",
+    "ENUM-004",
+    "ENUM-005",
+    "ENUM-006",
+    "ENUM-007",
+    "ENUM-008",
+    "ENUM-009",
+    "ENUM-010",
+    "ENUM-011",
+    "ENUM-012",
+    "ENUM-013",
+    "ENUM-014",
+    "ENUM-015",
+    "ENUM-016",
+    "ENUM-017",
+    "ENUM-018",
+    "ENUM-019",
+    "ENUM-020",
+    "ENUM-021",
+    "ENUM-022",
+    "ENUM-023",
+    "ENUM-024",
+    "ENUM-025",
+    "ENUM-026",
+    "ENUM-027",
+    "ENUM-028",
+    "ENUM-029",
+    "ENUM-030",
+    "ENUM-031",
+    "ENUM-032",
+    "ENUM-033",
+    "ENUM-034",
+    "ENUM-035",
+    "ENUM-036",
+    "ENUM-037",
+    "ENUM-038",
+    "ENUM-039",
+    "ENUM-040",
+    "ENUM-041",
+    "ENUM-042",
+    "ENUM-043",
+    "ENUM-044",
+    "ENUM-045",
+    "ENUM-046",
+    "ENUM-047",
+    "ENUM-048",
+    "ENUM-049",
+    "ENUM-050",
+    "ENUM-051",
+    "ENUM-052",
+    "ENUM-053",
+    "ENUM-054",
+    "ENUM-055",
+    "ENUM-056",
+    "ENUM-057",
+    "ENUM-058",
+    "ENUM-059",
+    "ENUM-060",
+    "ENUM-061",
+    "ENUM-062",
+    "ENUM-063",
+    "ENUM-064",
+    "ENUM-065",
+    "ENUM-066",
+    "ENUM-067",
+    "ENUM-068",
+    "ENUM-069",
+    "ENUM-070",
+    "ENUM-071",
+    "ENUM-072",
+    "ENUM-073",
+    "ENUM-074",
+    "ENUM-075",
+    "ENUM-076",
+    "LYC-001",
+    "LYC-002",
+    "LYC-003",
+    "LYC-004",
+    "LYC-005",
+    "LYC-006",
+    "LYC-007",
+    "LYC-009",
+    "LYC-046",
+    "LYC-047",
+    "LYC-048",
+    "LYC-049",
+    "LYC-050",
+    "LYC-051"
   ],
   "daily_cycles": [
     {
       "cycle": 6,
-      "run_id": "aaf09245-4019-432c-b960-1026604c3c49",
-      "started_at": "2026-09-23T17:10:42.564854+00:00",
-      "completed_at": "2026-09-23T17:10:48.622023+00:00",
       "certified_items": [
         "CONJ-002"
       ],
@@ -391,9 +2368,6 @@
     },
     {
       "cycle": 7,
-      "run_id": "747fa5fa-c403-4a85-9468-b092bad9e3f1",
-      "started_at": "2026-09-23T17:11:11.758152+00:00",
-      "completed_at": "2026-09-23T17:11:19.973630+00:00",
       "certified_items": [
         "CONJ-003"
       ],
@@ -402,9 +2376,6 @@
     },
     {
       "cycle": 8,
-      "run_id": "1798b78f-62f3-4c1a-b115-a026b39cc97f",
-      "started_at": "2026-09-24T17:32:05.257562+00:00",
-      "completed_at": "2026-09-24T17:32:08.787007+00:00",
       "certified_items": [
         "ENUM-001"
       ],
@@ -413,9 +2384,6 @@
     },
     {
       "cycle": 9,
-      "run_id": "806b412c-053c-404f-9881-e4cb7bed57a0",
-      "started_at": "2026-09-25T21:51:23.910839+00:00",
-      "completed_at": "2026-09-25T21:51:30.097143+00:00",
       "certified_items": [
         "ENUM-002"
       ],
@@ -424,14 +2392,669 @@
     },
     {
       "cycle": 10,
-      "run_id": "6c2275b7-1a2f-4a41-a3d9-88f000c497b8",
-      "started_at": "2026-09-26T13:23:52.162336+00:00",
-      "completed_at": "2026-09-26T13:24:01.170277+00:00",
       "certified_items": [
         "ENUM-003"
       ],
       "empirical_tests": 1,
       "article": "volume_10_2026-09-26.md"
+    },
+    {
+      "cycle": 11,
+      "certified_items": [
+        "ENUM-004"
+      ],
+      "empirical_tests": 1,
+      "article": "volume_11_2026-09-27.md"
+    },
+    {
+      "cycle": 12,
+      "certified_items": [
+        "ENUM-005"
+      ],
+      "empirical_tests": 1,
+      "article": "volume_12_2026-09-28.md"
+    },
+    {
+      "cycle": 13,
+      "certified_items": [
+        "ENUM-006"
+      ],
+      "empirical_tests": 1,
+      "article": "volume_13_2026-10-02.md"
+    },
+    {
+      "cycle": 14,
+      "certified_items": [
+        "ENUM-007"
+      ],
+      "empirical_tests": 1,
+      "article": "volume_14_2026-10-03.md"
+    },
+    {
+      "cycle": 15,
+      "certified_items": [
+        "ENUM-008"
+      ],
+      "empirical_tests": 1,
+      "article": "volume_15_2026-10-04.md"
+    },
+    {
+      "cycle": 16,
+      "certified_items": [
+        "ENUM-009"
+      ],
+      "empirical_tests": 1,
+      "article": "volume_16_2026-10-05.md"
+    },
+    {
+      "cycle": 17,
+      "certified_items": [
+        "ENUM-010"
+      ],
+      "empirical_tests": 1,
+      "article": "volume_17_2026-10-06.md"
+    },
+    {
+      "cycle": 18,
+      "certified_items": [
+        "ENUM-011"
+      ],
+      "empirical_tests": 1,
+      "article": "volume_18_2026-10-07.md"
+    },
+    {
+      "cycle": 19,
+      "certified_items": [
+        "ENUM-012"
+      ],
+      "empirical_tests": 1,
+      "article": "volume_19_2026-10-08.md"
+    },
+    {
+      "cycle": 20,
+      "certified_items": [
+        "ENUM-013"
+      ],
+      "empirical_tests": 1,
+      "article": "volume_20_2026-10-09.md"
+    },
+    {
+      "cycle": 21,
+      "certified_items": [
+        "ENUM-014"
+      ],
+      "empirical_tests": 1,
+      "article": "volume_21_2026-10-10.md"
+    },
+    {
+      "cycle": 22,
+      "certified_items": [
+        "ENUM-015"
+      ],
+      "empirical_tests": 1,
+      "article": "volume_22_2026-10-11.md"
+    },
+    {
+      "cycle": 23,
+      "certified_items": [
+        "ENUM-016"
+      ],
+      "empirical_tests": 1,
+      "article": "volume_23_2026-10-12.md"
+    },
+    {
+      "cycle": 24,
+      "certified_items": [
+        "ENUM-017"
+      ],
+      "empirical_tests": 1,
+      "article": "volume_24_2026-10-13.md"
+    },
+    {
+      "cycle": 25,
+      "certified_items": [
+        "ENUM-018"
+      ],
+      "empirical_tests": 1,
+      "article": "volume_25_2026-10-15.md"
+    },
+    {
+      "cycle": 26,
+      "certified_items": [
+        "ENUM-019"
+      ],
+      "empirical_tests": 1,
+      "article": "volume_26_2026-10-16.md"
+    },
+    {
+      "cycle": 27,
+      "certified_items": [
+        "ENUM-020"
+      ],
+      "empirical_tests": 1,
+      "article": "volume_27_2026-10-17.md"
+    },
+    {
+      "cycle": 28,
+      "certified_items": [
+        "ENUM-021"
+      ],
+      "empirical_tests": 1,
+      "article": "volume_28_2026-10-18.md"
+    },
+    {
+      "cycle": 29,
+      "certified_items": [
+        "ENUM-022"
+      ],
+      "empirical_tests": 1,
+      "article": "volume_29_2026-10-19.md"
+    },
+    {
+      "cycle": 30,
+      "certified_items": [
+        "ENUM-023"
+      ],
+      "empirical_tests": 1,
+      "article": "volume_30_2026-10-20.md"
+    },
+    {
+      "cycle": 31,
+      "certified_items": [
+        "ENUM-024"
+      ],
+      "empirical_tests": 1,
+      "article": "volume_31_2026-10-21.md"
+    },
+    {
+      "cycle": 32,
+      "certified_items": [
+        "ENUM-025"
+      ],
+      "empirical_tests": 1,
+      "article": "volume_32_2026-10-22.md"
+    },
+    {
+      "cycle": 33,
+      "certified_items": [
+        "ENUM-026"
+      ],
+      "empirical_tests": 1,
+      "article": "volume_33_2026-10-23.md"
+    },
+    {
+      "cycle": 34,
+      "certified_items": [
+        "ENUM-027"
+      ],
+      "empirical_tests": 1,
+      "article": "volume_34_2026-10-24.md"
+    },
+    {
+      "cycle": 35,
+      "certified_items": [
+        "ENUM-028"
+      ],
+      "empirical_tests": 1,
+      "article": "volume_35_2026-10-25.md"
+    },
+    {
+      "cycle": 36,
+      "certified_items": [
+        "ENUM-029"
+      ],
+      "empirical_tests": 1,
+      "article": "volume_36_2026-10-26.md"
+    },
+    {
+      "cycle": 37,
+      "certified_items": [
+        "ENUM-030"
+      ],
+      "empirical_tests": 1,
+      "article": "volume_37_2026-10-27.md"
+    },
+    {
+      "cycle": 38,
+      "certified_items": [
+        "ENUM-031"
+      ],
+      "empirical_tests": 1,
+      "article": "volume_38_2026-10-28.md"
+    },
+    {
+      "cycle": 39,
+      "certified_items": [
+        "ENUM-032"
+      ],
+      "empirical_tests": 1,
+      "article": "volume_39_2026-10-29.md"
+    },
+    {
+      "cycle": 40,
+      "certified_items": [
+        "ENUM-033"
+      ],
+      "empirical_tests": 1,
+      "article": "volume_40_2026-10-30.md"
+    },
+    {
+      "cycle": 41,
+      "certified_items": [
+        "ENUM-034"
+      ],
+      "empirical_tests": 1,
+      "article": "volume_41_2026-10-31.md"
+    },
+    {
+      "cycle": 42,
+      "certified_items": [
+        "ENUM-035"
+      ],
+      "empirical_tests": 1,
+      "article": "volume_42_2026-11-01.md"
+    },
+    {
+      "cycle": 43,
+      "certified_items": [
+        "ENUM-036"
+      ],
+      "empirical_tests": 1,
+      "article": "volume_43_2026-11-02.md"
+    },
+    {
+      "cycle": 44,
+      "certified_items": [
+        "ENUM-037"
+      ],
+      "empirical_tests": 1,
+      "article": "volume_44_2026-11-03.md"
+    },
+    {
+      "cycle": 45,
+      "certified_items": [
+        "ENUM-038"
+      ],
+      "empirical_tests": 1,
+      "article": "volume_45_2026-11-04.md"
+    },
+    {
+      "cycle": 46,
+      "certified_items": [
+        "ENUM-039"
+      ],
+      "empirical_tests": 1,
+      "article": "volume_46_2026-11-05.md"
+    },
+    {
+      "cycle": 47,
+      "certified_items": [
+        "ENUM-040"
+      ],
+      "empirical_tests": 1,
+      "article": "volume_47_2026-11-06.md"
+    },
+    {
+      "cycle": 48,
+      "certified_items": [
+        "ENUM-041"
+      ],
+      "empirical_tests": 1,
+      "article": "volume_48_2026-11-07.md"
+    },
+    {
+      "cycle": 49,
+      "certified_items": [
+        "ENUM-042"
+      ],
+      "empirical_tests": 1,
+      "article": "volume_49_2026-11-08.md"
+    },
+    {
+      "cycle": 50,
+      "certified_items": [
+        "ENUM-043"
+      ],
+      "empirical_tests": 1,
+      "article": "volume_50_2026-11-09.md"
+    },
+    {
+      "cycle": 51,
+      "certified_items": [
+        "ENUM-044"
+      ],
+      "empirical_tests": 1,
+      "article": "volume_51_2026-11-10.md"
+    },
+    {
+      "cycle": 52,
+      "certified_items": [
+        "ENUM-045"
+      ],
+      "empirical_tests": 1,
+      "article": "volume_52_2026-11-11.md"
+    },
+    {
+      "cycle": 53,
+      "certified_items": [
+        "ENUM-046"
+      ],
+      "empirical_tests": 1,
+      "article": "volume_53_2026-11-12.md"
+    },
+    {
+      "cycle": 54,
+      "certified_items": [
+        "ENUM-047"
+      ],
+      "empirical_tests": 1,
+      "article": "volume_54_2026-11-13.md"
+    },
+    {
+      "cycle": 55,
+      "certified_items": [
+        "ENUM-048"
+      ],
+      "empirical_tests": 1,
+      "article": "volume_55_2026-11-14.md"
+    },
+    {
+      "cycle": 56,
+      "certified_items": [
+        "ENUM-049"
+      ],
+      "empirical_tests": 1,
+      "article": "volume_56_2026-11-15.md"
+    },
+    {
+      "cycle": 57,
+      "certified_items": [
+        "ENUM-050"
+      ],
+      "empirical_tests": 1,
+      "article": "volume_57_2026-11-16.md"
+    },
+    {
+      "cycle": 58,
+      "certified_items": [
+        "ENUM-051"
+      ],
+      "empirical_tests": 1,
+      "article": "volume_58_2026-11-17.md"
+    },
+    {
+      "cycle": 59,
+      "certified_items": [
+        "ENUM-052"
+      ],
+      "empirical_tests": 1,
+      "article": "volume_59_2026-11-18.md"
+    },
+    {
+      "cycle": 60,
+      "certified_items": [
+        "ENUM-053"
+      ],
+      "empirical_tests": 1,
+      "article": "volume_60_2026-11-19.md"
+    },
+    {
+      "cycle": 61,
+      "certified_items": [
+        "ENUM-054"
+      ],
+      "empirical_tests": 1,
+      "article": "volume_61_2026-11-20.md"
+    },
+    {
+      "cycle": 62,
+      "certified_items": [
+        "ENUM-055"
+      ],
+      "empirical_tests": 1,
+      "article": "volume_62_2026-11-21.md"
+    },
+    {
+      "cycle": 63,
+      "certified_items": [],
+      "empirical_tests": 1,
+      "article": null
+    },
+    {
+      "cycle": 64,
+      "certified_items": [
+        "ENUM-056"
+      ],
+      "empirical_tests": 1,
+      "article": "volume_64_2026-11-23.md"
+    },
+    {
+      "cycle": 65,
+      "certified_items": [
+        "ENUM-057"
+      ],
+      "empirical_tests": 1,
+      "article": "volume_65_2026-11-24.md"
+    },
+    {
+      "cycle": 66,
+      "certified_items": [
+        "ENUM-058"
+      ],
+      "empirical_tests": 1,
+      "article": "volume_66_2026-11-25.md"
+    },
+    {
+      "cycle": 67,
+      "certified_items": [
+        "ENUM-059"
+      ],
+      "empirical_tests": 1,
+      "article": "volume_67_2026-11-26.md"
+    },
+    {
+      "cycle": 68,
+      "certified_items": [
+        "ENUM-060"
+      ],
+      "empirical_tests": 1,
+      "article": "volume_68_2026-11-27.md"
+    },
+    {
+      "cycle": 69,
+      "certified_items": [
+        "ENUM-061"
+      ],
+      "empirical_tests": 1,
+      "article": "volume_69_2026-11-28.md"
+    },
+    {
+      "cycle": 70,
+      "certified_items": [
+        "ENUM-062"
+      ],
+      "empirical_tests": 1,
+      "article": "volume_70_2026-11-29.md"
+    },
+    {
+      "cycle": 71,
+      "certified_items": [
+        "ENUM-063"
+      ],
+      "empirical_tests": 1,
+      "article": "volume_71_2026-11-30.md"
+    },
+    {
+      "cycle": 72,
+      "certified_items": [
+        "ENUM-064"
+      ],
+      "empirical_tests": 1,
+      "article": "volume_72_2026-12-01.md"
+    },
+    {
+      "cycle": 73,
+      "certified_items": [
+        "ENUM-065"
+      ],
+      "empirical_tests": 1,
+      "article": "volume_73_2026-12-02.md"
+    },
+    {
+      "cycle": 74,
+      "certified_items": [
+        "ENUM-066"
+      ],
+      "empirical_tests": 1,
+      "article": "volume_74_2026-12-03.md"
+    },
+    {
+      "cycle": 75,
+      "certified_items": [
+        "ENUM-067"
+      ],
+      "empirical_tests": 1,
+      "article": "volume_75_2026-12-04.md"
+    },
+    {
+      "cycle": 76,
+      "certified_items": [
+        "ENUM-068"
+      ],
+      "empirical_tests": 1,
+      "article": "volume_76_2026-12-05.md"
+    },
+    {
+      "cycle": 77,
+      "certified_items": [
+        "ENUM-069"
+      ],
+      "empirical_tests": 1,
+      "article": "volume_77_2026-12-06.md"
+    },
+    {
+      "cycle": 78,
+      "certified_items": [
+        "ENUM-070"
+      ],
+      "empirical_tests": 1,
+      "article": "volume_78_2026-12-07.md"
+    },
+    {
+      "cycle": 79,
+      "certified_items": [
+        "ENUM-071"
+      ],
+      "empirical_tests": 1,
+      "article": "volume_79_2026-12-08.md"
+    },
+    {
+      "cycle": 80,
+      "certified_items": [],
+      "empirical_tests": 1,
+      "article": null
+    },
+    {
+      "cycle": 81,
+      "certified_items": [
+        "ENUM-072"
+      ],
+      "empirical_tests": 1,
+      "article": "volume_81_2026-12-10.md"
+    },
+    {
+      "cycle": 82,
+      "certified_items": [
+        "ENUM-073"
+      ],
+      "empirical_tests": 1,
+      "article": "volume_82_2026-12-11.md"
+    },
+    {
+      "cycle": 83,
+      "certified_items": [
+        "ENUM-074"
+      ],
+      "empirical_tests": 1,
+      "article": "volume_83_2026-12-12.md"
+    },
+    {
+      "cycle": 84,
+      "certified_items": [
+        "ENUM-075"
+      ],
+      "empirical_tests": 1,
+      "article": "volume_84_2026-12-13.md"
+    },
+    {
+      "cycle": 85,
+      "certified_items": [
+        "ENUM-076"
+      ],
+      "empirical_tests": 1,
+      "article": "volume_85_2026-12-14.md"
+    },
+    {
+      "cycle": 86,
+      "certified_items": [
+        "LYC-009"
+      ],
+      "empirical_tests": 1,
+      "article": "volume_86_2026-12-15.md"
+    },
+    {
+      "cycle": 87,
+      "certified_items": [
+        "LYC-046"
+      ],
+      "empirical_tests": 1,
+      "article": "volume_87_2026-12-16.md"
+    },
+    {
+      "cycle": 88,
+      "certified_items": [
+        "LYC-047"
+      ],
+      "empirical_tests": 1,
+      "article": "volume_88_2026-12-17.md"
+    },
+    {
+      "cycle": 89,
+      "certified_items": [],
+      "empirical_tests": 1,
+      "article": null
+    },
+    {
+      "cycle": 90,
+      "certified_items": [
+        "LYC-048"
+      ],
+      "empirical_tests": 1,
+      "article": "volume_90_2026-12-20.md"
+    },
+    {
+      "cycle": 91,
+      "certified_items": [
+        "LYC-049"
+      ],
+      "empirical_tests": 1,
+      "article": "volume_91_2026-12-21.md"
+    },
+    {
+      "cycle": 92,
+      "certified_items": [
+        "LYC-050"
+      ],
+      "empirical_tests": 1,
+      "article": "volume_92_2026-12-22.md"
+    },
+    {
+      "cycle": 93,
+      "certified_items": [
+        "LYC-051"
+      ],
+      "empirical_tests": 1,
+      "article": "volume_93_2026-12-23.md"
     }
   ]
 }

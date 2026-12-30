@@ -1,0 +1,46 @@
+[
+  {
+    "batch_id": "unrestricted_w2_C33_F6_n16",
+    "family": "w2_C33",
+    "phase": 0,
+    "n": 16,
+    "frames": 6,
+    "b": 1,
+    "mode": "unrestricted_physical_return",
+    "status": "unknown",
+    "elapsed_sec": 60.63
+  },
+  {
+    "batch_id": "unrestricted_w2_C33_F12_n16",
+    "family": "w2_C33",
+    "phase": 0,
+    "n": 16,
+    "frames": 12,
+    "b": 2,
+    "mode": "unrestricted_physical_return",
+    "status": "unknown",
+    "elapsed_sec": 90.89
+  },
+  {
+    "batch_id": "unrestricted_w2_C1515_F6_n16",
+    "family": "w2_C1515",
+    "phase": 0,
+    "n": 16,
+    "frames": 6,
+    "b": 1,
+    "mode": "unrestricted_physical_return",
+    "status": "unknown",
+    "elapsed_sec": 60.73
+  },
+  {
+    "batch_id": "unrestricted_w2_C1515_F12_n16",
+    "family": "w2_C1515",
+    "phase": 0,
+    "n": 16,
+    "frames": 12,
+    "b": 2,
+    "mode": "unrestricted_physical_return",
+    "status": "unknown",
+    "elapsed_sec": 90.16
+  }
+]

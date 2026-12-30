@@ -1,0 +1,98 @@
+{
+  "wave": {
+    "id": 162,
+    "sched": "GSSS",
+    "className": "general",
+    "L": 3,
+    "P_blocks": 1,
+    "P_steps": 4,
+    "has9": false,
+    "tile": [
+      2,
+      18,
+      16
+    ],
+    "audit": {
+      "distinctPins": 3,
+      "allPinsFixed": false,
+      "maxReachedD": 10,
+      "hits": [
+        {
+          "pin": 0,
+          "d": 9,
+          "deepestK": 6,
+          "totalPrefix": 15
+        },
+        {
+          "pin": 0,
+          "d": 10,
+          "deepestK": 6,
+          "totalPrefix": 16
+        },
+        {
+          "pin": 1,
+          "d": 7,
+          "deepestK": 6,
+          "totalPrefix": 13
+        },
+        {
+          "pin": 1,
+          "d": 8,
+          "deepestK": 6,
+          "totalPrefix": 14
+        },
+        {
+          "pin": 2,
+          "d": 8,
+          "deepestK": 6,
+          "totalPrefix": 14
+        },
+        {
+          "pin": 2,
+          "d": 9,
+          "deepestK": 6,
+          "totalPrefix": 15
+        }
+      ],
+      "sec": 1.33
+    }
+  },
+  "hits": [
+    {
+      "pin": 0,
+      "d": 9,
+      "deepestK": 6,
+      "totalPrefix": 15
+    },
+    {
+      "pin": 0,
+      "d": 10,
+      "deepestK": 6,
+      "totalPrefix": 16
+    },
+    {
+      "pin": 1,
+      "d": 7,
+      "deepestK": 6,
+      "totalPrefix": 13
+    },
+    {
+      "pin": 1,
+      "d": 8,
+      "deepestK": 6,
+      "totalPrefix": 14
+    },
+    {
+      "pin": 2,
+      "d": 8,
+      "deepestK": 6,
+      "totalPrefix": 14
+    },
+    {
+      "pin": 2,
+      "d": 9,
+      "deepestK": 6,
+      "totalPrefix": 15
+    }
+  ]
+}
